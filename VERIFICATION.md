@@ -1,0 +1,12 @@
+# Public sharing verification — 2026-12-02
+
+- Public repository cloned with Git credential helper explicitly disabled: PASS.
+- The checked-in download_checkpoint.py fetched both final and 512 Release checkpoints without an authorization header: PASS.
+- Both checkpoint SHA256 values match checkpoint_downloads.json. Final SHA256 is b42575ca1cd0bb52c70ff9d40c1a74160b0646f49355972d5f3f09f141069245.
+- Downloaded final weight loaded from the fresh clone and ran a real held-out validation image (ID 1): CPU, exactly one shared backbone invocation, 10 class scores, 7 displayed boxes and native 806x950 mask. This is a smoke check, not a repeated accuracy evaluation.
+- Gradio launched from the fresh clone with the downloaded checkpoint: HTTP 200. Temporary verification server was then stopped.
+- Nine metrics regression groups and FCOS assignment/decode/FP32-loss tests passed from the fresh clone.
+
+Existing local Python/dependencies were reused. A clean environment install on another teammate computer has not been verified. Model validation numbers come from the fixed 117-image independent evaluation, not this one-image check. Course data and teacher PDFs/templates remain team-shared rather than publicly redistributed.
+
+Clone/download need no collaborator invitation. Direct pushes require repository write permission; teammates can also Fork and submit a Pull Request.
