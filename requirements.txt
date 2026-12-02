@@ -1,0 +1,12 @@
+# Python 3.13; install CUDA PyTorch via https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+numpy>=2.2,<3
+opencv-python>=4.10
+matplotlib>=3.9
+Pillow>=11,<12
+gradio==5.49.1
+# Editable report/slides and authentic browser demonstration
+python-docx==1.2.0
+python-pptx==1.0.2
+playwright==1.56.0

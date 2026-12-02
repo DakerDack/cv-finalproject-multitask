@@ -1,0 +1,14 @@
+{
+  "final": {
+    "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/handoff-20261202/best_joint.pt",
+    "sha256": "b42575ca1cd0bb52c70ff9d40c1a74160b0646f49355972d5f3f09f141069245",
+    "filename": "best_joint.pt",
+    "bytes": 48700495
+  },
+  "512": {
+    "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/handoff-20261202/best_joint_512.pt",
+    "sha256": "0efb57b826c2140d4673a34e707aff3de43e14109f54918060b20bc73a0edb54",
+    "filename": "best_joint_512.pt",
+    "bytes": 48701519
+  }
+}
