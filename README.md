@@ -2,7 +2,23 @@
 
 本仓库用于计算机视觉课程项目的组员协作和后续优化。一个可训练ResNet18骨干、共享FPN、10类多标签分类、FCOS P2–P5检测和11类语义分割；一次共享骨干前向、联合loss更新，不拼接三个独立模型。
 
-**公开仓库，任何人可clone。源码与两个候选权重均可在线获取。课程原始数据、教师PDF/报告模板和完整交付材料由同组成员通过原交接包取得，不在公开仓库分发。** 目前组号、成员资料与正式提交文件命名仍待补；不宣称已可直接提交或已知隐藏成绩。
+**公开仓库，任何人可clone。源码、单独模型和完整工程资料均可在线获取；完整材料以Release的大附件分发。** 目前组号、成员资料与正式提交文件命名仍待补；不宣称已可直接提交或已知隐藏成绩。
+
+## 完整资料下载（组员接手从这里开始）
+
+**[下载完整优化交接包（1.45 GiB，1507文件）](https://github.com/DakerDack/cv-finalproject-multitask/releases/download/handoff-20261202/CV_FinalProject_complete_handoff_20261202.zip)** · [Release附件列表](https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/handoff-20261202)
+
+包含：完整源码、教师期末要求/11页指导书/报告模板、原始数据压缩包、固定划分、ImageNet初始化、四阶段best与last续训权重、640全部12轮候选、完整日志/配置/源码快照、验证结果/误例、Word/PDF、PPT、真实演示视频和旧提交总包。
+
+SHA256：`351271a090a3c4065037b126ab8e2d88a2e6567ae61f3f2434d6a9116c08b698`。浏览器直接下载即可；也可在clone后运行自动下载校验：
+
+```bash
+python scripts/download_checkpoint.py --variant complete
+```
+
+文件保存为`downloads/CV_FinalProject_complete_handoff_20261202.zip`。**git clone只拉源码；要拿齐全部材料，还须下载并解压这个Release附件。** 解压后先读`START_HERE.md`与`OPTIMIZATION_HANDOFF.md`，安装依赖后继续优化。包不含庞大的虚拟环境，已包含依赖清单。教师要求“源码ZIP不含数据和权重”约束针对正式提交源码包；此附件是完整组员交接包，其中旧正式提交包另在archive中原样保留。
+
+包内早期的“尚未创建GitHub/资料只在本地”描述保留当时记录；当前分享入口以本README为准。所有旧成绩仍是验证集成绩，身份资料仍待补，不把完整公开分享等同于正式可提交。
 
 ## 获取与运行
 
@@ -42,9 +58,9 @@ python app.py --checkpoint weights/best_joint.pt --display-threshold 0.6
 
 最终分类T=2用于3位小数分数的排序保留，连续AP不变；NLL由.047184变差到.065956，**不是概率校准改善**。模型训练张量没有改变，检测/分割不受T影响。mask前景mIoU=.747346，多边形对GT为.746940；不能把与原mask的回填IoU=.999014当模型精度。
 
-## 数据准备（需要组内课程包）
+## 数据准备（完整附件已包含课程包）
 
-把`数据和测试脚本.zip`放到项目根目录。585标注训练图+65无隐藏标签测试图；使用仓库附带的固定split，不重新随机划分。
+从完整附件的`assets/数据和测试脚本.zip`取得课程包，放到源码项目根目录；也可直接在完整附件解压目录按START_HERE操作。585标注训练图+65无隐藏标签测试图；使用仓库附带的固定split，不重新随机划分。
 
 ```bash
 python scripts/prepare_data.py --bundle 数据和测试脚本.zip --previous-split artifacts/split_manifest.json
@@ -75,7 +91,7 @@ python scripts/analyze_errors.py --evaluation artifacts/teammate_fcos640_v1_eval
 
 `best_joint.pt`不是可恢复AdamW的last；`--resume`只适用于含优化器/调度状态的last（完整组内交接包另附）。已结束周期的last不能盲目靠增大epochs改cosine调度；继续优化优先新`--init-from`。架构改动需显式处理权重兼容性，不默默丢层。
 
-具体薄弱点：ship检测AP=.7918、分割IoU=.5669；vehicle检测AP=.8677。详见[优化交接](HANDOFF.md)。其中引用的完整历史证据、原始配置和旧交付文件位于组内完整交接包；公开仓库只提供去除原机路径配置的基准摘要。
+具体薄弱点：ship检测AP=.7918、分割IoU=.5669；vehicle检测AP=.8677。详见[优化交接](HANDOFF.md)。其中引用的完整历史证据、原始配置和旧交付文件均在本Release完整附件中；Git源码树内仅保留基准摘要。
 
 ## 新模型冻结与交付
 
@@ -104,6 +120,6 @@ git commit -m "Describe verified model change"
 git push origin optimize/your-name-v1
 ```
 
-仓库owner可推分支；其他组员公开clone无需授权，写权限须由owner添加Collaborator。未获得写权限时Fork仓库再发Pull Request，不要把token放进文件或URL。大权重使用Release附件；数据/课程原件保持组内分享。提交PR时附新run、配置、split SHA、三指标/逐类、误例、时间显存和共同checkpoint哈希。
+仓库owner可推分支；其他组员公开clone无需授权，写权限须由owner添加Collaborator。未获得写权限时Fork仓库再发Pull Request，不要把token放进文件或URL。大权重、数据和课程原件均在Release完整附件中，避免写入Git历史。提交PR时附新run、配置、split SHA、三指标/逐类、误例、时间显存和共同checkpoint哈希。
 
-原报告使用教师Word模板并保留评分区，平台25分、模型训练40分等评分依据见组内原件。方法与开源实现归属见[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+原报告使用教师Word模板并保留评分区，平台25分、模型训练40分等评分依据见完整附件中的教师原件。方法与开源实现归属见[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

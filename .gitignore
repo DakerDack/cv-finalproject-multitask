@@ -21,3 +21,5 @@ artifacts/*
 !artifacts/teacher_sources/
 artifacts/teacher_sources/*
 !artifacts/teacher_sources/check_*_submission.py
+
+downloads/

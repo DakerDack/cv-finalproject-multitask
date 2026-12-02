@@ -10,5 +10,11 @@
     "sha256": "0efb57b826c2140d4673a34e707aff3de43e14109f54918060b20bc73a0edb54",
     "filename": "best_joint_512.pt",
     "bytes": 48701519
+  },
+  "complete": {
+    "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/handoff-20261202/CV_FinalProject_complete_handoff_20261202.zip",
+    "sha256": "351271a090a3c4065037b126ab8e2d88a2e6567ae61f3f2434d6a9116c08b698",
+    "filename": "CV_FinalProject_complete_handoff_20261202.zip",
+    "bytes": 1559848521
   }
 }

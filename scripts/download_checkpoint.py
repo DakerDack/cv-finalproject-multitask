@@ -1,4 +1,4 @@
-"""Download a published joint checkpoint and verify its SHA256."""
+"""Download a joint checkpoint or the complete handoff, and verify its SHA256."""
 import argparse
 import hashlib
 import json
@@ -15,11 +15,12 @@ def sha(path):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--variant',choices=['final','512'],default='final')
+    p.add_argument('--variant',choices=['final','512','complete'],default='final')
     p.add_argument('--output',type=Path)
     args=p.parse_args()
     meta=json.loads((ROOT/'checkpoint_downloads.json').read_text())[args.variant]
-    out=(args.output or ROOT/'weights'/meta['filename']).resolve()
+    folder='downloads' if args.variant=='complete' else 'weights'
+    out=(args.output or ROOT/folder/meta['filename']).resolve()
     if out.exists():
         if sha(out)!=meta['sha256']:raise FileExistsError(f'Existing file differs; use a new output: {out}')
         print('Already verified:',out);return

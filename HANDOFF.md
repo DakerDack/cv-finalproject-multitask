@@ -34,7 +34,7 @@
 - 原冻结文件/hash、best/last、旧日志、教师原件、原始zip只读保留。所有新文件使用新目录；更新模型意味着旧预测与视频不再是该模型证据。
 - best为joint三指标内部均值候选，内部均值不是教师评分公式；最终同时看三指标、逐类与Pareto取舍。
 - extra训练优先`--init-from best`新优化器。`--resume last`的checkpoint epoch是最后训练轮，不是best，恢复scheduler的T_max也不会自动随CLI延长而重新设计。384早期last没有RNG状态；后两阶段有，仍不保证不同GPU逐bit复现。
-- 不能上传公开课程数据/未知成员资料；旧报告身份待填，不能照历史文件名猜姓名与学号。
+- 项目持有者本次已明确授权将完整课程资料作为公开Release附件分享；这不授权编造未知成员资料，旧报告身份仍待填。
 
 ## 新版本交回与重新交付
 
@@ -44,4 +44,4 @@
 
 ## 交接包与历史记录
 
-`HANDOFF_ORIGINS.json`列复制来源，`CHECKSUMS.json`给本包文件SHA。`HANDOFF_VALIDATION.json`记录这次在复制目录的实测，不把已有环境复用称为全新依赖安装。原正式总ZIP在archive中保持原hash。根progress为追加历史日志，早期“未完成”段落不是当前状态；本交接文件和最终audit为入口。
+Release完整附件中的`HANDOFF_ORIGINS.json`列复制来源，`CHECKSUMS.json`给本包文件SHA。`HANDOFF_VALIDATION.json`记录这次在复制目录的实测，不把已有环境复用称为全新依赖安装。原正式总ZIP在archive中保持原hash。根progress为追加历史日志，早期“未完成”段落不是当前状态；本交接文件和最终audit为入口。
