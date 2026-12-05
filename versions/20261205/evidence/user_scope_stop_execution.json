@@ -1,0 +1,84 @@
+{
+  "status": "COMPLETE_USER_SCOPE_CLOSED",
+  "requested_unix": 1796465976.1893306,
+  "active_training_pid": 90568,
+  "active_run": "research_20261205_perf_none_s44",
+  "suspended_driver_pid": 90444,
+  "suspended_serial_manager_pid": 83600,
+  "actions": [
+    {
+      "pid": 81436,
+      "action": "TERMINATED_IDLE_WAITER_ONLY",
+      "cmd": [
+        "D:\\CV_Experiment3\\.venv\\Scripts\\python.exe",
+        "-u",
+        "research/20261205/run_segmentation_balance_gate.py"
+      ]
+    },
+    {
+      "pid": 83592,
+      "action": "TERMINATED_IDLE_WAITER_ONLY",
+      "cmd": [
+        "D:\\CV_Experiment3\\.venv\\Scripts\\python.exe",
+        "-u",
+        "research/20261205/run_photometric_gate.py"
+      ]
+    },
+    {
+      "pid": 83600,
+      "action": "SUSPENDED_ORCHESTRATOR_ONLY",
+      "cmd": [
+        "D:\\CV_Experiment3\\.venv\\Scripts\\python.exe",
+        "-u",
+        "research/20261205/continue_queue.py"
+      ]
+    },
+    {
+      "pid": 84680,
+      "action": "TERMINATED_IDLE_WAITER_ONLY",
+      "cmd": [
+        "D:\\CV_Experiment3\\.venv\\Scripts\\python.exe",
+        "-u",
+        "research/20261205/evaluate_optional_studies.py"
+      ]
+    },
+    {
+      "pid": 91296,
+      "action": "TERMINATED_IDLE_WAITER_ONLY",
+      "cmd": [
+        "D:\\CV_Experiment3\\.venv\\Scripts\\python.exe",
+        "-u",
+        "research/20261205/run_final_frontier_when_ready.py"
+      ]
+    }
+  ],
+  "user_instruction": "Finish current run normally and save; cancel all unstarted training including HSV/segmentation weighting. No new optimization schemes. Finish validation/freeze/65 exports/report/delivery; no PPT.",
+  "active_process_creation_time": 1796465842.7988575,
+  "active_exit_code": 0,
+  "active_epochs_completed": 24,
+  "cancelled_jobs": [
+    {
+      "run_name": "research_20261205_perf_rot90_s44",
+      "seed": 44,
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "init_from": "outputs/joint_fcos_512_balanced_flip_v1/best_joint.pt",
+      "imgsz": 640,
+      "epochs": 24,
+      "batch_size": 4,
+      "lr": 5e-05,
+      "rotation90": true,
+      "ema_decay": 0.0,
+      "status": "CANCELLED_BY_USER_BEFORE_START",
+      "epochs_completed": 0
+    }
+  ],
+  "active_best_sha256": "e55f9650823128d00b44e7e6f55a2b4682303282f9469afac4bc1d116174fa5c",
+  "training_closed_unix": 1796466784.1161003,
+  "validated_completed_runs": 25,
+  "closed_unix": 1796466943.6230125,
+  "no_further_training": true
+}

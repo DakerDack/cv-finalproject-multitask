@@ -1,0 +1,70 @@
+{
+  "evidence_directory": "research/20261205/performance_confirmation",
+  "selection_note": "Raw rotation has the highest detection AP50 among all four seed42 exploration recipes and improves all three point metrics versus old final. Relative to matched none, segmentation is slightly lower; confirmation retains that tradeoff rather than claiming domination.",
+  "jobs": [
+    {
+      "run_name": "research_20261205_perf_none_s43",
+      "seed": 43,
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "init_from": "outputs/joint_fcos_512_balanced_flip_v1/best_joint.pt",
+      "imgsz": 640,
+      "epochs": 24,
+      "batch_size": 4,
+      "lr": 5E-05,
+      "rotation90": false,
+      "ema_decay": 0.0
+    },
+    {
+      "run_name": "research_20261205_perf_rot90_s43",
+      "seed": 43,
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "init_from": "outputs/joint_fcos_512_balanced_flip_v1/best_joint.pt",
+      "imgsz": 640,
+      "epochs": 24,
+      "batch_size": 4,
+      "lr": 5E-05,
+      "rotation90": true,
+      "ema_decay": 0.0
+    },
+    {
+      "run_name": "research_20261205_perf_none_s44",
+      "seed": 44,
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "init_from": "outputs/joint_fcos_512_balanced_flip_v1/best_joint.pt",
+      "imgsz": 640,
+      "epochs": 24,
+      "batch_size": 4,
+      "lr": 5E-05,
+      "rotation90": false,
+      "ema_decay": 0.0
+    },
+    {
+      "run_name": "research_20261205_perf_rot90_s44",
+      "seed": 44,
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "init_from": "outputs/joint_fcos_512_balanced_flip_v1/best_joint.pt",
+      "imgsz": 640,
+      "epochs": 24,
+      "batch_size": 4,
+      "lr": 5E-05,
+      "rotation90": true,
+      "ema_decay": 0.0
+    }
+  ]
+}

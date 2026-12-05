@@ -1,0 +1,1 @@
+{"shared_stem_changed_after_full_epoch": true, "all_three_losses_positive_weight": [1, 1, 1], "no_frozen_backbone_warmup": true}

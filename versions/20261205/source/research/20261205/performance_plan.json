@@ -1,0 +1,69 @@
+{
+  "evidence_directory": "research/20261205/performance_exploration",
+  "jobs": [
+    {
+      "run_name": "research_20261205_perf_none_s42",
+      "seed": 42,
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "init_from": "outputs/joint_fcos_512_balanced_flip_v1/best_joint.pt",
+      "imgsz": 640,
+      "epochs": 24,
+      "batch_size": 4,
+      "lr": 5E-05,
+      "rotation90": false,
+      "ema_decay": 0.0
+    },
+    {
+      "run_name": "research_20261205_perf_rot90_s42",
+      "seed": 42,
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "init_from": "outputs/joint_fcos_512_balanced_flip_v1/best_joint.pt",
+      "imgsz": 640,
+      "epochs": 24,
+      "batch_size": 4,
+      "lr": 5E-05,
+      "rotation90": true,
+      "ema_decay": 0.0
+    },
+    {
+      "run_name": "research_20261205_perf_ema_s42",
+      "seed": 42,
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "init_from": "outputs/joint_fcos_512_balanced_flip_v1/best_joint.pt",
+      "imgsz": 640,
+      "epochs": 24,
+      "batch_size": 4,
+      "lr": 5E-05,
+      "rotation90": false,
+      "ema_decay": 0.995
+    },
+    {
+      "run_name": "research_20261205_perf_rot90ema_s42",
+      "seed": 42,
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "init_from": "outputs/joint_fcos_512_balanced_flip_v1/best_joint.pt",
+      "imgsz": 640,
+      "epochs": 24,
+      "batch_size": 4,
+      "lr": 5E-05,
+      "rotation90": true,
+      "ema_decay": 0.995
+    }
+  ]
+}

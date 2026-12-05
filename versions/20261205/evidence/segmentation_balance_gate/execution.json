@@ -1,0 +1,9 @@
+{
+  "status": "CANCELLED_BY_USER_BEFORE_TRAINING",
+  "started_unix": 1796462341.892424,
+  "stages": [],
+  "updated_unix": 1796462341.892437,
+  "cancelled_unix": 1796466110.8445618,
+  "training_runs_started": 0,
+  "reason": "User ended optimization; retain plans/tests only, no training results or gate decisions exist."
+}

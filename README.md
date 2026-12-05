@@ -1,3 +1,15 @@
+# 最新最终交付：2026-12-05
+
+**当前模型为共享YOLO11s三任务联合网络，117图验证为1.000000 / 0.968044422 / 0.789335873。**
+
+[查看最终代码、报告、预测和复现说明](versions/20261205/README.md) · [下载最终交付附件](https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/final-20261205)
+
+本轮全部训练已停止；PPT和平台演示/截图/视频由用户取消，身份与真实分工待定。没有隐藏测试得分。新代码在`versions/20261205/source/`，`git pull`即可取得；最终权重与完整证据从上述Release下载。不要用仓库旧根目录FCOS入口误读新YOLO权重。
+
+---
+
+下面是2026-12-02历史交接说明。原附件、原代码和旧成果继续保留，不代表新模型结果。
+
 # CV Final Project — Shared Multitask Vision
 
 本仓库用于计算机视觉课程项目的组员协作和后续优化。一个可训练ResNet18骨干、共享FPN、10类多标签分类、FCOS P2–P5检测和11类语义分割；一次共享骨干前向、联合loss更新，不拼接三个独立模型。

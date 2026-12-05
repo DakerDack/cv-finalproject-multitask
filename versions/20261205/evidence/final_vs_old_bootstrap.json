@@ -1,0 +1,95 @@
+{
+  "metrics_order": [
+    "classification_Macro_mAP",
+    "detection_mAP50",
+    "foreground_mIoU"
+  ],
+  "resampling_unit": "117 images, with replacement; paired across models; all instances/pixels within each image kept together",
+  "seed": 20261205,
+  "samples": 2000,
+  "baseline_point": [
+    0.9831611611861677,
+    0.922979255140809,
+    0.7473461954809333
+  ],
+  "baseline_percentiles_2.5_50_97.5": [
+    [
+      0.9646951650201651,
+      0.8896178071710583,
+      0.7028528124374835
+    ],
+    [
+      0.9840971691510485,
+      0.9236809175242722,
+      0.746265040021983
+    ],
+    [
+      0.9967433378756909,
+      0.9514323740033543,
+      0.7786077496660222
+    ]
+  ],
+  "complete_class_support_draws": 1969,
+  "baseline_complete_support_sensitivity_percentiles": [
+    [
+      0.964649543049543,
+      0.8895423004730785,
+      0.7100856842476779
+    ],
+    [
+      0.9841178229568323,
+      0.9236545004079841,
+      0.7465411332576781
+    ],
+    [
+      0.9968045524516113,
+      0.9514237240404162,
+      0.7786061731367245
+    ]
+  ],
+  "bootstrap_draws_missing_classification_GT_class": 31,
+  "missing_class_rule": "Same nan-excluded class mean as production metric; report missing-class draws rather than treating them as all-ten support.",
+  "baseline_sha256": "3d07453a0c51753c2b9a15f50b4ec0e3cef3114aa5d01985f1b907c07c6dd719",
+  "cached_detection_verified_against_explicit_distinct_copy_resampling": true,
+  "limitations": "Conditional on this already-used development validation set and fixed checkpoint. Percentile intervals omit model-selection bias, new-training variability, geographic clustering and distribution shift; not hidden-test scores or confirmatory significance.",
+  "candidate_point": [
+    1.0,
+    0.9680444220097193,
+    0.7893358731686912
+  ],
+  "candidate_sha256": "dfad4310aaeb49d167208746e61e4b69c539a5ae691aab5657c1bc91eda433f8",
+  "candidate_minus_baseline_percentiles_2.5_50_97.5": [
+    [
+      0.003256662124309129,
+      0.020685975901932264,
+      0.019911798512913588
+    ],
+    [
+      0.0159028308489515,
+      0.044051219805542,
+      0.043394565878575986
+    ],
+    [
+      0.03530483497983493,
+      0.0721845288335919,
+      0.07434679622641915
+    ]
+  ],
+  "paired_difference_complete_support_sensitivity_percentiles": [
+    [
+      0.003195447548388719,
+      0.020702518946491777,
+      0.01994379274280238
+    ],
+    [
+      0.015882177043167744,
+      0.04407711659944902,
+      0.043159346702448254
+    ],
+    [
+      0.03535045695045697,
+      0.07230100575074917,
+      0.070306636196451
+    ]
+  ]
+}

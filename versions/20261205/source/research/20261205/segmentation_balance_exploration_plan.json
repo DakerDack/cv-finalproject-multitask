@@ -1,0 +1,29 @@
+{
+  "trainer": "scripts/train_yolo_balanced_seg.py",
+  "evidence_directory": "research\\20261205\\segmentation_balance_exploration",
+  "jobs": [
+    {
+      "run_name": "research_20261205_yolojoint_balanced312_s42",
+      "seed": 42,
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "init_detector": "artifacts/initialization/20261205_yolo_course/yolo11s_course_80ep.pt",
+      "source_split": "artifacts/initialization/20261205_yolo_course/source_split.json",
+      "imgsz": 640,
+      "epochs": 60,
+      "batch_size": 4,
+      "backbone_lr": 1e-05,
+      "detector_lr": 0.0001,
+      "head_lr": 0.001,
+      "rotation90": true,
+      "classifier_lr": 0.0001,
+      "segmentation_balance": {
+        "training_counts_file": "research\\20261205\\segmentation_training_frequency.json",
+        "training_counts_sha256": "16fedd721e3468eb51b3956f59be952425c1615f64a0f997a882facdac4dccce"
+      }
+    }
+  ]
+}

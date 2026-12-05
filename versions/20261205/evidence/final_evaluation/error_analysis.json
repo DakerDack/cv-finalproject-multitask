@@ -1,0 +1,2247 @@
+{
+  "purpose": "Post-hoc saved validation-output observation only; no model loading, training, test-image access or causal claim.",
+  "evaluation_directory": "D:\\CV_FinalProject\\research\\20261205\\final_evaluation",
+  "checkpoint_sha256": "ed3fa02de9ceda5fcea0fb46994263e33e530754b32b10d6dbe8afbac5887aa4",
+  "validation_images": 117,
+  "classification_map": 1.0,
+  "detection_map50": 0.9680444220097193,
+  "segmentation_miou": 0.7893358731686912,
+  "thresholds": {
+    "classification": 0.5,
+    "detection_operating_confidence": 0.25,
+    "matching_IoU": 0.5,
+    "saved_detection_confidence_floor": 0.001
+  },
+  "native_GT_area_source": {
+    "records_from_saved_native_area_field": 117,
+    "records_from_original_teacher_annotations": 0,
+    "fallback_annotation_file": null,
+    "rounding_or_restored_xyxy_area_used": false
+  },
+  "classification": [
+    {
+      "category_id": 1,
+      "name": "airplane",
+      "AP": 1.0,
+      "TP": 17,
+      "FP": 0,
+      "FN": 0,
+      "TN": 100,
+      "false_negative_images": [],
+      "false_positive_images": []
+    },
+    {
+      "category_id": 2,
+      "name": "ship",
+      "AP": 1.0,
+      "TP": 11,
+      "FP": 0,
+      "FN": 1,
+      "TN": 105,
+      "false_negative_images": [
+        {
+          "image_id": 526,
+          "score": 0.405051589012146
+        }
+      ],
+      "false_positive_images": []
+    },
+    {
+      "category_id": 3,
+      "name": "storage_tank",
+      "AP": 1.0,
+      "TP": 7,
+      "FP": 0,
+      "FN": 0,
+      "TN": 110,
+      "false_negative_images": [],
+      "false_positive_images": []
+    },
+    {
+      "category_id": 4,
+      "name": "baseball_diamond",
+      "AP": 1.0,
+      "TP": 32,
+      "FP": 0,
+      "FN": 1,
+      "TN": 84,
+      "false_negative_images": [
+        {
+          "image_id": 617,
+          "score": 0.17167924344539642
+        }
+      ],
+      "false_positive_images": []
+    },
+    {
+      "category_id": 5,
+      "name": "tennis_court",
+      "AP": 1.0,
+      "TP": 16,
+      "FP": 0,
+      "FN": 0,
+      "TN": 101,
+      "false_negative_images": [],
+      "false_positive_images": []
+    },
+    {
+      "category_id": 6,
+      "name": "basketball_court",
+      "AP": 1.0,
+      "TP": 13,
+      "FP": 0,
+      "FN": 1,
+      "TN": 103,
+      "false_negative_images": [
+        {
+          "image_id": 120,
+          "score": 0.3543732762336731
+        }
+      ],
+      "false_positive_images": []
+    },
+    {
+      "category_id": 7,
+      "name": "ground_track_field",
+      "AP": 0.9999999999999999,
+      "TP": 28,
+      "FP": 1,
+      "FN": 0,
+      "TN": 88,
+      "false_negative_images": [],
+      "false_positive_images": [
+        {
+          "image_id": 361,
+          "score": 0.9291774034500122
+        }
+      ]
+    },
+    {
+      "category_id": 8,
+      "name": "harbor",
+      "AP": 1.0,
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "TN": 113,
+      "false_negative_images": [],
+      "false_positive_images": []
+    },
+    {
+      "category_id": 9,
+      "name": "bridge",
+      "AP": 1.0,
+      "TP": 13,
+      "FP": 0,
+      "FN": 0,
+      "TN": 104,
+      "false_negative_images": [],
+      "false_positive_images": []
+    },
+    {
+      "category_id": 10,
+      "name": "vehicle",
+      "AP": 1.0,
+      "TP": 16,
+      "FP": 0,
+      "FN": 1,
+      "TN": 100,
+      "false_negative_images": [
+        {
+          "image_id": 132,
+          "score": 0.0038630443159490824
+        }
+      ],
+      "false_positive_images": []
+    }
+  ],
+  "segmentation": [
+    {
+      "category_id": 1,
+      "name": "airplane",
+      "IoU": 0.694640359365954,
+      "GT_pixels": 206449,
+      "TP_pixels": 164379,
+      "FN_pixels": 42070,
+      "FP_pixels": 30190,
+      "undersegmentation_FN_per_GT": 0.20377914157976063,
+      "oversegmentation_FP_per_GT": 0.14623466328245716,
+      "predicted_to_GT_pixel_ratio": 0.9424555217026965,
+      "largest_FN_pixel_examples": [
+        {
+          "image_id": 20,
+          "GT_pixels": 34021,
+          "FN_pixels": 9928,
+          "FP_pixels": 7074,
+          "FN_per_GT": 0.29181975838452723
+        },
+        {
+          "image_id": 1,
+          "GT_pixels": 18367,
+          "FN_pixels": 6675,
+          "FP_pixels": 338,
+          "FN_per_GT": 0.36342353133336963
+        },
+        {
+          "image_id": 50,
+          "GT_pixels": 34708,
+          "FN_pixels": 4940,
+          "FP_pixels": 5987,
+          "FN_per_GT": 0.1423302984902616
+        }
+      ],
+      "largest_FP_pixel_examples": [
+        {
+          "image_id": 20,
+          "GT_pixels": 34021,
+          "FN_pixels": 9928,
+          "FP_pixels": 7074,
+          "FN_per_GT": 0.29181975838452723
+        },
+        {
+          "image_id": 50,
+          "GT_pixels": 34708,
+          "FN_pixels": 4940,
+          "FP_pixels": 5987,
+          "FN_per_GT": 0.1423302984902616
+        },
+        {
+          "image_id": 49,
+          "GT_pixels": 15964,
+          "FN_pixels": 3613,
+          "FP_pixels": 2868,
+          "FN_per_GT": 0.22632172387872715
+        }
+      ]
+    },
+    {
+      "category_id": 2,
+      "name": "ship",
+      "IoU": 0.5252291045600088,
+      "GT_pixels": 58609,
+      "TP_pixels": 33299,
+      "FN_pixels": 25310,
+      "FP_pixels": 4790,
+      "undersegmentation_FN_per_GT": 0.4318449384906755,
+      "oversegmentation_FP_per_GT": 0.08172806224300022,
+      "predicted_to_GT_pixel_ratio": 0.6498831237523247,
+      "largest_FN_pixel_examples": [
+        {
+          "image_id": 526,
+          "GT_pixels": 15681,
+          "FN_pixels": 15260,
+          "FP_pixels": 3,
+          "FN_per_GT": 0.9731522224347937
+        },
+        {
+          "image_id": 325,
+          "GT_pixels": 4799,
+          "FN_pixels": 2843,
+          "FP_pixels": 172,
+          "FN_per_GT": 0.5924150864763492
+        },
+        {
+          "image_id": 489,
+          "GT_pixels": 4129,
+          "FN_pixels": 2020,
+          "FP_pixels": 237,
+          "FN_per_GT": 0.4892225720513442
+        }
+      ],
+      "largest_FP_pixel_examples": [
+        {
+          "image_id": 512,
+          "GT_pixels": 7222,
+          "FN_pixels": 1923,
+          "FP_pixels": 1412,
+          "FN_per_GT": 0.26626973137635
+        },
+        {
+          "image_id": 511,
+          "GT_pixels": 10175,
+          "FN_pixels": 732,
+          "FP_pixels": 798,
+          "FN_per_GT": 0.07194103194103194
+        },
+        {
+          "image_id": 297,
+          "GT_pixels": 3839,
+          "FN_pixels": 159,
+          "FP_pixels": 689,
+          "FN_per_GT": 0.04141703568637666
+        }
+      ]
+    },
+    {
+      "category_id": 3,
+      "name": "storage_tank",
+      "IoU": 0.8108464790184555,
+      "GT_pixels": 137272,
+      "TP_pixels": 117966,
+      "FN_pixels": 19306,
+      "FP_pixels": 8213,
+      "undersegmentation_FN_per_GT": 0.1406404802144647,
+      "oversegmentation_FP_per_GT": 0.059830118305262546,
+      "predicted_to_GT_pixel_ratio": 0.9191896380907978,
+      "largest_FN_pixel_examples": [
+        {
+          "image_id": 20,
+          "GT_pixels": 20778,
+          "FN_pixels": 9462,
+          "FP_pixels": 349,
+          "FN_per_GT": 0.455385503898354
+        },
+        {
+          "image_id": 16,
+          "GT_pixels": 19921,
+          "FN_pixels": 4193,
+          "FP_pixels": 450,
+          "FN_per_GT": 0.21048140153606745
+        },
+        {
+          "image_id": 320,
+          "GT_pixels": 29917,
+          "FN_pixels": 1546,
+          "FP_pixels": 1261,
+          "FN_per_GT": 0.051676304442290336
+        }
+      ],
+      "largest_FP_pixel_examples": [
+        {
+          "image_id": 325,
+          "GT_pixels": 28167,
+          "FN_pixels": 385,
+          "FP_pixels": 3119,
+          "FN_per_GT": 0.013668477296126674
+        },
+        {
+          "image_id": 303,
+          "GT_pixels": 24031,
+          "FN_pixels": 837,
+          "FP_pixels": 2668,
+          "FN_per_GT": 0.0348300112354875
+        },
+        {
+          "image_id": 320,
+          "GT_pixels": 29917,
+          "FN_pixels": 1546,
+          "FP_pixels": 1261,
+          "FN_per_GT": 0.051676304442290336
+        }
+      ]
+    },
+    {
+      "category_id": 4,
+      "name": "baseball_diamond",
+      "IoU": 0.8833886035641058,
+      "GT_pixels": 285689,
+      "TP_pixels": 267983,
+      "FN_pixels": 17706,
+      "FP_pixels": 17669,
+      "undersegmentation_FN_per_GT": 0.061976484918915324,
+      "oversegmentation_FP_per_GT": 0.061846973457150956,
+      "predicted_to_GT_pixel_ratio": 0.9998704885382357,
+      "largest_FN_pixel_examples": [
+        {
+          "image_id": 617,
+          "GT_pixels": 4272,
+          "FN_pixels": 4272,
+          "FP_pixels": 0,
+          "FN_per_GT": 1.0
+        },
+        {
+          "image_id": 579,
+          "GT_pixels": 25278,
+          "FN_pixels": 3745,
+          "FP_pixels": 364,
+          "FN_per_GT": 0.1481525437139014
+        },
+        {
+          "image_id": 480,
+          "GT_pixels": 7777,
+          "FN_pixels": 2482,
+          "FP_pixels": 164,
+          "FN_per_GT": 0.3191462003343191
+        }
+      ],
+      "largest_FP_pixel_examples": [
+        {
+          "image_id": 129,
+          "GT_pixels": 4039,
+          "FN_pixels": 27,
+          "FP_pixels": 3931,
+          "FN_per_GT": 0.006684822975984155
+        },
+        {
+          "image_id": 89,
+          "GT_pixels": 11672,
+          "FN_pixels": 141,
+          "FP_pixels": 2099,
+          "FN_per_GT": 0.012080191912268678
+        },
+        {
+          "image_id": 636,
+          "GT_pixels": 14042,
+          "FN_pixels": 517,
+          "FP_pixels": 1276,
+          "FN_per_GT": 0.03681811707733941
+        }
+      ]
+    },
+    {
+      "category_id": 5,
+      "name": "tennis_court",
+      "IoU": 0.9103851104652575,
+      "GT_pixels": 235510,
+      "TP_pixels": 224907,
+      "FN_pixels": 10603,
+      "FP_pixels": 11536,
+      "undersegmentation_FN_per_GT": 0.04502144282620695,
+      "oversegmentation_FP_per_GT": 0.0489830580442444,
+      "predicted_to_GT_pixel_ratio": 1.0039616152180375,
+      "largest_FN_pixel_examples": [
+        {
+          "image_id": 332,
+          "GT_pixels": 33599,
+          "FN_pixels": 4373,
+          "FP_pixels": 998,
+          "FN_per_GT": 0.1301526831155689
+        },
+        {
+          "image_id": 344,
+          "GT_pixels": 55600,
+          "FN_pixels": 1306,
+          "FP_pixels": 1535,
+          "FN_per_GT": 0.023489208633093527
+        },
+        {
+          "image_id": 617,
+          "GT_pixels": 9954,
+          "FN_pixels": 1020,
+          "FP_pixels": 684,
+          "FN_per_GT": 0.1024713682941531
+        }
+      ],
+      "largest_FP_pixel_examples": [
+        {
+          "image_id": 344,
+          "GT_pixels": 55600,
+          "FN_pixels": 1306,
+          "FP_pixels": 1535,
+          "FN_per_GT": 0.023489208633093527
+        },
+        {
+          "image_id": 133,
+          "GT_pixels": 0,
+          "FN_pixels": 0,
+          "FP_pixels": 1332,
+          "FN_per_GT": null
+        },
+        {
+          "image_id": 332,
+          "GT_pixels": 33599,
+          "FN_pixels": 4373,
+          "FP_pixels": 998,
+          "FN_per_GT": 0.1301526831155689
+        }
+      ]
+    },
+    {
+      "category_id": 6,
+      "name": "basketball_court",
+      "IoU": 0.9073309773776665,
+      "GT_pixels": 150889,
+      "TP_pixels": 140698,
+      "FN_pixels": 10191,
+      "FP_pixels": 4179,
+      "undersegmentation_FN_per_GT": 0.06753971462465787,
+      "oversegmentation_FP_per_GT": 0.027695855894067825,
+      "predicted_to_GT_pixel_ratio": 0.96015614126941,
+      "largest_FN_pixel_examples": [
+        {
+          "image_id": 120,
+          "GT_pixels": 2660,
+          "FN_pixels": 2401,
+          "FP_pixels": 0,
+          "FN_per_GT": 0.9026315789473685
+        },
+        {
+          "image_id": 361,
+          "GT_pixels": 3710,
+          "FN_pixels": 1470,
+          "FP_pixels": 54,
+          "FN_per_GT": 0.39622641509433965
+        },
+        {
+          "image_id": 132,
+          "GT_pixels": 27351,
+          "FN_pixels": 1208,
+          "FP_pixels": 520,
+          "FN_per_GT": 0.04416657526233044
+        }
+      ],
+      "largest_FP_pixel_examples": [
+        {
+          "image_id": 138,
+          "GT_pixels": 18219,
+          "FN_pixels": 669,
+          "FP_pixels": 837,
+          "FN_per_GT": 0.03671990778857237
+        },
+        {
+          "image_id": 491,
+          "GT_pixels": 8747,
+          "FN_pixels": 269,
+          "FP_pixels": 569,
+          "FN_per_GT": 0.030753401166114098
+        },
+        {
+          "image_id": 132,
+          "GT_pixels": 27351,
+          "FN_pixels": 1208,
+          "FP_pixels": 520,
+          "FN_per_GT": 0.04416657526233044
+        }
+      ]
+    },
+    {
+      "category_id": 7,
+      "name": "ground_track_field",
+      "IoU": 0.9313770011682051,
+      "GT_pixels": 1160068,
+      "TP_pixels": 1132126,
+      "FN_pixels": 27942,
+      "FP_pixels": 55472,
+      "undersegmentation_FN_per_GT": 0.02408651906612371,
+      "oversegmentation_FP_per_GT": 0.04781788653768572,
+      "predicted_to_GT_pixel_ratio": 1.023731367471562,
+      "largest_FN_pixel_examples": [
+        {
+          "image_id": 458,
+          "GT_pixels": 68548,
+          "FN_pixels": 3552,
+          "FP_pixels": 603,
+          "FN_per_GT": 0.05181770438233063
+        },
+        {
+          "image_id": 459,
+          "GT_pixels": 29941,
+          "FN_pixels": 2672,
+          "FP_pixels": 150,
+          "FN_per_GT": 0.08924217628001736
+        },
+        {
+          "image_id": 636,
+          "GT_pixels": 31116,
+          "FN_pixels": 2536,
+          "FP_pixels": 876,
+          "FN_per_GT": 0.08150147833911814
+        }
+      ],
+      "largest_FP_pixel_examples": [
+        {
+          "image_id": 361,
+          "GT_pixels": 0,
+          "FN_pixels": 0,
+          "FP_pixels": 32963,
+          "FN_per_GT": null
+        },
+        {
+          "image_id": 258,
+          "GT_pixels": 46238,
+          "FN_pixels": 770,
+          "FP_pixels": 4657,
+          "FN_per_GT": 0.01665296941909252
+        },
+        {
+          "image_id": 643,
+          "GT_pixels": 58436,
+          "FN_pixels": 1757,
+          "FP_pixels": 1868,
+          "FN_per_GT": 0.030067081935793005
+        }
+      ]
+    },
+    {
+      "category_id": 8,
+      "name": "harbor",
+      "IoU": 0.7996095796396074,
+      "GT_pixels": 299594,
+      "TP_pixels": 273213,
+      "FN_pixels": 26381,
+      "FP_pixels": 42089,
+      "undersegmentation_FN_per_GT": 0.08805583556413012,
+      "oversegmentation_FP_per_GT": 0.14048679212534296,
+      "predicted_to_GT_pixel_ratio": 1.0524309565612129,
+      "largest_FN_pixel_examples": [
+        {
+          "image_id": 534,
+          "GT_pixels": 89475,
+          "FN_pixels": 9843,
+          "FP_pixels": 15632,
+          "FN_per_GT": 0.11000838222967309
+        },
+        {
+          "image_id": 521,
+          "GT_pixels": 70329,
+          "FN_pixels": 7318,
+          "FP_pixels": 7224,
+          "FN_per_GT": 0.10405380426282188
+        },
+        {
+          "image_id": 274,
+          "GT_pixels": 39030,
+          "FN_pixels": 6198,
+          "FP_pixels": 2931,
+          "FN_per_GT": 0.1588009223674097
+        }
+      ],
+      "largest_FP_pixel_examples": [
+        {
+          "image_id": 536,
+          "GT_pixels": 100760,
+          "FN_pixels": 3022,
+          "FP_pixels": 16302,
+          "FN_per_GT": 0.029992060341405318
+        },
+        {
+          "image_id": 534,
+          "GT_pixels": 89475,
+          "FN_pixels": 9843,
+          "FP_pixels": 15632,
+          "FN_per_GT": 0.11000838222967309
+        },
+        {
+          "image_id": 521,
+          "GT_pixels": 70329,
+          "FN_pixels": 7318,
+          "FP_pixels": 7224,
+          "FN_per_GT": 0.10405380426282188
+        }
+      ]
+    },
+    {
+      "category_id": 9,
+      "name": "bridge",
+      "IoU": 0.7496600757218527,
+      "GT_pixels": 192175,
+      "TP_pixels": 163749,
+      "FN_pixels": 28426,
+      "FP_pixels": 26256,
+      "undersegmentation_FN_per_GT": 0.14791726291140886,
+      "oversegmentation_FP_per_GT": 0.13662547157538701,
+      "predicted_to_GT_pixel_ratio": 0.9887082086639781,
+      "largest_FN_pixel_examples": [
+        {
+          "image_id": 557,
+          "GT_pixels": 35905,
+          "FN_pixels": 6692,
+          "FP_pixels": 3380,
+          "FN_per_GT": 0.18638072691825652
+        },
+        {
+          "image_id": 173,
+          "GT_pixels": 11350,
+          "FN_pixels": 5137,
+          "FP_pixels": 250,
+          "FN_per_GT": 0.4525991189427313
+        },
+        {
+          "image_id": 183,
+          "GT_pixels": 18129,
+          "FN_pixels": 2590,
+          "FP_pixels": 734,
+          "FN_per_GT": 0.1428650228914998
+        }
+      ],
+      "largest_FP_pixel_examples": [
+        {
+          "image_id": 527,
+          "GT_pixels": 15522,
+          "FN_pixels": 1013,
+          "FP_pixels": 4684,
+          "FN_per_GT": 0.06526220847828888
+        },
+        {
+          "image_id": 528,
+          "GT_pixels": 13057,
+          "FN_pixels": 556,
+          "FP_pixels": 4409,
+          "FN_per_GT": 0.04258252278471318
+        },
+        {
+          "image_id": 558,
+          "GT_pixels": 11409,
+          "FN_pixels": 1282,
+          "FP_pixels": 3541,
+          "FN_per_GT": 0.1123674292225436
+        }
+      ]
+    },
+    {
+      "category_id": 10,
+      "name": "vehicle",
+      "IoU": 0.6808914408058002,
+      "GT_pixels": 141810,
+      "TP_pixels": 111944,
+      "FN_pixels": 29866,
+      "FP_pixels": 22598,
+      "undersegmentation_FN_per_GT": 0.21060574007474792,
+      "oversegmentation_FP_per_GT": 0.15935406529863902,
+      "predicted_to_GT_pixel_ratio": 0.9487483252238911,
+      "largest_FN_pixel_examples": [
+        {
+          "image_id": 427,
+          "GT_pixels": 25513,
+          "FN_pixels": 6639,
+          "FP_pixels": 3488,
+          "FN_per_GT": 0.26022027985732765
+        },
+        {
+          "image_id": 412,
+          "GT_pixels": 11017,
+          "FN_pixels": 4120,
+          "FP_pixels": 360,
+          "FN_per_GT": 0.3739675047653626
+        },
+        {
+          "image_id": 426,
+          "GT_pixels": 10866,
+          "FN_pixels": 3295,
+          "FP_pixels": 1137,
+          "FN_per_GT": 0.3032394625437143
+        }
+      ],
+      "largest_FP_pixel_examples": [
+        {
+          "image_id": 427,
+          "GT_pixels": 25513,
+          "FN_pixels": 6639,
+          "FP_pixels": 3488,
+          "FN_per_GT": 0.26022027985732765
+        },
+        {
+          "image_id": 370,
+          "GT_pixels": 8813,
+          "FN_pixels": 1100,
+          "FP_pixels": 3431,
+          "FN_per_GT": 0.12481561329853626
+        },
+        {
+          "image_id": 377,
+          "GT_pixels": 5178,
+          "FN_pixels": 748,
+          "FP_pixels": 2972,
+          "FN_per_GT": 0.14445731942835072
+        }
+      ]
+    }
+  ],
+  "detection": {
+    "totals": {
+      "TP": 628,
+      "FP": 32,
+      "FN": 36,
+      "recall": 0.9457831325301205
+    },
+    "classes": [
+      {
+        "category_id": 1,
+        "name": "airplane",
+        "AP50": 0.9996305600709325,
+        "GT": 129,
+        "TP": 127,
+        "FP": 0,
+        "FN": 2,
+        "recall": 0.9844961240310077,
+        "FN_candidate_decomposition": {
+          "same_class_high_score_claimed_elsewhere": 0,
+          "same_class_low_score_overlap": 2,
+          "other_class_high_score_overlap": 0,
+          "same_class_localization_candidate": 0,
+          "no_nearby_candidate": 0
+        }
+      },
+      {
+        "category_id": 2,
+        "name": "ship",
+        "AP50": 0.8280219141988471,
+        "GT": 55,
+        "TP": 38,
+        "FP": 2,
+        "FN": 17,
+        "recall": 0.6909090909090909,
+        "FN_candidate_decomposition": {
+          "same_class_high_score_claimed_elsewhere": 0,
+          "same_class_low_score_overlap": 9,
+          "other_class_high_score_overlap": 0,
+          "same_class_localization_candidate": 2,
+          "no_nearby_candidate": 6
+        }
+      },
+      {
+        "category_id": 3,
+        "name": "storage_tank",
+        "AP50": 0.9808381185095627,
+        "GT": 113,
+        "TP": 107,
+        "FP": 8,
+        "FN": 6,
+        "recall": 0.9469026548672567,
+        "FN_candidate_decomposition": {
+          "same_class_high_score_claimed_elsewhere": 0,
+          "same_class_low_score_overlap": 5,
+          "other_class_high_score_overlap": 0,
+          "same_class_localization_candidate": 0,
+          "no_nearby_candidate": 1
+        }
+      },
+      {
+        "category_id": 4,
+        "name": "baseball_diamond",
+        "AP50": 0.9943319936832392,
+        "GT": 64,
+        "TP": 62,
+        "FP": 2,
+        "FN": 2,
+        "recall": 0.96875,
+        "FN_candidate_decomposition": {
+          "same_class_high_score_claimed_elsewhere": 0,
+          "same_class_low_score_overlap": 2,
+          "other_class_high_score_overlap": 0,
+          "same_class_localization_candidate": 0,
+          "no_nearby_candidate": 0
+        }
+      },
+      {
+        "category_id": 5,
+        "name": "tennis_court",
+        "AP50": 0.9996287128712871,
+        "GT": 79,
+        "TP": 79,
+        "FP": 2,
+        "FN": 0,
+        "recall": 1.0,
+        "FN_candidate_decomposition": {
+          "same_class_high_score_claimed_elsewhere": 0,
+          "same_class_low_score_overlap": 0,
+          "other_class_high_score_overlap": 0,
+          "same_class_localization_candidate": 0,
+          "no_nearby_candidate": 0
+        }
+      },
+      {
+        "category_id": 6,
+        "name": "basketball_court",
+        "AP50": 1.0,
+        "GT": 28,
+        "TP": 28,
+        "FP": 0,
+        "FN": 0,
+        "recall": 1.0,
+        "FN_candidate_decomposition": {
+          "same_class_high_score_claimed_elsewhere": 0,
+          "same_class_low_score_overlap": 0,
+          "other_class_high_score_overlap": 0,
+          "same_class_localization_candidate": 0,
+          "no_nearby_candidate": 0
+        }
+      },
+      {
+        "category_id": 7,
+        "name": "ground_track_field",
+        "AP50": 1.0,
+        "GT": 28,
+        "TP": 28,
+        "FP": 1,
+        "FN": 0,
+        "recall": 1.0,
+        "FN_candidate_decomposition": {
+          "same_class_high_score_claimed_elsewhere": 0,
+          "same_class_low_score_overlap": 0,
+          "other_class_high_score_overlap": 0,
+          "same_class_localization_candidate": 0,
+          "no_nearby_candidate": 0
+        }
+      },
+      {
+        "category_id": 8,
+        "name": "harbor",
+        "AP50": 0.9861292312600132,
+        "GT": 45,
+        "TP": 44,
+        "FP": 4,
+        "FN": 1,
+        "recall": 0.9777777777777777,
+        "FN_candidate_decomposition": {
+          "same_class_high_score_claimed_elsewhere": 0,
+          "same_class_low_score_overlap": 1,
+          "other_class_high_score_overlap": 0,
+          "same_class_localization_candidate": 0,
+          "no_nearby_candidate": 0
+        }
+      },
+      {
+        "category_id": 9,
+        "name": "bridge",
+        "AP50": 0.9434923492349236,
+        "GT": 23,
+        "TP": 22,
+        "FP": 3,
+        "FN": 1,
+        "recall": 0.9565217391304348,
+        "FN_candidate_decomposition": {
+          "same_class_high_score_claimed_elsewhere": 0,
+          "same_class_low_score_overlap": 0,
+          "other_class_high_score_overlap": 0,
+          "same_class_localization_candidate": 1,
+          "no_nearby_candidate": 0
+        }
+      },
+      {
+        "category_id": 10,
+        "name": "vehicle",
+        "AP50": 0.9483713402683872,
+        "GT": 100,
+        "TP": 93,
+        "FP": 10,
+        "FN": 7,
+        "recall": 0.93,
+        "FN_candidate_decomposition": {
+          "same_class_high_score_claimed_elsewhere": 0,
+          "same_class_low_score_overlap": 5,
+          "other_class_high_score_overlap": 0,
+          "same_class_localization_candidate": 1,
+          "no_nearby_candidate": 1
+        }
+      }
+    ],
+    "FN_candidate_decomposition": {
+      "same_class_high_score_claimed_elsewhere": 0,
+      "same_class_low_score_overlap": 24,
+      "other_class_high_score_overlap": 0,
+      "same_class_localization_candidate": 4,
+      "no_nearby_candidate": 8
+    },
+    "FN_candidate_labels_zh": {
+      "same_class_high_score_claimed_elsewhere": "同类高分重合候选已匹配其他真值（匹配竞争）",
+      "same_class_low_score_overlap": "同类低分候选与真值IoU≥0.5",
+      "other_class_high_score_overlap": "其他类高分候选与真值IoU≥0.5",
+      "same_class_localization_candidate": "同类最大IoU在[0.1,0.5)的定位候选",
+      "no_nearby_candidate": "已保存候选中无上述邻近证据"
+    },
+    "native_area_bins": {
+      "small_native_lt_32_squared": {
+        "TP": 31,
+        "FN": 7,
+        "GT": 38,
+        "recall": 0.8157894736842105
+      },
+      "medium_native_32_to_96_squared": {
+        "TP": 484,
+        "FN": 26,
+        "GT": 510,
+        "recall": 0.9490196078431372
+      },
+      "large_native_ge_96_squared": {
+        "TP": 113,
+        "FN": 3,
+        "GT": 116,
+        "recall": 0.9741379310344828
+      }
+    },
+    "images_with_most_FN": [
+      {
+        "image_id": 526,
+        "FN": 9
+      },
+      {
+        "image_id": 20,
+        "FN": 3
+      },
+      {
+        "image_id": 288,
+        "FN": 3
+      },
+      {
+        "image_id": 489,
+        "FN": 3
+      },
+      {
+        "image_id": 132,
+        "FN": 2
+      }
+    ],
+    "FN_records": [
+      {
+        "image_id": 11,
+        "GT_index": 1,
+        "category_id": 1,
+        "name": "airplane",
+        "box_xyxy_native": [
+          535.0,
+          163.0,
+          589.0,
+          210.0
+        ],
+        "native_area": 2538.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.970142662525177,
+        "candidate": {
+          "prediction_index": 1,
+          "category_id": 1,
+          "class_name": "airplane",
+          "score": 0.08243078738451004,
+          "IoU": 0.970142662525177,
+          "box_xyxy_native": [
+            535.3742065429688,
+            162.32293701171875,
+            589.3953857421875,
+            209.91213989257812
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 16,
+        "GT_index": 7,
+        "category_id": 1,
+        "name": "airplane",
+        "box_xyxy_native": [
+          448.0,
+          292.0,
+          487.0,
+          327.0
+        ],
+        "native_area": 1365.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.8333491086959839,
+        "candidate": {
+          "prediction_index": 23,
+          "category_id": 1,
+          "class_name": "airplane",
+          "score": 0.0019453436834737659,
+          "IoU": 0.8333491086959839,
+          "box_xyxy_native": [
+            444.7652893066406,
+            292.9698791503906,
+            485.1194152832031,
+            328.0087585449219
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 20,
+        "GT_index": 14,
+        "category_id": 3,
+        "name": "storage_tank",
+        "box_xyxy_native": [
+          470.0,
+          450.0,
+          508.0,
+          486.0
+        ],
+        "native_area": 1368.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "no_nearby_candidate",
+        "max_same_class_IoU": 0.05486120283603668,
+        "candidate": {
+          "prediction_index": 27,
+          "category_id": 3,
+          "class_name": "storage_tank",
+          "score": 0.0013586869463324547,
+          "IoU": 0.05486120283603668,
+          "box_xyxy_native": [
+            486.3959655761719,
+            478.20794677734375,
+            529.1257934570312,
+            521.943359375
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": false,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 20,
+        "GT_index": 15,
+        "category_id": 3,
+        "name": "storage_tank",
+        "box_xyxy_native": [
+          487.0,
+          482.0,
+          527.0,
+          519.0
+        ],
+        "native_area": 1480.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.7919492125511169,
+        "candidate": {
+          "prediction_index": 27,
+          "category_id": 3,
+          "class_name": "storage_tank",
+          "score": 0.0013586869463324547,
+          "IoU": 0.7919492125511169,
+          "box_xyxy_native": [
+            486.3959655761719,
+            478.20794677734375,
+            529.1257934570312,
+            521.943359375
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 20,
+        "GT_index": 21,
+        "category_id": 3,
+        "name": "storage_tank",
+        "box_xyxy_native": [
+          690.0,
+          593.0,
+          738.0,
+          640.0
+        ],
+        "native_area": 2256.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.7889059782028198,
+        "candidate": {
+          "prediction_index": 23,
+          "category_id": 3,
+          "class_name": "storage_tank",
+          "score": 0.032303337007761,
+          "IoU": 0.7889059782028198,
+          "box_xyxy_native": [
+            697.7720336914062,
+            591.1832275390625,
+            738.3018188476562,
+            638.9581909179688
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 132,
+        "GT_index": 2,
+        "category_id": 10,
+        "name": "vehicle",
+        "box_xyxy_native": [
+          571.0,
+          516.0,
+          614.0,
+          536.0
+        ],
+        "native_area": 860.0,
+        "native_area_bin": "small_native_lt_32_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.619212806224823,
+        "candidate": {
+          "prediction_index": 2,
+          "category_id": 10,
+          "class_name": "vehicle",
+          "score": 0.023181015625596046,
+          "IoU": 0.619212806224823,
+          "box_xyxy_native": [
+            566.1441040039062,
+            513.1422729492188,
+            620.6897583007812,
+            538.6046142578125
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 132,
+        "GT_index": 3,
+        "category_id": 10,
+        "name": "vehicle",
+        "box_xyxy_native": [
+          698.0,
+          497.0,
+          748.0,
+          523.0
+        ],
+        "native_area": 1300.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.9024028778076172,
+        "candidate": {
+          "prediction_index": 4,
+          "category_id": 10,
+          "class_name": "vehicle",
+          "score": 0.006231707986444235,
+          "IoU": 0.9024028778076172,
+          "box_xyxy_native": [
+            695.9063720703125,
+            495.91778564453125,
+            747.3795166015625,
+            522.7609252929688
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 173,
+        "GT_index": 0,
+        "category_id": 9,
+        "name": "bridge",
+        "box_xyxy_native": [
+          243.0,
+          151.0,
+          528.0,
+          245.0
+        ],
+        "native_area": 26790.0,
+        "native_area_bin": "large_native_ge_96_squared",
+        "candidate_explanation": "same_class_localization_candidate",
+        "max_same_class_IoU": 0.3867526948451996,
+        "candidate": {
+          "prediction_index": 0,
+          "category_id": 9,
+          "class_name": "bridge",
+          "score": 0.7589096426963806,
+          "IoU": 0.3867526948451996,
+          "box_xyxy_native": [
+            263.0995178222656,
+            174.63978576660156,
+            438.1015319824219,
+            233.8454132080078
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": false,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 274,
+        "GT_index": 2,
+        "category_id": 8,
+        "name": "harbor",
+        "box_xyxy_native": [
+          162.0,
+          418.0,
+          256.0,
+          501.0
+        ],
+        "native_area": 7802.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.9198418855667114,
+        "candidate": {
+          "prediction_index": 7,
+          "category_id": 8,
+          "class_name": "harbor",
+          "score": 0.03530853986740112,
+          "IoU": 0.9198418855667114,
+          "box_xyxy_native": [
+            161.72982788085938,
+            419.2301940917969,
+            254.88031005859375,
+            505.6435546875
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 288,
+        "GT_index": 2,
+        "category_id": 3,
+        "name": "storage_tank",
+        "box_xyxy_native": [
+          744.0,
+          274.0,
+          762.0,
+          292.0
+        ],
+        "native_area": 324.0,
+        "native_area_bin": "small_native_lt_32_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.7654282450675964,
+        "candidate": {
+          "prediction_index": 10,
+          "category_id": 3,
+          "class_name": "storage_tank",
+          "score": 0.03197040408849716,
+          "IoU": 0.7654282450675964,
+          "box_xyxy_native": [
+            743.0111083984375,
+            272.7832946777344,
+            760.60205078125,
+            290.6853332519531
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 288,
+        "GT_index": 3,
+        "category_id": 3,
+        "name": "storage_tank",
+        "box_xyxy_native": [
+          776.0,
+          276.0,
+          793.0,
+          292.0
+        ],
+        "native_area": 272.0,
+        "native_area_bin": "small_native_lt_32_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.7865781188011169,
+        "candidate": {
+          "prediction_index": 7,
+          "category_id": 3,
+          "class_name": "storage_tank",
+          "score": 0.13768966495990753,
+          "IoU": 0.7865781188011169,
+          "box_xyxy_native": [
+            775.9693603515625,
+            274.4972839355469,
+            793.1566772460938,
+            289.9007568359375
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 288,
+        "GT_index": 4,
+        "category_id": 3,
+        "name": "storage_tank",
+        "box_xyxy_native": [
+          759.0,
+          290.0,
+          777.0,
+          308.0
+        ],
+        "native_area": 324.0,
+        "native_area_bin": "small_native_lt_32_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.8314192295074463,
+        "candidate": {
+          "prediction_index": 6,
+          "category_id": 3,
+          "class_name": "storage_tank",
+          "score": 0.14076490700244904,
+          "IoU": 0.6139655709266663,
+          "box_xyxy_native": [
+            760.9815673828125,
+            288.781982421875,
+            775.8430786132812,
+            304.133056640625
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 303,
+        "GT_index": 2,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          539.0,
+          321.0,
+          593.0,
+          378.0
+        ],
+        "native_area": 3078.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.8981619477272034,
+        "candidate": {
+          "prediction_index": 26,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.22836200892925262,
+          "IoU": 0.8981619477272034,
+          "box_xyxy_native": [
+            539.6329345703125,
+            319.7381286621094,
+            590.3621215820312,
+            376.62945556640625
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 303,
+        "GT_index": 4,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          485.0,
+          156.0,
+          527.0,
+          200.0
+        ],
+        "native_area": 1848.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.9088538289070129,
+        "candidate": {
+          "prediction_index": 38,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.007401055656373501,
+          "IoU": 0.9088538289070129,
+          "box_xyxy_native": [
+            482.708251953125,
+            156.5395050048828,
+            526.8351440429688,
+            198.7902069091797
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 325,
+        "GT_index": 31,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          34.0,
+          257.0,
+          78.0,
+          355.0
+        ],
+        "native_area": 4312.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.8723918199539185,
+        "candidate": {
+          "prediction_index": 32,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.02082659676671028,
+          "IoU": 0.8723918199539185,
+          "box_xyxy_native": [
+            35.51420211791992,
+            250.2723388671875,
+            79.41897583007812,
+            355.59674072265625
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 426,
+        "GT_index": 6,
+        "category_id": 10,
+        "name": "vehicle",
+        "box_xyxy_native": [
+          710.0,
+          507.0,
+          761.0,
+          557.0
+        ],
+        "native_area": 2550.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_localization_candidate",
+        "max_same_class_IoU": 0.1560819298028946,
+        "candidate": {
+          "prediction_index": 2,
+          "category_id": 10,
+          "class_name": "vehicle",
+          "score": 0.8083711266517639,
+          "IoU": 0.1560819298028946,
+          "box_xyxy_native": [
+            735.956787109375,
+            482.9205017089844,
+            782.5704956054688,
+            533.4434814453125
+          ],
+          "already_matched_GT_index": 5
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": false,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 426,
+        "GT_index": 7,
+        "category_id": 10,
+        "name": "vehicle",
+        "box_xyxy_native": [
+          665.0,
+          535.0,
+          719.0,
+          589.0
+        ],
+        "native_area": 2916.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "no_nearby_candidate",
+        "max_same_class_IoU": 0.0,
+        "candidate": {
+          "prediction_index": 0,
+          "category_id": 10,
+          "class_name": "vehicle",
+          "score": 0.8396785855293274,
+          "IoU": 0.0,
+          "box_xyxy_native": [
+            634.6008911132812,
+            596.0059814453125,
+            684.5064697265625,
+            643.2570190429688
+          ],
+          "already_matched_GT_index": 8
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": false,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 427,
+        "GT_index": 7,
+        "category_id": 10,
+        "name": "vehicle",
+        "box_xyxy_native": [
+          694.0,
+          25.0,
+          736.0,
+          70.0
+        ],
+        "native_area": 1890.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.7232709527015686,
+        "candidate": {
+          "prediction_index": 46,
+          "category_id": 10,
+          "class_name": "vehicle",
+          "score": 0.001246786443516612,
+          "IoU": 0.7232709527015686,
+          "box_xyxy_native": [
+            697.0253295898438,
+            30.04099464416504,
+            742.54638671875,
+            70.03671264648438
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 427,
+        "GT_index": 20,
+        "category_id": 10,
+        "name": "vehicle",
+        "box_xyxy_native": [
+          394.0,
+          590.0,
+          440.0,
+          642.0
+        ],
+        "native_area": 2392.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.8659440875053406,
+        "candidate": {
+          "prediction_index": 22,
+          "category_id": 10,
+          "class_name": "vehicle",
+          "score": 0.12757278978824615,
+          "IoU": 0.8659440875053406,
+          "box_xyxy_native": [
+            395.4158935546875,
+            589.5014038085938,
+            436.24139404296875,
+            642.9606323242188
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 450,
+        "GT_index": 4,
+        "category_id": 10,
+        "name": "vehicle",
+        "box_xyxy_native": [
+          648.0,
+          635.0,
+          696.0,
+          669.0
+        ],
+        "native_area": 1632.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.8700944185256958,
+        "candidate": {
+          "prediction_index": 5,
+          "category_id": 10,
+          "class_name": "vehicle",
+          "score": 0.19223535060882568,
+          "IoU": 0.8700944185256958,
+          "box_xyxy_native": [
+            646.7000122070312,
+            634.9774169921875,
+            696.7705078125,
+            665.7581176757812
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 480,
+        "GT_index": 1,
+        "category_id": 4,
+        "name": "baseball_diamond",
+        "box_xyxy_native": [
+          406.0,
+          99.0,
+          482.0,
+          155.0
+        ],
+        "native_area": 4256.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.9057760238647461,
+        "candidate": {
+          "prediction_index": 2,
+          "category_id": 4,
+          "class_name": "baseball_diamond",
+          "score": 0.009332668036222458,
+          "IoU": 0.9057760238647461,
+          "box_xyxy_native": [
+            399.6025695800781,
+            99.26610565185547,
+            482.24517822265625,
+            154.35044860839844
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 489,
+        "GT_index": 0,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          228.0,
+          101.0,
+          253.0,
+          114.0
+        ],
+        "native_area": 325.0,
+        "native_area_bin": "small_native_lt_32_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.888740599155426,
+        "candidate": {
+          "prediction_index": 4,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.09923645108938217,
+          "IoU": 0.888740599155426,
+          "box_xyxy_native": [
+            227.6309814453125,
+            100.0373764038086,
+            253.58494567871094,
+            113.87854766845703
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 489,
+        "GT_index": 5,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          871.0,
+          103.0,
+          949.0,
+          114.0
+        ],
+        "native_area": 858.0,
+        "native_area_bin": "small_native_lt_32_squared",
+        "candidate_explanation": "same_class_localization_candidate",
+        "max_same_class_IoU": 0.4164154827594757,
+        "candidate": {
+          "prediction_index": 7,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.0020504186395555735,
+          "IoU": 0.4164154827594757,
+          "box_xyxy_native": [
+            863.5755004882812,
+            99.82242584228516,
+            948.4510498046875,
+            123.8564682006836
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": false,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 489,
+        "GT_index": 6,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          720.0,
+          30.0,
+          797.0,
+          42.0
+        ],
+        "native_area": 924.0,
+        "native_area_bin": "small_native_lt_32_squared",
+        "candidate_explanation": "same_class_localization_candidate",
+        "max_same_class_IoU": 0.4542737901210785,
+        "candidate": {
+          "prediction_index": 5,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.03680086508393288,
+          "IoU": 0.4542737901210785,
+          "box_xyxy_native": [
+            712.0377197265625,
+            26.467254638671875,
+            798.846923828125,
+            49.898128509521484
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": false,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 512,
+        "GT_index": 2,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          657.0,
+          526.0,
+          704.0,
+          559.0
+        ],
+        "native_area": 1551.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "no_nearby_candidate",
+        "max_same_class_IoU": 0.0,
+        "candidate": {
+          "prediction_index": 0,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.8839244842529297,
+          "IoU": 0.0,
+          "box_xyxy_native": [
+            123.1156005859375,
+            363.2384033203125,
+            175.08822631835938,
+            406.537841796875
+          ],
+          "already_matched_GT_index": 1
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": false,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 512,
+        "GT_index": 9,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          1064.0,
+          363.0,
+          1116.0,
+          405.0
+        ],
+        "native_area": 2184.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.8763155341148376,
+        "candidate": {
+          "prediction_index": 10,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.15823015570640564,
+          "IoU": 0.8763155341148376,
+          "box_xyxy_native": [
+            1062.68408203125,
+            360.8194274902344,
+            1116.3812255859375,
+            402.92022705078125
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 526,
+        "GT_index": 0,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          28.0,
+          18.0,
+          121.0,
+          56.0
+        ],
+        "native_area": 3534.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.9164870381355286,
+        "candidate": {
+          "prediction_index": 3,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.012160497717559338,
+          "IoU": 0.9164870381355286,
+          "box_xyxy_native": [
+            29.448881149291992,
+            16.25367546081543,
+            121.70974731445312,
+            56.800621032714844
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 526,
+        "GT_index": 1,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          43.0,
+          68.0,
+          104.0,
+          98.0
+        ],
+        "native_area": 1830.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.8280619978904724,
+        "candidate": {
+          "prediction_index": 1,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.16381123661994934,
+          "IoU": 0.8280619978904724,
+          "box_xyxy_native": [
+            40.17152786254883,
+            64.18331146240234,
+            104.74691772460938,
+            97.62543487548828
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 526,
+        "GT_index": 2,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          127.0,
+          44.0,
+          196.0,
+          76.0
+        ],
+        "native_area": 2208.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "no_nearby_candidate",
+        "max_same_class_IoU": 0.0006418151897378266,
+        "candidate": {
+          "prediction_index": 0,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.5223541259765625,
+          "IoU": 0.0006418151897378266,
+          "box_xyxy_native": [
+            195.74755859375,
+            63.65517807006836,
+            269.68206787109375,
+            99.50627136230469
+          ],
+          "already_matched_GT_index": 3
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": false,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 526,
+        "GT_index": 4,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          250.0,
+          143.0,
+          350.0,
+          193.0
+        ],
+        "native_area": 5000.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "no_nearby_candidate",
+        "max_same_class_IoU": 0.0,
+        "candidate": {
+          "prediction_index": 0,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.5223541259765625,
+          "IoU": 0.0,
+          "box_xyxy_native": [
+            195.74755859375,
+            63.65517807006836,
+            269.68206787109375,
+            99.50627136230469
+          ],
+          "already_matched_GT_index": 3
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": false,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 526,
+        "GT_index": 5,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          371.0,
+          204.0,
+          471.0,
+          269.0
+        ],
+        "native_area": 6500.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "no_nearby_candidate",
+        "max_same_class_IoU": 0.0,
+        "candidate": {
+          "prediction_index": 0,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.5223541259765625,
+          "IoU": 0.0,
+          "box_xyxy_native": [
+            195.74755859375,
+            63.65517807006836,
+            269.68206787109375,
+            99.50627136230469
+          ],
+          "already_matched_GT_index": 3
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": false,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 526,
+        "GT_index": 6,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          506.0,
+          202.0,
+          584.0,
+          256.0
+        ],
+        "native_area": 4212.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.8962167501449585,
+        "candidate": {
+          "prediction_index": 2,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.07972288876771927,
+          "IoU": 0.8962167501449585,
+          "box_xyxy_native": [
+            502.0369873046875,
+            204.07769775390625,
+            583.7998657226562,
+            254.9188995361328
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 526,
+        "GT_index": 7,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          608.0,
+          265.0,
+          721.0,
+          341.0
+        ],
+        "native_area": 8588.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.8738389611244202,
+        "candidate": {
+          "prediction_index": 4,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.0064673833549022675,
+          "IoU": 0.8738389611244202,
+          "box_xyxy_native": [
+            609.1874389648438,
+            272.3042907714844,
+            723.2440795898438,
+            341.41943359375
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 526,
+        "GT_index": 8,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          745.0,
+          355.0,
+          864.0,
+          452.0
+        ],
+        "native_area": 11543.0,
+        "native_area_bin": "large_native_ge_96_squared",
+        "candidate_explanation": "no_nearby_candidate",
+        "max_same_class_IoU": 0.0,
+        "candidate": {
+          "prediction_index": 0,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.5223541259765625,
+          "IoU": 0.0,
+          "box_xyxy_native": [
+            195.74755859375,
+            63.65517807006836,
+            269.68206787109375,
+            99.50627136230469
+          ],
+          "already_matched_GT_index": 3
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": false,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 526,
+        "GT_index": 9,
+        "category_id": 2,
+        "name": "ship",
+        "box_xyxy_native": [
+          719.0,
+          435.0,
+          815.0,
+          538.0
+        ],
+        "native_area": 9888.0,
+        "native_area_bin": "large_native_ge_96_squared",
+        "candidate_explanation": "no_nearby_candidate",
+        "max_same_class_IoU": 0.0,
+        "candidate": {
+          "prediction_index": 0,
+          "category_id": 2,
+          "class_name": "ship",
+          "score": 0.5223541259765625,
+          "IoU": 0.0,
+          "box_xyxy_native": [
+            195.74755859375,
+            63.65517807006836,
+            269.68206787109375,
+            99.50627136230469
+          ],
+          "already_matched_GT_index": 3
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": false,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      },
+      {
+        "image_id": 579,
+        "GT_index": 1,
+        "category_id": 4,
+        "name": "baseball_diamond",
+        "box_xyxy_native": [
+          744.0,
+          129.0,
+          802.0,
+          187.0
+        ],
+        "native_area": 3364.0,
+        "native_area_bin": "medium_native_32_to_96_squared",
+        "candidate_explanation": "same_class_low_score_overlap",
+        "max_same_class_IoU": 0.9057197570800781,
+        "candidate": {
+          "prediction_index": 4,
+          "category_id": 4,
+          "class_name": "baseball_diamond",
+          "score": 0.010063440538942814,
+          "IoU": 0.9057197570800781,
+          "box_xyxy_native": [
+            745.3523559570312,
+            127.99308776855469,
+            804.7936401367188,
+            187.7013397216797
+          ],
+          "already_matched_GT_index": null
+        },
+        "overlap_flags": {
+          "same_class_low_score_IoU_ge_0.5": true,
+          "other_class_high_score_IoU_ge_0.5": false,
+          "same_class_high_score_IoU_ge_0.5": false
+        }
+      }
+    ]
+  },
+  "conservation_assertions": "PASS: every class TP/FP/FN and classification confusion equals metrics.json; segmentation counts sum to global totals; area bins and disjoint FN decomposition conserve all GT/TP/FN.",
+  "limitations": [
+    "FN category order is matching competition, low-score same-class overlap, wrong-class high-score overlap, same-class IoU [0.1,0.5), no listed evidence. Each FN has exactly one primary category; overlap flags retain other observations.",
+    "One low-score or wrong-class prediction may support observations for multiple FN; these are not additional TP or a promised threshold-recovery count.",
+    "Same-class high-score boxes already assigned to another GT have a separate competition category so they are not falsely called absent.",
+    "Only post-NMS top-k/max-det-truncated predictions saved by evaluation are visible; omitted raw candidates cannot be diagnosed.",
+    "Area bins use original teacher bbox w*h (saved field or original annotation fallback), never inverse-transformed float32 xyxy areas; this is not resized feature-space area or COCO area-specific AP.",
+    "Segmentation FN/GT and FP/GT describe omitted and extra pixels; they do not establish a causal boundary/representation mechanism."
+  ]
+}

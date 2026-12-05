@@ -1,0 +1,1060 @@
+{
+  "checkpoint": "D:\\CV_FinalProject\\artifacts\\final_model_20261205_v2\\best_joint.pt",
+  "checkpoint_sha256": "ed3fa02de9ceda5fcea0fb46994263e33e530754b32b10d6dbe8afbac5887aa4",
+  "checkpoint_epoch": 28,
+  "config": {
+    "run_name": "research_20261205_yolojoint_loss312_s44",
+    "seed": 44,
+    "weights": [
+      3,
+      1,
+      2
+    ],
+    "init_detector": "artifacts/initialization/20261205_yolo_course/yolo11s_course_80ep.pt",
+    "source_split": "artifacts/initialization/20261205_yolo_course/source_split.json",
+    "imgsz": 640,
+    "epochs": 60,
+    "batch_size": 4,
+    "backbone_lr": 1e-05,
+    "detector_lr": 0.0001,
+    "head_lr": 0.001,
+    "rotation90": 1,
+    "classifier_lr": 0.0001,
+    "model_type": "yolo_joint",
+    "architecture": "SharedYOLO11s_3Task_Joint",
+    "yolo_architecture": {
+      "nc": 10,
+      "scales": {
+        "n": [
+          0.5,
+          0.25,
+          1024
+        ],
+        "s": [
+          0.5,
+          0.5,
+          1024
+        ],
+        "m": [
+          0.5,
+          1.0,
+          512
+        ],
+        "l": [
+          1.0,
+          1.0,
+          512
+        ],
+        "x": [
+          1.0,
+          1.5,
+          512
+        ]
+      },
+      "backbone": [
+        [
+          -1,
+          1,
+          "Conv",
+          [
+            64,
+            3,
+            2
+          ]
+        ],
+        [
+          -1,
+          1,
+          "Conv",
+          [
+            128,
+            3,
+            2
+          ]
+        ],
+        [
+          -1,
+          2,
+          "C3k2",
+          [
+            256,
+            0,
+            0.25
+          ]
+        ],
+        [
+          -1,
+          1,
+          "Conv",
+          [
+            256,
+            3,
+            2
+          ]
+        ],
+        [
+          -1,
+          2,
+          "C3k2",
+          [
+            512,
+            0,
+            0.25
+          ]
+        ],
+        [
+          -1,
+          1,
+          "Conv",
+          [
+            512,
+            3,
+            2
+          ]
+        ],
+        [
+          -1,
+          2,
+          "C3k2",
+          [
+            512,
+            1
+          ]
+        ],
+        [
+          -1,
+          1,
+          "Conv",
+          [
+            1024,
+            3,
+            2
+          ]
+        ],
+        [
+          -1,
+          2,
+          "C3k2",
+          [
+            1024,
+            1
+          ]
+        ],
+        [
+          -1,
+          1,
+          "SPPF",
+          [
+            1024,
+            5
+          ]
+        ],
+        [
+          -1,
+          2,
+          "C2PSA",
+          [
+            1024
+          ]
+        ]
+      ],
+      "head": [
+        [
+          -1,
+          1,
+          "nn.Upsample",
+          [
+            "None",
+            2,
+            "nearest"
+          ]
+        ],
+        [
+          [
+            -1,
+            6
+          ],
+          1,
+          "Concat",
+          [
+            1
+          ]
+        ],
+        [
+          -1,
+          2,
+          "C3k2",
+          [
+            512,
+            0
+          ]
+        ],
+        [
+          -1,
+          1,
+          "nn.Upsample",
+          [
+            "None",
+            2,
+            "nearest"
+          ]
+        ],
+        [
+          [
+            -1,
+            4
+          ],
+          1,
+          "Concat",
+          [
+            1
+          ]
+        ],
+        [
+          -1,
+          2,
+          "C3k2",
+          [
+            256,
+            0
+          ]
+        ],
+        [
+          -1,
+          1,
+          "Conv",
+          [
+            256,
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            -1,
+            13
+          ],
+          1,
+          "Concat",
+          [
+            1
+          ]
+        ],
+        [
+          -1,
+          2,
+          "C3k2",
+          [
+            512,
+            0
+          ]
+        ],
+        [
+          -1,
+          1,
+          "Conv",
+          [
+            512,
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            -1,
+            10
+          ],
+          1,
+          "Concat",
+          [
+            1
+          ]
+        ],
+        [
+          -1,
+          2,
+          "C3k2",
+          [
+            1024,
+            1
+          ]
+        ],
+        [
+          [
+            16,
+            19,
+            22
+          ],
+          1,
+          "Detect",
+          [
+            "nc"
+          ]
+        ]
+      ],
+      "scale": "s",
+      "yaml_file": "yolo11s.yaml",
+      "ch": 3,
+      "channels": 3
+    },
+    "split_sha256": "efc80c5c5d08ba3df74daa5e167bc0034d2a45d33cbc8c76dc69d808d58b17d1",
+    "parameters": 9892503,
+    "cls_weight": 3,
+    "det_weight": 1,
+    "seg_weight": 2,
+    "initial_checkpoint_sha256": "6cf862037ebce9c9c8f62dcfb1889c63d62590b1f680c9e34a20a032a73a2549",
+    "source_split_sha256": "9d25d8e0d42f6994ebc8f2fb2a14d2bb60f63b71584964575c668a86ac7e0a0e",
+    "pretrained_source": "Existing course YOLO11s detector trained on identical 468 IDs; historical COCO initialization. Independent MIL classification towers copy detector class towers; segmentation head random. No new datasets or weight downloads.",
+    "classifier_type": "independent_multiscale_spatial_towers_global_max_MIL",
+    "learning_rates": {
+      "shared": 1e-05,
+      "detection_head": 0.0001,
+      "classification_head": 0.0001,
+      "new_segmentation_head": 0.001
+    },
+    "parameter_groups": [
+      8608384,
+      823262,
+      183326,
+      277515
+    ],
+    "detector_internal_gains": {
+      "box": 7.5,
+      "cls": 0.5,
+      "dfl": 1.5
+    },
+    "detector_class_weights": null,
+    "runtime": {
+      "torch": "2.11.0+cu128",
+      "cuda": "12.8",
+      "ultralytics": "8.4.192",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+      "numpy": "2.5.2",
+      "torch_threads": 4,
+      "deterministic_algorithms": 0
+    },
+    "command": [
+      "D:\\CV_Experiment3\\.venv\\Scripts\\python.exe",
+      "scripts/train_yolo_joint.py",
+      "--config",
+      "research\\20261205\\yolo_confirmation\\research_20261205_yolojoint_loss312_s44.json"
+    ],
+    "classification_detection_logit_mix_beta": 0.75,
+    "detection_image_prior_alpha": 0.0,
+    "segmentation_background_bias": 1.0,
+    "segmentation_image_prior_gamma": 1.0
+  },
+  "split_sha256": "efc80c5c5d08ba3df74daa5e167bc0034d2a45d33cbc8c76dc69d808d58b17d1",
+  "validation_images": 117,
+  "device": "cpu",
+  "backbone_forward_calls": 117,
+  "test_data_used": 0,
+  "evaluation_seconds": 84.84814410000399,
+  "forward_seconds_including_device_copy": 62.68439219998254,
+  "classification_map": 1.0,
+  "detection_map50": 0.9680444220097193,
+  "segmentation_miou": 0.7893358731686912,
+  "classification": [
+    {
+      "category_id": 1,
+      "name": "airplane",
+      "AP": 1.0,
+      "TP": 17,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "TN": 100,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "category_id": 2,
+      "name": "ship",
+      "AP": 1.0,
+      "TP": 11,
+      "FP": 0,
+      "FN": 1,
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "F1": 0.9565217391304348,
+      "TN": 105,
+      "sensitivity": 0.9166666666666666,
+      "specificity": 1.0,
+      "accuracy": 0.9914529914529915
+    },
+    {
+      "category_id": 3,
+      "name": "storage_tank",
+      "AP": 1.0,
+      "TP": 7,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "TN": 110,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "category_id": 4,
+      "name": "baseball_diamond",
+      "AP": 1.0,
+      "TP": 32,
+      "FP": 0,
+      "FN": 1,
+      "precision": 1.0,
+      "recall": 0.9696969696969697,
+      "F1": 0.9846153846153847,
+      "TN": 84,
+      "sensitivity": 0.9696969696969697,
+      "specificity": 1.0,
+      "accuracy": 0.9914529914529915
+    },
+    {
+      "category_id": 5,
+      "name": "tennis_court",
+      "AP": 1.0,
+      "TP": 16,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "TN": 101,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "category_id": 6,
+      "name": "basketball_court",
+      "AP": 1.0,
+      "TP": 13,
+      "FP": 0,
+      "FN": 1,
+      "precision": 1.0,
+      "recall": 0.9285714285714286,
+      "F1": 0.9629629629629629,
+      "TN": 103,
+      "sensitivity": 0.9285714285714286,
+      "specificity": 1.0,
+      "accuracy": 0.9914529914529915
+    },
+    {
+      "category_id": 7,
+      "name": "ground_track_field",
+      "AP": 0.9999999999999999,
+      "TP": 28,
+      "FP": 1,
+      "FN": 0,
+      "precision": 0.9655172413793104,
+      "recall": 1.0,
+      "F1": 0.9824561403508771,
+      "TN": 88,
+      "sensitivity": 1.0,
+      "specificity": 0.9887640449438202,
+      "accuracy": 0.9914529914529915
+    },
+    {
+      "category_id": 8,
+      "name": "harbor",
+      "AP": 1.0,
+      "TP": 4,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "TN": 113,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "category_id": 9,
+      "name": "bridge",
+      "AP": 1.0,
+      "TP": 13,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "TN": 104,
+      "sensitivity": 1.0,
+      "specificity": 1.0,
+      "accuracy": 1.0
+    },
+    {
+      "category_id": 10,
+      "name": "vehicle",
+      "AP": 1.0,
+      "TP": 16,
+      "FP": 0,
+      "FN": 1,
+      "precision": 1.0,
+      "recall": 0.9411764705882353,
+      "F1": 0.9696969696969697,
+      "TN": 100,
+      "sensitivity": 0.9411764705882353,
+      "specificity": 1.0,
+      "accuracy": 0.9914529914529915
+    }
+  ],
+  "detection": [
+    {
+      "category_id": 1,
+      "name": "airplane",
+      "GT": 129,
+      "AP50": 0.9996305600709325,
+      "TP": 127,
+      "FP": 0,
+      "FN": 2,
+      "precision": 1.0,
+      "recall": 0.9844961240310077,
+      "F1": 0.9921875
+    },
+    {
+      "category_id": 2,
+      "name": "ship",
+      "GT": 55,
+      "AP50": 0.8280219141988471,
+      "TP": 38,
+      "FP": 2,
+      "FN": 17,
+      "precision": 0.95,
+      "recall": 0.6909090909090909,
+      "F1": 0.8
+    },
+    {
+      "category_id": 3,
+      "name": "storage_tank",
+      "GT": 113,
+      "AP50": 0.9808381185095627,
+      "TP": 107,
+      "FP": 8,
+      "FN": 6,
+      "precision": 0.9304347826086956,
+      "recall": 0.9469026548672567,
+      "F1": 0.9385964912280702
+    },
+    {
+      "category_id": 4,
+      "name": "baseball_diamond",
+      "GT": 64,
+      "AP50": 0.9943319936832392,
+      "TP": 62,
+      "FP": 2,
+      "FN": 2,
+      "precision": 0.96875,
+      "recall": 0.96875,
+      "F1": 0.96875
+    },
+    {
+      "category_id": 5,
+      "name": "tennis_court",
+      "GT": 79,
+      "AP50": 0.9996287128712871,
+      "TP": 79,
+      "FP": 2,
+      "FN": 0,
+      "precision": 0.9753086419753086,
+      "recall": 1.0,
+      "F1": 0.9875
+    },
+    {
+      "category_id": 6,
+      "name": "basketball_court",
+      "GT": 28,
+      "AP50": 1.0,
+      "TP": 28,
+      "FP": 0,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0
+    },
+    {
+      "category_id": 7,
+      "name": "ground_track_field",
+      "GT": 28,
+      "AP50": 1.0,
+      "TP": 28,
+      "FP": 1,
+      "FN": 0,
+      "precision": 0.9655172413793104,
+      "recall": 1.0,
+      "F1": 0.9824561403508771
+    },
+    {
+      "category_id": 8,
+      "name": "harbor",
+      "GT": 45,
+      "AP50": 0.9861292312600132,
+      "TP": 44,
+      "FP": 4,
+      "FN": 1,
+      "precision": 0.9166666666666666,
+      "recall": 0.9777777777777777,
+      "F1": 0.946236559139785
+    },
+    {
+      "category_id": 9,
+      "name": "bridge",
+      "GT": 23,
+      "AP50": 0.9434923492349236,
+      "TP": 22,
+      "FP": 3,
+      "FN": 1,
+      "precision": 0.88,
+      "recall": 0.9565217391304348,
+      "F1": 0.9166666666666666
+    },
+    {
+      "category_id": 10,
+      "name": "vehicle",
+      "GT": 100,
+      "AP50": 0.9483713402683872,
+      "TP": 93,
+      "FP": 10,
+      "FN": 7,
+      "precision": 0.9029126213592233,
+      "recall": 0.93,
+      "F1": 0.916256157635468
+    }
+  ],
+  "segmentation": [
+    {
+      "category_id": 1,
+      "name": "airplane",
+      "GT_pixels": 206449,
+      "IoU": 0.694640359365954,
+      "Dice": 0.8198085871457141,
+      "TP": 164379,
+      "FP": 30190,
+      "FN": 42070,
+      "precision": 0.8448365361388505,
+      "recall": 0.7962208584202394,
+      "F1": 0.8198085871457141
+    },
+    {
+      "category_id": 2,
+      "name": "ship",
+      "GT_pixels": 58609,
+      "IoU": 0.5252291045600088,
+      "Dice": 0.688721586796004,
+      "TP": 33299,
+      "FP": 4790,
+      "FN": 25310,
+      "precision": 0.8742419071122897,
+      "recall": 0.5681550615093245,
+      "F1": 0.688721586796004
+    },
+    {
+      "category_id": 3,
+      "name": "storage_tank",
+      "GT_pixels": 137272,
+      "IoU": 0.8108464790184555,
+      "Dice": 0.8955441429336005,
+      "TP": 117966,
+      "FP": 8213,
+      "FN": 19306,
+      "precision": 0.9349099295445359,
+      "recall": 0.8593595197855353,
+      "F1": 0.8955441429336005
+    },
+    {
+      "category_id": 4,
+      "name": "baseball_diamond",
+      "GT_pixels": 285689,
+      "IoU": 0.8833886035641058,
+      "Dice": 0.9380842614130616,
+      "TP": 267983,
+      "FP": 17669,
+      "FN": 17706,
+      "precision": 0.9381450156134037,
+      "recall": 0.9380235150810847,
+      "F1": 0.9380842614130616
+    },
+    {
+      "category_id": 5,
+      "name": "tennis_court",
+      "GT_pixels": 235510,
+      "IoU": 0.9103851104652575,
+      "Dice": 0.9530906679266792,
+      "TP": 224907,
+      "FP": 11536,
+      "FN": 10603,
+      "precision": 0.9512102282579734,
+      "recall": 0.9549785571737931,
+      "F1": 0.9530906679266792
+    },
+    {
+      "category_id": 6,
+      "name": "basketball_court",
+      "GT_pixels": 150889,
+      "IoU": 0.9073309773776665,
+      "Dice": 0.9514142937322072,
+      "TP": 140698,
+      "FP": 4179,
+      "FN": 10191,
+      "precision": 0.9711548416932985,
+      "recall": 0.9324602853753421,
+      "F1": 0.9514142937322072
+    },
+    {
+      "category_id": 7,
+      "name": "ground_track_field",
+      "GT_pixels": 1160068,
+      "IoU": 0.9313770011682051,
+      "Dice": 0.9644693921537391,
+      "TP": 1132126,
+      "FP": 55472,
+      "FN": 27942,
+      "precision": 0.9532905915974934,
+      "recall": 0.9759134809338763,
+      "F1": 0.9644693921537391
+    },
+    {
+      "category_id": 8,
+      "name": "harbor",
+      "GT_pixels": 299594,
+      "IoU": 0.7996095796396074,
+      "Dice": 0.8886478363820873,
+      "TP": 273213,
+      "FP": 42089,
+      "FN": 26381,
+      "precision": 0.86651210585407,
+      "recall": 0.9119441644358699,
+      "F1": 0.8886478363820873
+    },
+    {
+      "category_id": 9,
+      "name": "bridge",
+      "GT_pixels": 192175,
+      "IoU": 0.7496600757218527,
+      "Dice": 0.8569208226490136,
+      "TP": 163749,
+      "FP": 26256,
+      "FN": 28426,
+      "precision": 0.8618141627851899,
+      "recall": 0.8520827370885912,
+      "F1": 0.8569208226490136
+    },
+    {
+      "category_id": 10,
+      "name": "vehicle",
+      "GT_pixels": 141810,
+      "IoU": 0.6808914408058002,
+      "Dice": 0.8101551644279759,
+      "TP": 111944,
+      "FP": 22598,
+      "FN": 29866,
+      "precision": 0.8320375793432534,
+      "recall": 0.7893942599252521,
+      "F1": 0.8101551644279759
+    }
+  ],
+  "segmentation_valid_classes": 10,
+  "polygon_export": {
+    "class_IoU_against_GT": [
+      0.6947307479388262,
+      0.5252291045600088,
+      0.8108464790184555,
+      0.8833886035641058,
+      0.9100031154790758,
+      0.9068452208416266,
+      0.931763660595291,
+      0.7995891409123764,
+      0.7496600757218527,
+      0.6806510649423295
+    ],
+    "miou_against_GT": 0.7892707213573947,
+    "miou_change_from_native_mask": -6.515181129651548e-05,
+    "class_roundtrip_IoU": [
+      0.9998869411940038,
+      1.0,
+      1.0,
+      1.0,
+      0.9995349879308231,
+      0.9981122586067918,
+      0.9996043997481625,
+      0.9997938909270786,
+      1.0,
+      0.9995319638943576
+    ],
+    "mean_roundtrip_IoU": 0.9996464442301217,
+    "changed_class_pixel_memberships": 1004
+  },
+  "definitions": {
+    "classification": "10-class macro step-integrated AP, tied-score groups; supplementary threshold .5",
+    "detection": "YOLO decoded anchors; original best class per anchor; confidence floor .001, class-aware NMS .6, max_det 300; no FCOS per-level top-k; native-coordinate IoU >= .5, score-descending one-to-one same-image/class matching, 101-recall-point AP; supplementary threshold .25",
+    "segmentation": "native-resolution class-union GT, global pixel TP/FP/FN; foreground classes with nonzero union; background excluded; zero denominator=null",
+    "sample_selection": "Illustrations only: mean(image classification F1, detection F1, foreground mIoU); max/min, plus remaining max GT count; this is not a model selection score",
+    "hidden_test": "Not read, predicted, scored or used for tuning by this script",
+    "classification_readout": "Independent jointly trained MIL image-head logits; optional fixed beta mixes same-forward detector maximum class logits. Segmentation prior always uses the unmixed original MIL probability."
+  },
+  "examples": {
+    "success": {
+      "image_id": 214,
+      "classification": {
+        "TP": 1,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "detection": {
+        "TP": 1,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "segmentation": {
+        "class_iou": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          0.9803294065715783,
+          null,
+          null,
+          null
+        ],
+        "miou": 0.9803294065715783,
+        "class_tp": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          35534,
+          0,
+          0,
+          0
+        ],
+        "class_fp": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          200,
+          0,
+          0,
+          0
+        ],
+        "class_fn": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          513,
+          0,
+          0,
+          0
+        ],
+        "gt_pixels": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          36047,
+          0,
+          0,
+          0
+        ],
+        "valid_foreground_classes": 1
+      }
+    },
+    "failure": {
+      "image_id": 526,
+      "classification": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 1,
+        "precision": null,
+        "recall": 0.0,
+        "F1": 0.0
+      },
+      "detection": {
+        "TP": 1,
+        "FP": 0,
+        "FN": 9,
+        "precision": 1.0,
+        "recall": 0.1,
+        "F1": 0.18181818181818182
+      },
+      "segmentation": {
+        "class_iou": [
+          null,
+          0.026842642183116553,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "miou": 0.026842642183116553,
+        "class_tp": [
+          0,
+          421,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "class_fp": [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "class_fn": [
+          0,
+          15260,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gt_pixels": [
+          0,
+          15681,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "valid_foreground_classes": 1
+      }
+    },
+    "complex": {
+      "image_id": 325,
+      "classification": {
+        "TP": 2,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0
+      },
+      "detection": {
+        "TP": 31,
+        "FP": 0,
+        "FN": 1,
+        "precision": 1.0,
+        "recall": 0.96875,
+        "F1": 0.9841269841269841
+      },
+      "segmentation": {
+        "class_iou": [
+          null,
+          0.39348219674109836,
+          0.8880010228217093,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "miou": 0.6407416097814038,
+        "class_tp": [
+          0,
+          1956,
+          27782,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "class_fp": [
+          0,
+          172,
+          3119,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "class_fn": [
+          0,
+          2843,
+          385,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gt_pixels": [
+          0,
+          4799,
+          28167,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "valid_foreground_classes": 2
+      }
+    }
+  },
+  "inference_configuration": {
+    "detection_image_prior_alpha": 0.0,
+    "segmentation_image_prior_gamma": 1.0,
+    "segmentation_background_bias": 1.0,
+    "classification_detection_logit_mix_beta": 0.75
+  }
+}

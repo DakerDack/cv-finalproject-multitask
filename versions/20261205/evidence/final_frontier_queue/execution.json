@@ -1,0 +1,8 @@
+{
+  "status": "CANCELLED_BY_USER_NO_OPTIONAL_STUDIES",
+  "started_unix": 1796463017.535985,
+  "updated_unix": 1796463017.5359864,
+  "cancelled_unix": 1796466110.8459322,
+  "training_runs_started": 0,
+  "reason": "User ended optimization; retain plans/tests only, no training results or gate decisions exist."
+}

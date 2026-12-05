@@ -1,0 +1,18 @@
+{
+  "status": "PASS_TECHNICAL_DELIVERY_IDENTITY_PENDING_USER_SKIPS",
+  "package": "D:\\CV_FinalProject\\delivery\\research_20261205\\submission\\资料待确认_期末大作业_多任务计算机视觉智能分析平台",
+  "zip": "D:\\CV_FinalProject\\delivery\\research_20261205\\submission\\资料待确认_期末大作业_多任务计算机视觉智能分析平台.zip",
+  "zip_bytes": 97336444,
+  "zip_sha256": "b2043d323a065560bb73cf6d464c8db2cac8d4ed8c2e164e1652b9a3dc460f3e",
+  "files": 478,
+  "source_members": 155,
+  "all_member_crc_and_sha256_verified": true,
+  "checkpoint_sha256": "ed3fa02de9ceda5fcea0fb46994263e33e530754b32b10d6dbe8afbac5887aa4",
+  "source_reproduction": "PASS_WITH_EXISTING_DEPENDENCIES",
+  "official_checkers": "ALL_THREE_PASS_ON_BYTE_IDENTICAL_COPIES",
+  "report_pages": 24,
+  "presentation_and_platform_demo": "SKIPPED_BY_USER",
+  "identity": "PENDING_USER_ANSWER_WAS_UNDETERMINED",
+  "hidden_test_accuracy": "UNKNOWN",
+  "not_a_full_teacher_rubric_acceptance": true
+}

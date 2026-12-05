@@ -1,0 +1,24 @@
+{
+  "status": "SKIPPED_BY_USER",
+  "cancelled_unix": 1796468125.1340613,
+  "scope": "No new platform demo/screenshots/recording/video. Working final-model platform source retained. Existing server startup was not a completed demo.",
+  "stopped": [
+    {
+      "pid": 90296,
+      "command": [
+        "D:\\CV_Experiment3\\.venv\\Scripts\\python.exe",
+        "-u",
+        "app.py",
+        "--checkpoint",
+        "artifacts/final_model_20261205_v2/best_joint.pt",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "7861",
+        "--display-threshold",
+        "0.25"
+      ],
+      "action": "STOPPED_OWN_NEW_DEMO_SERVER_AFTER_USER_CANCELLED_DEMONSTRATION"
+    }
+  ]
+}

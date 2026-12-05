@@ -1,0 +1,120 @@
+{
+  "checkpoint_sha256": "ed3fa02de9ceda5fcea0fb46994263e33e530754b32b10d6dbe8afbac5887aa4",
+  "source": "Saved full validation predictions, original course images/annotations and saved native masks; no model rerun, no generated image content.",
+  "cases": [
+    {
+      "role": "success",
+      "image_id": 214,
+      "files": [
+        {
+          "path": "research\\20261205\\final_evaluation\\paper_examples\\success_214_classification.png",
+          "sha256": "c921f70efa34ac66b0a21e60d36b8c9f429227002022bb95fa97f4fef30fad96"
+        },
+        {
+          "path": "research\\20261205\\final_evaluation\\paper_examples\\success_214_spatial.png",
+          "sha256": "949850c2c024264c69ac21925577a3aa2dbcba80eb44f0cd29ae1cd5d10059c3"
+        }
+      ],
+      "truth": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scores": [
+        6.966658111196011e-05,
+        1.5034666830615606e-05,
+        7.5721704888565e-06,
+        0.00012055625120410696,
+        5.201189924264327e-05,
+        4.782339146913728e-06,
+        0.9962372779846191,
+        7.985669799381867e-05,
+        2.2738264306099154e-05,
+        3.18029779009521e-05
+      ]
+    },
+    {
+      "role": "failure",
+      "image_id": 526,
+      "files": [
+        {
+          "path": "research\\20261205\\final_evaluation\\paper_examples\\failure_526_classification.png",
+          "sha256": "4c79dd571fec63b5d9e2e59584e878bbfa62813005c82edaeace0ef5ac5d2c79"
+        },
+        {
+          "path": "research\\20261205\\final_evaluation\\paper_examples\\failure_526_spatial.png",
+          "sha256": "a7e98181f4cd5efeb2d6d388d0235901f3f3680b11307841123eb2f0f588b573"
+        }
+      ],
+      "truth": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scores": [
+        9.00703962543048e-05,
+        0.405051589012146,
+        8.072099262790289e-06,
+        1.0233547072857618e-05,
+        0.00015380654076579958,
+        1.3393892004387453e-05,
+        2.382094862696249e-05,
+        0.0015297424979507923,
+        8.713928400538862e-05,
+        2.8245494831935503e-05
+      ]
+    },
+    {
+      "role": "complex",
+      "image_id": 325,
+      "files": [
+        {
+          "path": "research\\20261205\\final_evaluation\\paper_examples\\complex_325_classification.png",
+          "sha256": "fc18aedacfdb1898199513c5e4b80b4a759c0e7231cd31124baef6403e70fde2"
+        },
+        {
+          "path": "research\\20261205\\final_evaluation\\paper_examples\\complex_325_spatial.png",
+          "sha256": "5c8a02048ff531f75c7ec4ac856f0a2c9780610a3008b0d6b9e2ab9502a53b3e"
+        }
+      ],
+      "truth": [
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scores": [
+        0.00010779208241729066,
+        0.9618637561798096,
+        0.9899603128433228,
+        0.0001306947524426505,
+        9.327223233412951e-05,
+        3.4062901249853894e-05,
+        2.7821288313134573e-05,
+        0.00021814677165821195,
+        3.600178752094507e-05,
+        9.637461334932595e-05
+      ]
+    }
+  ]
+}

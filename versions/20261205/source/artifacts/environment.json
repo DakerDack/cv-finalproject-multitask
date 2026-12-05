@@ -1,0 +1,24 @@
+{
+  "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "python_path": "D:\\CV_Experiment3\\.venv\\Scripts\\python.exe",
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "vram_bytes": 8585216000,
+  "platform": "Windows-11-10.0.22631-SP0",
+  "git_status": "NOT_A_GIT_REPOSITORY; source zip and sha256 instead",
+  "sources": {
+    ".gitignore": "c538172772a0e7a42010c5b7f5ede88ad26c0c157364ed838df794d4650fa887",
+    "AGENTS.md": "3632a8efd71200452f978ccc8008627254b6ad20596a04b04f2d934198b17ddf",
+    "CODEX_MASTER_TASK.md": "6f2801cd6480479be365b790e05acdd4cfc382e92587b69f6b82e6b7317bf688",
+    "README.md": "e55086a56234f6cf093d8ce404b019883e774fca12dec1ede33404647c9a2505",
+    "teacher_rubric_checklist.md": "25071238c82fd1ff0409dfb172a1d9f93738d2481724521e2d5588428bf22c8f",
+    "多任务计算机视觉智能分析平台设计与实现实验指导书.pdf": "2c9ee74e23907b7657ca83e484e61067a41c4be4274bad1ceaba7154ccff7303",
+    "实测检查结果.md": "aa8e90dce0cf9915829813514e7d3e1522b5a2ecc4f2131838db5a6384735019",
+    "数据和测试脚本.zip": "5797faab6787a2be5edc5490afc1c2e52a4d3dbcd237a445a465af87e1dd1ff3",
+    "期末课程设计.pdf": "fa04c04d6858f5b53ca6231a68209d1c793063c8a4b1d11ea02e44f7a6a9cb60",
+    "深圳大学实验报告.doc": "5776e5f0e3ac9f6b0dd27d0e7bac4f63315486eb6c8eb11cd74195965bb2d6a2"
+  },
+  "split_sha256": "efc80c5c5d08ba3df74daa5e167bc0034d2a45d33cbc8c76dc69d808d58b17d1"
+}

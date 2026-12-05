@@ -1,0 +1,267 @@
+{
+  "source_execution": "research\\20261205\\frontier_main\\execution.json",
+  "candidate_definition": "Raw detection/segmentation global frontier + original per-run mean-best + incumbent37; all raw tasks at least old complete FCOS baseline.",
+  "reference_evaluation": "research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss312_s44\\evaluation",
+  "reference": {
+    "classification_map": 1.0,
+    "detection_map50": 0.9680444220097193,
+    "segmentation_miou": 0.7893358731686912
+  },
+  "rows": [
+    {
+      "candidate_id": 1,
+      "run_name": "research_20261205_yolojoint_loss111_s42",
+      "epoch": 27,
+      "status": "COMPLETE",
+      "classification_map": 0.9993589743589745,
+      "detection_map50": 0.9649276357612161,
+      "segmentation_miou": 0.7872808476125288,
+      "evaluation": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss111_s42\\evaluation",
+      "checkpoint": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss111_s42\\fixed_fusion.pt",
+      "source": "outputs\\research_20261205_yolojoint_loss111_s42\\checkpoints\\epoch_027.pt",
+      "minus_reference": {
+        "classification_map": -0.0006410256410255277,
+        "detection_map50": -0.0031167862485032005,
+        "segmentation_miou": -0.0020550255561624375
+      },
+      "fixed_three_task_nondominated": false,
+      "all_tasks_at_least_reference": false
+    },
+    {
+      "candidate_id": 2,
+      "run_name": "research_20261205_yolojoint_loss312_s42",
+      "epoch": 15,
+      "status": "COMPLETE",
+      "classification_map": 1.0,
+      "detection_map50": 0.9683549538529584,
+      "segmentation_miou": 0.7842422362283707,
+      "evaluation": "research\\20261205\\frontier_main\\research_20261205_yolojoint_loss312_s42_epoch015\\evaluation",
+      "checkpoint": "research\\20261205\\frontier_main\\research_20261205_yolojoint_loss312_s42_epoch015\\fixed_inference.pt",
+      "source": "outputs\\research_20261205_yolojoint_loss312_s42\\checkpoints\\epoch_015.pt",
+      "minus_reference": {
+        "classification_map": 0.0,
+        "detection_map50": 0.00031053184323914795,
+        "segmentation_miou": -0.005093636940320501
+      },
+      "fixed_three_task_nondominated": true,
+      "all_tasks_at_least_reference": false
+    },
+    {
+      "candidate_id": 3,
+      "run_name": "research_20261205_yolojoint_loss312_s42",
+      "epoch": 37,
+      "status": "COMPLETE",
+      "classification_map": 1.0,
+      "detection_map50": 0.9655975889260875,
+      "segmentation_miou": 0.7891255214189703,
+      "evaluation": "research\\20261205\\pareto37_fixed_candidate\\evaluation",
+      "checkpoint": "D:\\CV_FinalProject\\research\\20261205\\pareto37_fixed_candidate\\inference.pt",
+      "source": "outputs\\research_20261205_yolojoint_loss312_s42\\checkpoints\\epoch_037.pt",
+      "minus_reference": {
+        "classification_map": 0.0,
+        "detection_map50": -0.0024468330836318053,
+        "segmentation_miou": -0.0002103517497209495
+      },
+      "fixed_three_task_nondominated": false,
+      "all_tasks_at_least_reference": false
+    },
+    {
+      "candidate_id": 4,
+      "run_name": "research_20261205_yolojoint_loss312_s42",
+      "epoch": 44,
+      "status": "COMPLETE",
+      "classification_map": 1.0,
+      "detection_map50": 0.9619571467397041,
+      "segmentation_miou": 0.7924472895315375,
+      "evaluation": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss312_s42\\evaluation",
+      "checkpoint": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss312_s42\\fixed_fusion.pt",
+      "source": "outputs\\research_20261205_yolojoint_loss312_s42\\checkpoints\\epoch_044.pt",
+      "minus_reference": {
+        "classification_map": 0.0,
+        "detection_map50": -0.00608727527001518,
+        "segmentation_miou": 0.0031114163628462865
+      },
+      "fixed_three_task_nondominated": false,
+      "all_tasks_at_least_reference": false
+    },
+    {
+      "candidate_id": 5,
+      "run_name": "research_20261205_yolojoint_loss312_s42",
+      "epoch": 48,
+      "status": "COMPLETE",
+      "classification_map": 1.0,
+      "detection_map50": 0.9636400584239786,
+      "segmentation_miou": 0.7884703581847428,
+      "evaluation": "research\\20261205\\frontier_main\\research_20261205_yolojoint_loss312_s42_epoch048\\evaluation",
+      "checkpoint": "research\\20261205\\frontier_main\\research_20261205_yolojoint_loss312_s42_epoch048\\fixed_inference.pt",
+      "source": "outputs\\research_20261205_yolojoint_loss312_s42\\checkpoints\\epoch_048.pt",
+      "minus_reference": {
+        "classification_map": 0.0,
+        "detection_map50": -0.0044043635857407,
+        "segmentation_miou": -0.0008655149839484899
+      },
+      "fixed_three_task_nondominated": false,
+      "all_tasks_at_least_reference": false
+    },
+    {
+      "candidate_id": 6,
+      "run_name": "research_20261205_yolojoint_loss111_s43",
+      "epoch": 32,
+      "status": "COMPLETE",
+      "classification_map": 0.9998268398268397,
+      "detection_map50": 0.961712518093516,
+      "segmentation_miou": 0.7878451663644077,
+      "evaluation": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss111_s43\\evaluation",
+      "checkpoint": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss111_s43\\fixed_fusion.pt",
+      "source": "outputs\\research_20261205_yolojoint_loss111_s43\\checkpoints\\epoch_032.pt",
+      "minus_reference": {
+        "classification_map": -0.00017316017316026944,
+        "detection_map50": -0.0063319039162033075,
+        "segmentation_miou": -0.001490706804283537
+      },
+      "fixed_three_task_nondominated": false,
+      "all_tasks_at_least_reference": false
+    },
+    {
+      "candidate_id": 7,
+      "run_name": "research_20261205_yolojoint_loss312_s43",
+      "epoch": 17,
+      "status": "COMPLETE",
+      "classification_map": 1.0,
+      "detection_map50": 0.9700743113776589,
+      "segmentation_miou": 0.7736527525399615,
+      "evaluation": "research\\20261205\\frontier_main\\research_20261205_yolojoint_loss312_s43_epoch017\\evaluation",
+      "checkpoint": "research\\20261205\\frontier_main\\research_20261205_yolojoint_loss312_s43_epoch017\\fixed_inference.pt",
+      "source": "outputs\\research_20261205_yolojoint_loss312_s43\\checkpoints\\epoch_017.pt",
+      "minus_reference": {
+        "classification_map": 0.0,
+        "detection_map50": 0.0020298893679395746,
+        "segmentation_miou": -0.015683120628729785
+      },
+      "fixed_three_task_nondominated": true,
+      "all_tasks_at_least_reference": false
+    },
+    {
+      "candidate_id": 8,
+      "run_name": "research_20261205_yolojoint_loss312_s43",
+      "epoch": 32,
+      "status": "COMPLETE",
+      "classification_map": 1.0,
+      "detection_map50": 0.960281864746808,
+      "segmentation_miou": 0.7870333866401285,
+      "evaluation": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss312_s43\\evaluation",
+      "checkpoint": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss312_s43\\fixed_fusion.pt",
+      "source": "outputs\\research_20261205_yolojoint_loss312_s43\\checkpoints\\epoch_032.pt",
+      "minus_reference": {
+        "classification_map": 0.0,
+        "detection_map50": -0.007762557262911307,
+        "segmentation_miou": -0.002302486528562797
+      },
+      "fixed_three_task_nondominated": false,
+      "all_tasks_at_least_reference": false
+    },
+    {
+      "candidate_id": 9,
+      "run_name": "research_20261205_yolojoint_loss111_s44",
+      "epoch": 58,
+      "status": "COMPLETE",
+      "classification_map": 0.9993589743589745,
+      "detection_map50": 0.9621563109489447,
+      "segmentation_miou": 0.7889524032163253,
+      "evaluation": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss111_s44\\evaluation",
+      "checkpoint": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss111_s44\\fixed_fusion.pt",
+      "source": "outputs\\research_20261205_yolojoint_loss111_s44\\checkpoints\\epoch_058.pt",
+      "minus_reference": {
+        "classification_map": -0.0006410256410255277,
+        "detection_map50": -0.005888111060774581,
+        "segmentation_miou": -0.0003834699523659335
+      },
+      "fixed_three_task_nondominated": false,
+      "all_tasks_at_least_reference": false
+    },
+    {
+      "candidate_id": 10,
+      "run_name": "research_20261205_yolojoint_loss312_s44",
+      "epoch": 28,
+      "status": "COMPLETE",
+      "classification_map": 1.0,
+      "detection_map50": 0.9680444220097193,
+      "segmentation_miou": 0.7893358731686912,
+      "evaluation": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss312_s44\\evaluation",
+      "checkpoint": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss312_s44\\fixed_fusion.pt",
+      "source": "outputs\\research_20261205_yolojoint_loss312_s44\\checkpoints\\epoch_028.pt",
+      "minus_reference": {
+        "classification_map": 0.0,
+        "detection_map50": 0.0,
+        "segmentation_miou": 0.0
+      },
+      "fixed_three_task_nondominated": true,
+      "all_tasks_at_least_reference": true
+    },
+    {
+      "candidate_id": 11,
+      "run_name": "research_20261205_yolojoint_loss312_s44",
+      "epoch": 58,
+      "status": "COMPLETE",
+      "classification_map": 1.0,
+      "detection_map50": 0.9633343526417381,
+      "segmentation_miou": 0.7923629924516813,
+      "evaluation": "research\\20261205\\frontier_main\\research_20261205_yolojoint_loss312_s44_epoch058\\evaluation",
+      "checkpoint": "research\\20261205\\frontier_main\\research_20261205_yolojoint_loss312_s44_epoch058\\fixed_inference.pt",
+      "source": "outputs\\research_20261205_yolojoint_loss312_s44\\checkpoints\\epoch_058.pt",
+      "minus_reference": {
+        "classification_map": 0.0,
+        "detection_map50": -0.00471006936798124,
+        "segmentation_miou": 0.003027119282990043
+      },
+      "fixed_three_task_nondominated": false,
+      "all_tasks_at_least_reference": false
+    },
+    {
+      "candidate_id": 12,
+      "run_name": "research_20261205_yolojoint_loss312_s44",
+      "epoch": 59,
+      "status": "COMPLETE",
+      "classification_map": 1.0,
+      "detection_map50": 0.963509560141975,
+      "segmentation_miou": 0.795068646255965,
+      "evaluation": "research\\20261205\\frontier_main\\research_20261205_yolojoint_loss312_s44_epoch059\\evaluation",
+      "checkpoint": "research\\20261205\\frontier_main\\research_20261205_yolojoint_loss312_s44_epoch059\\fixed_inference.pt",
+      "source": "outputs\\research_20261205_yolojoint_loss312_s44\\checkpoints\\epoch_059.pt",
+      "minus_reference": {
+        "classification_map": 0.0,
+        "detection_map50": -0.004534861867744322,
+        "segmentation_miou": 0.005732773087273713
+      },
+      "fixed_three_task_nondominated": true,
+      "all_tasks_at_least_reference": false
+    },
+    {
+      "candidate_id": 13,
+      "run_name": "research_20261205_yolojoint_loss312_s44",
+      "epoch": 60,
+      "status": "COMPLETE",
+      "classification_map": 1.0,
+      "detection_map50": 0.9632294131877313,
+      "segmentation_miou": 0.7945846991389844,
+      "evaluation": "research\\20261205\\frontier_main\\research_20261205_yolojoint_loss312_s44_epoch060\\evaluation",
+      "checkpoint": "research\\20261205\\frontier_main\\research_20261205_yolojoint_loss312_s44_epoch060\\fixed_inference.pt",
+      "source": "outputs\\research_20261205_yolojoint_loss312_s44\\checkpoints\\epoch_060.pt",
+      "minus_reference": {
+        "classification_map": 0.0,
+        "detection_map50": -0.004815008821988043,
+        "segmentation_miou": 0.005248825970293192
+      },
+      "fixed_three_task_nondominated": false,
+      "all_tasks_at_least_reference": false
+    }
+  ],
+  "nondominated_ids": [
+    2,
+    7,
+    10,
+    12
+  ],
+  "not_final_selection": true,
+  "limitations": "All same already-used development set. Finite saved raw-frontier/mean-best candidates, not an exhaustive search of all models or inference settings. Three-seed study summaries remain separate. No hidden test data."
+}

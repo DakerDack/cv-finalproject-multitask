@@ -1,0 +1,38 @@
+{
+  "run_name": "research_20261205_perf_none_s42",
+  "seed": 42,
+  "weights": [
+    3,
+    1,
+    2
+  ],
+  "init_from": "outputs/joint_fcos_512_balanced_flip_v1/best_joint.pt",
+  "imgsz": 640,
+  "epochs": 24,
+  "batch_size": 4,
+  "lr": 5e-05,
+  "rotation90": false,
+  "ema_decay": 0.0,
+  "detector": "fcos",
+  "fpn_channels": 96,
+  "split_sha256": "efc80c5c5d08ba3df74daa5e167bc0034d2a45d33cbc8c76dc69d808d58b17d1",
+  "cls_weight": 3,
+  "det_weight": 1,
+  "seg_weight": 2,
+  "initial_checkpoint_sha256": "0efb57b826c2140d4673a34e707aff3de43e14109f54918060b20bc73a0edb54",
+  "pretrained_source": "Inherited ImageNet1K_V1 history via supplied joint checkpoint; no download",
+  "runtime": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "deterministic_algorithms": false
+  },
+  "command": [
+    "D:\\CV_Experiment3\\.venv\\Scripts\\python.exe",
+    "scripts/train_research.py",
+    "--config",
+    "research\\20261205\\performance_exploration\\research_20261205_perf_none_s42.json"
+  ],
+  "generated_utc": "2026-12-05T02:53:33.193234+00:00"
+}

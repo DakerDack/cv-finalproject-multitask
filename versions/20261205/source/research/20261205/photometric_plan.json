@@ -1,0 +1,32 @@
+{
+  "trainer": "scripts/train_yolo_photometric.py",
+  "evidence_directory": "research/20261205/photometric_exploration",
+  "jobs": [
+    {
+      "run_name": "research_20261205_yolojoint_hsv312_s42",
+      "seed": 42,
+      "weights": [
+        3,
+        1,
+        2
+      ],
+      "init_detector": "artifacts/initialization/20261205_yolo_course/yolo11s_course_80ep.pt",
+      "source_split": "artifacts/initialization/20261205_yolo_course/source_split.json",
+      "imgsz": 640,
+      "epochs": 60,
+      "batch_size": 4,
+      "backbone_lr": 1e-05,
+      "detector_lr": 0.0001,
+      "head_lr": 0.001,
+      "rotation90": true,
+      "classifier_lr": 0.0001,
+      "photometric": {
+        "hue_shift_fraction": 0.015,
+        "saturation_gain": 0.3,
+        "value_gain": 0.2,
+        "private_rng_seed_offset": 1701,
+        "validation_transform": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "classification": {
+    "source": "数据和测试脚本.zip",
+    "sha256": "885ed0f740cd4dbc864288ee914ed4e9e479264bab331cac0c71eff1511e71bf",
+    "copied_without_modification": true,
+    "exact_test_ID_match": true,
+    "test_images": 65
+  },
+  "detection": {
+    "source": "D:/CV_Experiment4/check_detection_submission.py",
+    "sha256": "8cb7558e3cdfcff600f7dee69dbe42fb35f036062aa91ee72bdbf57d7a03573c",
+    "copied_without_modification": true,
+    "exact_test_ID_match": true,
+    "test_images": 65
+  },
+  "segmentation": {
+    "source": "D:/CV_Experiment5/check_segmentation_submission.py",
+    "sha256": "52632129b59db38ed8e5c86dae9a19349eb0bdb8d18e14da446a42283177e928",
+    "copied_without_modification": true,
+    "exact_test_ID_match": true,
+    "test_images": 65
+  }
+}

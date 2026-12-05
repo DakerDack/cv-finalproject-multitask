@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-05T18:50:05.809958+08:00",
+  "freeze": "D:\\CV_FinalProject\\artifacts\\final_model_20261205_v2.json",
+  "freeze_sha256": "1ab824e0fc4b0f3f385483f6aa64fe2573f992591fa138b9d78ebad428c0a41b",
+  "checkpoint": "D:\\CV_FinalProject\\artifacts\\final_model_20261205_v2\\best_joint.pt",
+  "checkpoint_sha256": "ed3fa02de9ceda5fcea0fb46994263e33e530754b32b10d6dbe8afbac5887aa4",
+  "det_threshold": 0.001,
+  "imgsz": 640,
+  "device": "cpu",
+  "backbone_forward_calls": 65,
+  "processed_image_ids": [
+    5,
+    7,
+    33,
+    34,
+    41,
+    47,
+    70,
+    71,
+    81,
+    90,
+    93,
+    99,
+    100,
+    110,
+    119,
+    140,
+    142,
+    148,
+    160,
+    177,
+    189,
+    196,
+    203,
+    211,
+    212,
+    223,
+    227,
+    232,
+    237,
+    247,
+    255,
+    256,
+    257,
+    260,
+    279,
+    280,
+    282,
+    319,
+    324,
+    330,
+    356,
+    363,
+    391,
+    394,
+    395,
+    396,
+    401,
+    405,
+    420,
+    422,
+    451,
+    472,
+    482,
+    499,
+    503,
+    518,
+    531,
+    539,
+    561,
+    576,
+    582,
+    588,
+    595,
+    603,
+    647
+  ],
+  "coverage": {
+    "processed": 65,
+    "classification_records": 65,
+    "detection_records": 663,
+    "segmentation_records": 87,
+    "images_without_detections": [],
+    "images_without_segmentation": []
+  },
+  "files": {
+    "classification": {
+      "path": "D:\\CV_FinalProject\\delivery\\research_20261205\\predictions\\classification_predictions.json",
+      "sha256": "cf520624db009e9d0ed0741932131e241d784f20ce3ed4da892563b8ddaea4b0"
+    },
+    "detection": {
+      "path": "D:\\CV_FinalProject\\delivery\\research_20261205\\predictions\\detection_predictions.json",
+      "sha256": "1ebcf1cf3fef5051eb9feaa4875118d40652336c949c7b846b9101f725f968ad"
+    },
+    "segmentation": {
+      "path": "D:\\CV_FinalProject\\delivery\\research_20261205\\predictions\\segmentation_predictions.json",
+      "sha256": "5f6de9c80807b24c4f43b519bf5863a228572d1896a3a3561f9f8bd6db8db9af"
+    }
+  },
+  "official_checkers": {
+    "classification": {
+      "exit_code": 0,
+      "status": "PASS",
+      "checker_sha256": "885ed0f740cd4dbc864288ee914ed4e9e479264bab331cac0c71eff1511e71bf",
+      "checked_placeholder_alias": true
+    },
+    "detection": {
+      "exit_code": 0,
+      "status": "PASS",
+      "checker_sha256": "8cb7558e3cdfcff600f7dee69dbe42fb35f036062aa91ee72bdbf57d7a03573c",
+      "checked_placeholder_alias": true
+    },
+    "segmentation": {
+      "exit_code": 0,
+      "status": "PASS",
+      "checker_sha256": "52632129b59db38ed8e5c86dae9a19349eb0bdb8d18e14da446a42283177e928",
+      "checked_placeholder_alias": true
+    }
+  },
+  "submission_naming_status": "BLOCKED: real designated student ID/name missing; neutral files and placeholder aliases are internal only",
+  "hidden_test_score": "UNKNOWN: course hidden ground truth not available; checker PASS only establishes format"
+}

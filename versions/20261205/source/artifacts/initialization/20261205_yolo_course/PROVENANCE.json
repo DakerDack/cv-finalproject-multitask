@@ -1,0 +1,22 @@
+{
+  "source": "D:/CV_Experiment4/outputs_exp4/yolo11s_pretrained/weights/best.pt",
+  "sha256": "6cf862037ebce9c9c8f62dcfb1889c63d62590b1f680c9e34a20a032a73a2549",
+  "actual_source_epochs": 80,
+  "source_data": "Same course 468/117 split",
+  "historical_pretraining": "COCO; existing weights only, no new downloads",
+  "source_run_actual_epochs": 80,
+  "stored_checkpoint_epoch": -1,
+  "best_epoch_directly_recorded": "UNKNOWN_STRIPPED",
+  "candidate_epoch_matches_to_stored_train_metrics": [
+    79
+  ],
+  "matched_metric_fields": [
+    "metrics/precision(B)",
+    "metrics/recall(B)",
+    "metrics/mAP50(B)",
+    "metrics/mAP50-95(B)",
+    "val/box_loss",
+    "val/cls_loss",
+    "val/dfl_loss"
+  ]
+}

@@ -1,0 +1,178 @@
+[
+  {
+    "name": "resnet",
+    "primary_url": "https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html",
+    "title": "Deep Residual Learning for Image Recognition",
+    "retrieved_utc": "2026-12-05T08:17:19.340773+00:00",
+    "publisher_bibtex_found": true,
+    "publisher_fields": {
+      "author": "He, Kaiming and Zhang, Xiangyu and Ren, Shaoqing and Sun, Jian",
+      "title": "Deep Residual Learning for Image Recognition",
+      "booktitle": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "month": "June",
+      "year": "2016"
+    },
+    "crossref_DOI": "10.1109/cvpr.2016.90",
+    "page_version_note": "CVF open-access and DOI proceedings pagination differ; bibliography uses DOI registry pages, both original values retained in audit.",
+    "doi_registry_pages": "770--778",
+    "selected_fields": {
+      "author": "He, Kaiming and Zhang, Xiangyu and Ren, Shaoqing and Sun, Jian",
+      "title": "Deep Residual Learning for Image Recognition",
+      "booktitle": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "year": "2016",
+      "pages": "770--778",
+      "publisher": "IEEE",
+      "doi": "10.1109/cvpr.2016.90",
+      "url": "https://openaccess.thecvf.com/content_cvpr_2016/html/He_Deep_Residual_Learning_CVPR_2016_paper.html"
+    }
+  },
+  {
+    "name": "fpn",
+    "primary_url": "https://openaccess.thecvf.com/content_cvpr_2017/html/Lin_Feature_Pyramid_Networks_CVPR_2017_paper.html",
+    "title": "Feature Pyramid Networks for Object Detection",
+    "retrieved_utc": "2026-12-05T08:17:24.069156+00:00",
+    "publisher_bibtex_found": true,
+    "publisher_fields": {
+      "author": "Lin, Tsung-Yi and Dollar, Piotr and Girshick, Ross and He, Kaiming and Hariharan, Bharath and Belongie, Serge",
+      "title": "Feature Pyramid Networks for Object Detection",
+      "booktitle": "Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "month": "July",
+      "year": "2017"
+    },
+    "crossref_DOI": "10.1109/cvpr.2017.106",
+    "page_version_note": "CVF open-access and DOI proceedings pagination differ; bibliography uses DOI registry pages, both original values retained in audit.",
+    "doi_registry_pages": "936--944",
+    "selected_fields": {
+      "author": "Lin, Tsung-Yi and Dollar, Piotr and Girshick, Ross and He, Kaiming and Hariharan, Bharath and Belongie, Serge",
+      "title": "Feature Pyramid Networks for Object Detection",
+      "booktitle": "2017 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+      "year": "2017",
+      "pages": "936--944",
+      "publisher": "IEEE",
+      "doi": "10.1109/cvpr.2017.106",
+      "url": "https://openaccess.thecvf.com/content_cvpr_2017/html/Lin_Feature_Pyramid_Networks_CVPR_2017_paper.html"
+    }
+  },
+  {
+    "name": "fcos",
+    "primary_url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Tian_FCOS_Fully_Convolutional_One-Stage_Object_Detection_ICCV_2019_paper.html",
+    "title": "FCOS: Fully Convolutional One-Stage Object Detection",
+    "retrieved_utc": "2026-12-05T08:17:28.078717+00:00",
+    "publisher_bibtex_found": true,
+    "publisher_fields": {
+      "author": "Tian, Zhi and Shen, Chunhua and Chen, Hao and He, Tong",
+      "title": "FCOS: Fully Convolutional One-Stage Object Detection",
+      "booktitle": "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "month": "October",
+      "year": "2019"
+    },
+    "crossref_DOI": "10.1109/iccv.2019.00972",
+    "page_version_note": "CVF open-access and DOI proceedings pagination differ; bibliography uses DOI registry pages, both original values retained in audit.",
+    "doi_registry_pages": "9626--9635",
+    "selected_fields": {
+      "author": "Tian, Zhi and Shen, Chunhua and Chen, Hao and He, Tong",
+      "title": "FCOS: Fully Convolutional One-Stage Object Detection",
+      "booktitle": "2019 IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "year": "2019",
+      "pages": "9626--9635",
+      "publisher": "IEEE",
+      "doi": "10.1109/iccv.2019.00972",
+      "url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Tian_FCOS_Fully_Convolutional_One-Stage_Object_Detection_ICCV_2019_paper.html"
+    }
+  },
+  {
+    "name": "tood",
+    "primary_url": "https://openaccess.thecvf.com/content/ICCV2021/html/Feng_TOOD_Task-Aligned_One-Stage_Object_Detection_ICCV_2021_paper.html",
+    "title": "TOOD: Task-aligned One-stage Object Detection",
+    "retrieved_utc": "2026-12-05T08:17:30.519008+00:00",
+    "publisher_bibtex_found": true,
+    "publisher_fields": {
+      "author": "Feng, Chengjian and Zhong, Yujie and Gao, Yu and Scott, Matthew R. and Huang, Weilin",
+      "title": "TOOD: Task-Aligned One-Stage Object Detection",
+      "booktitle": "Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "month": "October",
+      "year": "2021",
+      "pages": "3510-3519"
+    },
+    "crossref_DOI": "10.1109/iccv48922.2021.00349",
+    "page_version_note": "CVF open-access and DOI proceedings pagination differ; bibliography uses DOI registry pages, both original values retained in audit.",
+    "doi_registry_pages": "3490--3499",
+    "selected_fields": {
+      "author": "Feng, Chengjian and Zhong, Yujie and Gao, Yu and Scott, Matthew R. and Huang, Weilin",
+      "title": "TOOD: Task-aligned One-stage Object Detection",
+      "booktitle": "2021 IEEE/CVF International Conference on Computer Vision (ICCV)",
+      "year": "2021",
+      "pages": "3490--3499",
+      "publisher": "IEEE",
+      "doi": "10.1109/iccv48922.2021.00349",
+      "url": "https://openaccess.thecvf.com/content/ICCV2021/html/Feng_TOOD_Task-Aligned_One-Stage_Object_Detection_ICCV_2021_paper.html"
+    }
+  },
+  {
+    "name": "gfl",
+    "primary_url": "https://proceedings.neurips.cc/paper/2020/hash/f0bda020d2470f2e74990a07a607ebd9-Abstract.html",
+    "title": "Generalized Focal Loss: Learning Qualified and Distributed Bounding Boxes for Dense Object Detection",
+    "retrieved_utc": "2026-12-05T08:17:34.361453+00:00",
+    "publisher_bibtex_url": "https://proceedings.neurips.cc/paper_files/paper/11487-/bibtex",
+    "publisher_bibtex_found": true,
+    "publisher_fields": {
+      "author": "Li, Xiang and Wang, Wenhai and Wu, Lijun and Chen, Shuo and Hu, Xiaolin and Li, Jun and Tang, Jinhui and Yang, Jian",
+      "booktitle": "Advances in Neural Information Processing Systems",
+      "editor": "H. Larochelle and M. Ranzato and R. Hadsell and M.F. Balcan and H. Lin",
+      "pages": "21002--21012",
+      "publisher": "Curran Associates, Inc.",
+      "title": "Generalized Focal Loss: Learning Qualified and Distributed Bounding Boxes for Dense Object Detection",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/f0bda020d2470f2e74990a07a607ebd9-Paper.pdf",
+      "volume": "33",
+      "year": "2020"
+    },
+    "selected_fields": {
+      "author": "Li, Xiang and Wang, Wenhai and Wu, Lijun and Chen, Shuo and Hu, Xiaolin and Li, Jun and Tang, Jinhui and Yang, Jian",
+      "booktitle": "Advances in Neural Information Processing Systems",
+      "editor": "H. Larochelle and M. Ranzato and R. Hadsell and M.F. Balcan and H. Lin",
+      "pages": "21002--21012",
+      "publisher": "Curran Associates, Inc.",
+      "title": "Generalized Focal Loss: Learning Qualified and Distributed Bounding Boxes for Dense Object Detection",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2020/file/f0bda020d2470f2e74990a07a607ebd9-Paper.pdf",
+      "volume": "33",
+      "year": "2020",
+      "note": "Official publisher BibTeX; DOI not listed there. This is the published proceedings record, not a substituted arXiv DOI."
+    }
+  },
+  {
+    "name": "reproducibility",
+    "primary_url": "https://proceedings.mlr.press/v97/bouthillier19a.html",
+    "title": "Unreproducible Research is Reproducible",
+    "retrieved_utc": "2026-12-05T08:17:37.008273+00:00",
+    "publisher_bibtex_found": true,
+    "publisher_fields": {
+      "title": "Unreproducible Research is Reproducible",
+      "author": "Bouthillier, Xavier and Laurent, C{\\'e}sar and Vincent, Pascal",
+      "booktitle": "Proceedings of the 36th International Conference on Machine Learning",
+      "pages": "725--734",
+      "year": "2019",
+      "editor": "Chaudhuri, Kamalika and Salakhutdinov, Ruslan",
+      "volume": "97",
+      "series": "Proceedings of Machine Learning Research",
+      "month": "09--15 Jun",
+      "publisher": "PMLR",
+      "pdf": "http://proceedings.mlr.press/v97/bouthillier19a/bouthillier19a.pdf",
+      "url": "https://proceedings.mlr.press/v97/bouthillier19a.html"
+    },
+    "selected_fields": {
+      "title": "Unreproducible Research is Reproducible",
+      "author": "Bouthillier, Xavier and Laurent, C{\\'e}sar and Vincent, Pascal",
+      "booktitle": "Proceedings of the 36th International Conference on Machine Learning",
+      "pages": "725--734",
+      "year": "2019",
+      "editor": "Chaudhuri, Kamalika and Salakhutdinov, Ruslan",
+      "volume": "97",
+      "series": "Proceedings of Machine Learning Research",
+      "month": "09--15 Jun",
+      "publisher": "PMLR",
+      "pdf": "http://proceedings.mlr.press/v97/bouthillier19a/bouthillier19a.pdf",
+      "url": "https://proceedings.mlr.press/v97/bouthillier19a.html",
+      "note": "Official publisher BibTeX; DOI not listed there. This is the published proceedings record, not a substituted arXiv DOI."
+    }
+  }
+]

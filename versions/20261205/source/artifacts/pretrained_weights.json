@@ -1,0 +1,8 @@
+{
+  "path": "C:\\Users\\DAKER\\.cache\\torch\\hub\\checkpoints\\resnet18-f37072fd.pth",
+  "sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "source": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+  "weights": "torchvision ResNet18_Weights.IMAGENET1K_V1",
+  "declared_pretraining_dataset": "ImageNet-1K",
+  "course_training_or_test_data_added_to_pretraining_by_this_project": false
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS_FROZEN_FULL_117",
+  "checkpoint_sha256": "ed3fa02de9ceda5fcea0fb46994263e33e530754b32b10d6dbe8afbac5887aa4",
+  "metrics": {
+    "classification_map": 1.0,
+    "detection_map50": 0.9680444220097193,
+    "segmentation_miou": 0.7893358731686912
+  },
+  "frozen_vs_selected_delta": {
+    "classification_map": 0.0,
+    "detection_map50": 0.0,
+    "segmentation_miou": 0.0
+  },
+  "test_used_for_selection": false
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS_ORIGINALS_UNCHANGED",
+  "checked_utc": "2026-12-05T10:41:15.402785+00:00",
+  "training_input_files": 588,
+  "changed": [],
+  "three_teacher_checkers_unchanged": true,
+  "teacher_template_unchanged": true,
+  "old_frozen_checkpoint_unchanged": true,
+  "test_used_for_selection": false
+}

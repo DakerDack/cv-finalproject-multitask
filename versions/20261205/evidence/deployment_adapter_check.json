@@ -1,0 +1,47 @@
+{
+  "status": "PASS_REAL_NEW_AND_LEGACY_ADAPTER",
+  "cases": [
+    {
+      "model": "new_yolo",
+      "image_id": 1,
+      "backbone_calls": 1,
+      "checkpoint_sha256": "efe84160c922dd643c003f8d7b93a46e16cc47fd02988f779d9b1cd4b6a2ce9b",
+      "comparison": "Exact existing full117 CPU output",
+      "scores_match_reference": true,
+      "detections_match_reference": true,
+      "native_mask_identical_to_reference": true
+    },
+    {
+      "model": "new_yolo",
+      "image_id": 526,
+      "backbone_calls": 1,
+      "checkpoint_sha256": "efe84160c922dd643c003f8d7b93a46e16cc47fd02988f779d9b1cd4b6a2ce9b",
+      "comparison": "Exact existing full117 CPU output",
+      "scores_match_reference": true,
+      "detections_match_reference": true,
+      "native_mask_identical_to_reference": true
+    },
+    {
+      "model": "legacy_fcos",
+      "image_id": 1,
+      "backbone_calls": 1,
+      "checkpoint_sha256": "b42575ca1cd0bb52c70ff9d40c1a74160b0646f49355972d5f3f09f141069245",
+      "comparison": "Unmodified pre-dispatch source from actual completed training snapshot; same single-image CPU conditions",
+      "scores_match_reference": true,
+      "detections_match_reference": true,
+      "native_mask_identical_to_reference": true
+    },
+    {
+      "model": "legacy_fcos",
+      "image_id": 526,
+      "backbone_calls": 1,
+      "checkpoint_sha256": "b42575ca1cd0bb52c70ff9d40c1a74160b0646f49355972d5f3f09f141069245",
+      "comparison": "Unmodified pre-dispatch source from actual completed training snapshot; same single-image CPU conditions",
+      "scores_match_reference": true,
+      "detections_match_reference": true,
+      "native_mask_identical_to_reference": true
+    }
+  ],
+  "scope": "Integration only, two real held-out image shapes per model; formal accuracy remains the full117 evaluation.",
+  "metadata_correction": "Comparison field names corrected only; actual executed assertions unchanged. Legacy reference is the preserved pre-dispatch source under matched single-image CPU conditions, not a bit-identical comparison against a historical full batch."
+}

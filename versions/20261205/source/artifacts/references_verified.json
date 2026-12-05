@@ -1,0 +1,10 @@
+{
+  "verified_date": "2026-11-26",
+  "sources": [
+    {"title": "Deep Residual Learning for Image Recognition", "authors": "He K, Zhang X, Ren S, Sun J", "venue": "CVPR 2016", "url": "https://arxiv.org/abs/1512.03385"},
+    {"title": "Feature Pyramid Networks for Object Detection", "authors": "Lin T Y, Dollar P, Girshick R, He K, Hariharan B, Belongie S", "venue": "CVPR 2017", "url": "https://arxiv.org/abs/1612.03144"},
+    {"title": "FCOS: Fully Convolutional One-Stage Object Detection", "authors": "Tian Z, Shen C, Chen H, He T", "venue": "ICCV 2019", "url": "https://arxiv.org/abs/1904.01355"},
+    {"title": "Torchvision ResNet18 API and ImageNet weights", "url": "https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html", "note": "Online stable docs are 0.29; actual executed torchvision is 0.26.0 and local source is authoritative for this project"},
+    {"title": "Torchvision FCOS source v0.26.0", "url": "https://github.com/pytorch/vision/blob/v0.26.0/torchvision/models/detection/fcos.py", "note": "FCOSHead/compute_loss reuse, not a pretrained FCOS detector"}
+  ]
+}

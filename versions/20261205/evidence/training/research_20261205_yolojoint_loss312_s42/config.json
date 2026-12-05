@@ -1,0 +1,339 @@
+{
+  "run_name": "research_20261205_yolojoint_loss312_s42",
+  "seed": 42,
+  "weights": [
+    3,
+    1,
+    2
+  ],
+  "init_detector": "artifacts/initialization/20261205_yolo_course/yolo11s_course_80ep.pt",
+  "source_split": "artifacts/initialization/20261205_yolo_course/source_split.json",
+  "imgsz": 640,
+  "epochs": 60,
+  "batch_size": 4,
+  "backbone_lr": 1e-05,
+  "detector_lr": 0.0001,
+  "head_lr": 0.001,
+  "rotation90": true,
+  "classifier_lr": 0.0001,
+  "model_type": "yolo_joint",
+  "architecture": "SharedYOLO11s_3Task_Joint",
+  "yolo_architecture": {
+    "nc": 10,
+    "scales": {
+      "n": [
+        0.5,
+        0.25,
+        1024
+      ],
+      "s": [
+        0.5,
+        0.5,
+        1024
+      ],
+      "m": [
+        0.5,
+        1.0,
+        512
+      ],
+      "l": [
+        1.0,
+        1.0,
+        512
+      ],
+      "x": [
+        1.0,
+        1.5,
+        512
+      ]
+    },
+    "backbone": [
+      [
+        -1,
+        1,
+        "Conv",
+        [
+          64,
+          3,
+          2
+        ]
+      ],
+      [
+        -1,
+        1,
+        "Conv",
+        [
+          128,
+          3,
+          2
+        ]
+      ],
+      [
+        -1,
+        2,
+        "C3k2",
+        [
+          256,
+          false,
+          0.25
+        ]
+      ],
+      [
+        -1,
+        1,
+        "Conv",
+        [
+          256,
+          3,
+          2
+        ]
+      ],
+      [
+        -1,
+        2,
+        "C3k2",
+        [
+          512,
+          false,
+          0.25
+        ]
+      ],
+      [
+        -1,
+        1,
+        "Conv",
+        [
+          512,
+          3,
+          2
+        ]
+      ],
+      [
+        -1,
+        2,
+        "C3k2",
+        [
+          512,
+          true
+        ]
+      ],
+      [
+        -1,
+        1,
+        "Conv",
+        [
+          1024,
+          3,
+          2
+        ]
+      ],
+      [
+        -1,
+        2,
+        "C3k2",
+        [
+          1024,
+          true
+        ]
+      ],
+      [
+        -1,
+        1,
+        "SPPF",
+        [
+          1024,
+          5
+        ]
+      ],
+      [
+        -1,
+        2,
+        "C2PSA",
+        [
+          1024
+        ]
+      ]
+    ],
+    "head": [
+      [
+        -1,
+        1,
+        "nn.Upsample",
+        [
+          "None",
+          2,
+          "nearest"
+        ]
+      ],
+      [
+        [
+          -1,
+          6
+        ],
+        1,
+        "Concat",
+        [
+          1
+        ]
+      ],
+      [
+        -1,
+        2,
+        "C3k2",
+        [
+          512,
+          false
+        ]
+      ],
+      [
+        -1,
+        1,
+        "nn.Upsample",
+        [
+          "None",
+          2,
+          "nearest"
+        ]
+      ],
+      [
+        [
+          -1,
+          4
+        ],
+        1,
+        "Concat",
+        [
+          1
+        ]
+      ],
+      [
+        -1,
+        2,
+        "C3k2",
+        [
+          256,
+          false
+        ]
+      ],
+      [
+        -1,
+        1,
+        "Conv",
+        [
+          256,
+          3,
+          2
+        ]
+      ],
+      [
+        [
+          -1,
+          13
+        ],
+        1,
+        "Concat",
+        [
+          1
+        ]
+      ],
+      [
+        -1,
+        2,
+        "C3k2",
+        [
+          512,
+          false
+        ]
+      ],
+      [
+        -1,
+        1,
+        "Conv",
+        [
+          512,
+          3,
+          2
+        ]
+      ],
+      [
+        [
+          -1,
+          10
+        ],
+        1,
+        "Concat",
+        [
+          1
+        ]
+      ],
+      [
+        -1,
+        2,
+        "C3k2",
+        [
+          1024,
+          true
+        ]
+      ],
+      [
+        [
+          16,
+          19,
+          22
+        ],
+        1,
+        "Detect",
+        [
+          "nc"
+        ]
+      ]
+    ],
+    "scale": "s",
+    "yaml_file": "yolo11s.yaml",
+    "ch": 3,
+    "channels": 3
+  },
+  "split_sha256": "efc80c5c5d08ba3df74daa5e167bc0034d2a45d33cbc8c76dc69d808d58b17d1",
+  "parameters": 9892503,
+  "cls_weight": 3,
+  "det_weight": 1,
+  "seg_weight": 2,
+  "initial_checkpoint_sha256": "6cf862037ebce9c9c8f62dcfb1889c63d62590b1f680c9e34a20a032a73a2549",
+  "source_split_sha256": "9d25d8e0d42f6994ebc8f2fb2a14d2bb60f63b71584964575c668a86ac7e0a0e",
+  "pretrained_source": "Existing course YOLO11s detector trained on identical 468 IDs; historical COCO initialization. Independent MIL classification towers copy detector class towers; segmentation head random. No new datasets or weight downloads.",
+  "classifier_type": "independent_multiscale_spatial_towers_global_max_MIL",
+  "learning_rates": {
+    "shared": 1e-05,
+    "detection_head": 0.0001,
+    "classification_head": 0.0001,
+    "new_segmentation_head": 0.001
+  },
+  "parameter_groups": [
+    8608384,
+    823262,
+    183326,
+    277515
+  ],
+  "detector_internal_gains": {
+    "box": 7.5,
+    "cls": 0.5,
+    "dfl": 1.5
+  },
+  "detector_class_weights": null,
+  "runtime": {
+    "torch": "2.11.0+cu128",
+    "cuda": "12.8",
+    "ultralytics": "8.4.192",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.5.2",
+    "torch_threads": 4,
+    "deterministic_algorithms": false
+  },
+  "command": [
+    "D:\\CV_Experiment3\\.venv\\Scripts\\python.exe",
+    "scripts/train_yolo_joint.py",
+    "--config",
+    "research\\20261205\\yolo_exploration\\research_20261205_yolojoint_loss312_s42.json"
+  ]
+}

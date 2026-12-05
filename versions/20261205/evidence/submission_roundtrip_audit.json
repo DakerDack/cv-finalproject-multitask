@@ -1,0 +1,79 @@
+{
+  "status": "PASS_FULL_VALIDATION_JSON_ROUNDTRIP",
+  "checkpoint_sha256": "ed3fa02de9ceda5fcea0fb46994263e33e530754b32b10d6dbe8afbac5887aa4",
+  "validation_images": 117,
+  "test_data_used": false,
+  "official_checkers_run": false,
+  "official_checker_note": "These are 117 real validation predictions, not the official 65-image submission. Schema serialization is reused; hidden format checks occur separately after freezing.",
+  "native": {
+    "classification_map": 1.0,
+    "detection_map50": 0.9680444220097193,
+    "segmentation_miou": 0.7893358731686912
+  },
+  "serialized": {
+    "classification_map": 1.0,
+    "detection_map50": 0.968024202264288,
+    "segmentation_miou": 0.7892707213573947
+  },
+  "per_class": {
+    "classification_AP": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "detection_AP50": [
+      0.9996305600709325,
+      0.8276949073386722,
+      0.9808897870815081,
+      0.9943319936832392,
+      0.9996287128712871,
+      1.0,
+      1.0,
+      0.9861292312600132,
+      0.9434923492349236,
+      0.948444481102304
+    ],
+    "segmentation_IoU": [
+      0.6947307479388262,
+      0.5252291045600088,
+      0.8108464790184555,
+      0.8833886035641058,
+      0.9100031154790758,
+      0.9068452208416266,
+      0.931763660595291,
+      0.7995891409123764,
+      0.7496600757218527,
+      0.6806510649423295
+    ]
+  },
+  "files": {
+    "classification": {
+      "path": "research\\20261205\\final_evaluation\\submission_roundtrip\\validation_classification.json",
+      "sha256": "36b0d866ee6f33beb3b07dc81fd715a30e6948fe9b250e1cd1fe6f474f807f3d",
+      "records": 117
+    },
+    "detection": {
+      "path": "research\\20261205\\final_evaluation\\submission_roundtrip\\validation_detection.json",
+      "sha256": "161e990d8ab6077de6f4c140132390669c9c3b5dcc5153bf7b4abba440908fb5",
+      "records": 1204
+    },
+    "segmentation": {
+      "path": "research\\20261205\\final_evaluation\\submission_roundtrip\\validation_segmentation.json",
+      "sha256": "1567850f3f98b05c9ac89e8d25a8b127450cf23d70977e5b2acc104b15abcceb",
+      "records": 161
+    }
+  },
+  "limits": "Uses the same local metric implementation and deterministic record order. Rounded detection ties depend on this ordering; hidden evaluator tie handling is unknown. No setting selected here.",
+  "serialized_minus_native": {
+    "classification_map": 0.0,
+    "detection_map50": -2.0219745431315772e-05,
+    "segmentation_miou": -6.515181129651548e-05
+  }
+}

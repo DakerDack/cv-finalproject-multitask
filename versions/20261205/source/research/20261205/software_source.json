@@ -1,0 +1,16 @@
+{
+  "package": "ultralytics",
+  "version": "8.4.192",
+  "author": null,
+  "project_urls": [
+    "Homepage, https://ultralytics.com",
+    "Source, https://github.com/ultralytics/ultralytics",
+    "Documentation, https://docs.ultralytics.com",
+    "Bug Reports, https://github.com/ultralytics/ultralytics/issues",
+    "Changelog, https://github.com/ultralytics/ultralytics/releases"
+  ],
+  "home_page": null,
+  "documentation_url": "https://docs.ultralytics.com/models/yolo11/",
+  "verified_utc": "2026-12-05T08:18:56.403889+00:00",
+  "note": "Software provenance and official rolling documentation, not an external dataset or a claim of reproducing publisher benchmark scores. Actual executable source is retained in each run source.zip."
+}

@@ -1,0 +1,506 @@
+{
+  "status": "COMPLETE_AVAILABLE_RUNS_USER_CLOSED",
+  "results": [
+    {
+      "run_name": "research_20261205_loss111_s42",
+      "group": "loss_ablation",
+      "source_sha256": "7ace135de95e564a02d763c731933c594d53029c54bcd6cfc928f21749ca198a",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\evaluation_loss111_s42",
+      "raw_metrics": {
+        "classification_map": 0.9838282283238229,
+        "detection_map50": 0.914065777879074,
+        "segmentation_miou": 0.7491018621132355
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        -6.2770751663165925e-06,
+        2.1872578176429514e-06
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": true
+    },
+    {
+      "run_name": "research_20261205_loss112_s42",
+      "group": "loss_ablation",
+      "source_sha256": "336c6a5cb2cee24d9349f591341d86baa25308052149bcf34d9191ef3d36cf1f",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_loss112_s42\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9842865107821053,
+        "detection_map50": 0.9127110885873051,
+        "segmentation_miou": 0.7534929403380212
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        -4.6201389450994945e-05,
+        -1.0044361313688022e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_loss311_s42",
+      "group": "loss_ablation",
+      "source_sha256": "b02620085acaee41cde54e9130f392048cdc0fdd85c331555cf5e6f9b59f9cd9",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_loss311_s42\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9844213363033022,
+        "detection_map50": 0.9156976323334372,
+        "segmentation_miou": 0.7454150651475694
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        6.397998364215951e-06,
+        1.0302582252541548e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_loss312_s42",
+      "group": "loss_ablation",
+      "source_sha256": "329441d2cc1e97e47def5d542ebde6d5e070bdfc5a78d1360bc5c5f1d982f48a",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_loss312_s42\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9846355199904897,
+        "detection_map50": 0.9108220499731237,
+        "segmentation_miou": 0.7505970058764679
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        -3.2513003278555885e-07,
+        5.126196976679154e-06
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_loss111_s43",
+      "group": "loss_ablation",
+      "source_sha256": "e76a19c983084b8e329f151c8278c8359b6e74d90d7ba5a13a367b02c86be807",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_loss111_s43\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9860289060896479,
+        "detection_map50": 0.9056100995127616,
+        "segmentation_miou": 0.7456652829629105
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        -1.2628819850202255e-05,
+        1.6953161928512372e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_loss112_s43",
+      "group": "loss_ablation",
+      "source_sha256": "9e4e7df920948a70de319efd1cf9b774e015f803c2340592fdf645213d69c3ac",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_loss112_s43\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9817562559161453,
+        "detection_map50": 0.9077537595654566,
+        "segmentation_miou": 0.7508587892240863
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        -3.0009588103396823e-06,
+        9.182053288814274e-06
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_loss311_s43",
+      "group": "loss_ablation",
+      "source_sha256": "3e79f93c81d048fb42f952225c43da56ce33fbe0703e0fd0e01143d766a56e53",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_loss311_s43\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9873775526374743,
+        "detection_map50": 0.9170310232382526,
+        "segmentation_miou": 0.743244481178641
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        1.099979858731892e-05,
+        6.203414460781431e-06
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_loss312_s43",
+      "group": "loss_ablation",
+      "source_sha256": "c5523a5c98904ffb916c626408fd5bb3eb24329f105b6bbeced8c651edd673fe",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_loss312_s43\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9858925227152782,
+        "detection_map50": 0.9178653776226827,
+        "segmentation_miou": 0.740976544716544
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        -2.985792113729957e-05,
+        -2.6618428665692306e-06
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_yolojoint_loss111_s42",
+      "group": "yolo_exploration",
+      "source_sha256": "d1dae69901d4d212a1e065653de33ed9c7838f482439bed744b911ee92125544",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\evaluation_yolo111_s42_interim",
+      "raw_metrics": {
+        "classification_map": 0.9943337642749407,
+        "detection_map50": 0.9649276357612161,
+        "segmentation_miou": 0.7815541943380782
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        3.854443798212426e-05,
+        -3.003109097365897e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": true,
+      "fixed_inference_metrics": {
+        "classification_map": 0.9943337642749407,
+        "detection_map50": 0.9649276357612161,
+        "segmentation_miou": 0.7872808476125288
+      },
+      "fixed_inference_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_yolojoint_loss111_s42\\fixed_inference",
+      "fixed_inference_sha256": "c3061145166d8f5f8156f89649646a4954a85376e4e76f81372cb0c7f572f528"
+    },
+    {
+      "run_name": "research_20261205_yolojoint_loss312_s42",
+      "group": "yolo_exploration",
+      "source_sha256": "d65f334b091857f4c065340033af3fb9462dc5a8f03086a4d4db9de797fe090c",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\evaluation_yolo312_s42_meanbest",
+      "raw_metrics": {
+        "classification_map": 0.9956988436400203,
+        "detection_map50": 0.9619571467397041,
+        "segmentation_miou": 0.788148060702878
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        1.7594627983563704e-05,
+        1.4349326921236916e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": true,
+      "fixed_inference_metrics": {
+        "classification_map": 0.9956988436400203,
+        "detection_map50": 0.9619571467397041,
+        "segmentation_miou": 0.7924472895315375
+      },
+      "fixed_inference_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_yolojoint_loss312_s42\\fixed_inference",
+      "fixed_inference_sha256": "cdf2180a4386d512ef549ae90ba7fa4a8a1ed79a6f00f8d018f41952af1dff81"
+    },
+    {
+      "run_name": "research_20261205_perf_none_s42",
+      "group": "performance_exploration",
+      "source_sha256": "4d5174f814a297551cece1c117aabc6eb138ef226706793392d0163d044c6fdd",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\evaluation_perf_none_s42",
+      "raw_metrics": {
+        "classification_map": 0.9833143625713285,
+        "detection_map50": 0.9187919535653194,
+        "segmentation_miou": 0.7640171062152682
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        -2.248946581318023e-05,
+        4.982149282128923e-06
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": true
+    },
+    {
+      "run_name": "research_20261205_perf_rot90_s42",
+      "group": "performance_exploration",
+      "source_sha256": "c362394bbf94286d6387a415ea127d9e61e9c44e02293977f96969567df82ae4",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\evaluation_perf_rot90_s42",
+      "raw_metrics": {
+        "classification_map": 0.9843869610781375,
+        "detection_map50": 0.928897897091032,
+        "segmentation_miou": 0.7604885025482513
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        1.7139709233227052e-05,
+        -2.941573348103077e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": true
+    },
+    {
+      "run_name": "research_20261205_perf_ema_s42",
+      "group": "performance_exploration",
+      "source_sha256": "ca42ea63c172af05491e383325bf3d5bb6327be84baf20373e7a7681ec5cff75",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_perf_ema_s42\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9837568576980342,
+        "detection_map50": 0.9161941809800085,
+        "segmentation_miou": 0.7624137786034917
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        -1.2880903685896783e-06,
+        -9.506246844703803e-06
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_perf_rot90ema_s42",
+      "group": "performance_exploration",
+      "source_sha256": "845b6419b5c102ab86a67512329effe929c28104d0c3f9dcb445a91c0688a5e1",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_perf_rot90ema_s42\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9842334439963082,
+        "detection_map50": 0.9261298081456918,
+        "segmentation_miou": 0.7618826175815654
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        -7.311198412018882e-06,
+        -1.1706530603117216e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_loss111_s44",
+      "group": "loss_ablation",
+      "source_sha256": "8de37182058f6d1d7707131b586cabd072bc907635089ab1c126506e23fa545c",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_loss111_s44\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9822977360396999,
+        "detection_map50": 0.91626469502246,
+        "segmentation_miou": 0.7402767431424524
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        -5.523907239401993e-07,
+        -1.3765541045929197e-06
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_loss112_s44",
+      "group": "loss_ablation",
+      "source_sha256": "ce3bc0054816bd641be2e974d7d8b93326a899abd454435ef5d2bd7bb4d97b2c",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_loss112_s44\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9814692969795461,
+        "detection_map50": 0.9159803103062952,
+        "segmentation_miou": 0.7451636585340162
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        8.329443651255986e-06,
+        1.3095282612507475e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_loss311_s44",
+      "group": "loss_ablation",
+      "source_sha256": "1cbd15088aba86cb8d6fbc310e51ef1b37e9a12f2ea0efed367a5752e03b8107",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_loss311_s44\\raw",
+      "raw_metrics": {
+        "classification_map": 0.981442810633987,
+        "detection_map50": 0.9159336179159563,
+        "segmentation_miou": 0.7370991433287732
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        -1.7827191008956689e-06,
+        3.027457725390814e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_loss312_s44",
+      "group": "loss_ablation",
+      "source_sha256": "e1728f15e22aed8382ada623add42ede9cb8f4d5f486aa798d351c7caeaf0839",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_loss312_s44\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9794962318886278,
+        "detection_map50": 0.916782540442741,
+        "segmentation_miou": 0.7421189534401046
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        4.69641813660715e-07,
+        -4.0194044804708895e-06
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_yolojoint_loss111_s43",
+      "group": "yolo_confirmation",
+      "source_sha256": "e7ccc80a14cf84f3dbaf2b703ea7309525e4af33c92727230a1c6026af40d5a2",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_yolojoint_loss111_s43\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9985768398268398,
+        "detection_map50": 0.961712518093516,
+        "segmentation_miou": 0.7836791933560171
+      },
+      "cpu_minus_training_gpu": [
+        0.00023809523809525945,
+        -2.0007627451912313e-05,
+        -1.0948301448543418e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false,
+      "fixed_inference_metrics": {
+        "classification_map": 0.9985768398268398,
+        "detection_map50": 0.961712518093516,
+        "segmentation_miou": 0.7878451663644077
+      },
+      "fixed_inference_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_yolojoint_loss111_s43\\fixed_inference",
+      "fixed_inference_sha256": "884478f0964a5d83f9de18863fbb7442f6ba77db96a5ac805c6970652dd5320a"
+    },
+    {
+      "run_name": "research_20261205_yolojoint_loss312_s43",
+      "group": "yolo_confirmation",
+      "source_sha256": "52143d11d32b34b8255b30db70e4351e7069463bd073cae3c60decb93540c411",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_yolojoint_loss312_s43\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9992164289958408,
+        "detection_map50": 0.960281864746808,
+        "segmentation_miou": 0.7856408378648407
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        6.6955131693413605e-06,
+        1.4378478362497837e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false,
+      "fixed_inference_metrics": {
+        "classification_map": 0.9992164289958408,
+        "detection_map50": 0.960281864746808,
+        "segmentation_miou": 0.7870333866401285
+      },
+      "fixed_inference_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_yolojoint_loss312_s43\\fixed_inference",
+      "fixed_inference_sha256": "6f54dfbc800b90ad8c9be66ef36111490e72ec54d38571329e5d0beceaa097e9"
+    },
+    {
+      "run_name": "research_20261205_yolojoint_loss111_s44",
+      "group": "yolo_confirmation",
+      "source_sha256": "810092a328cc27aa241c5aacf846e59d40632dc2619cb490e642e33d54d3714d",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_yolojoint_loss111_s44\\raw",
+      "raw_metrics": {
+        "classification_map": 0.99866452991453,
+        "detection_map50": 0.9621563109489447,
+        "segmentation_miou": 0.7843333833804571
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        0.0,
+        -7.080449138463507e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false,
+      "fixed_inference_metrics": {
+        "classification_map": 0.99866452991453,
+        "detection_map50": 0.9621563109489447,
+        "segmentation_miou": 0.7889524032163253
+      },
+      "fixed_inference_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_yolojoint_loss111_s44\\fixed_inference",
+      "fixed_inference_sha256": "d9fb8c32a6ae51f79dbbf278432f006ec382688ad8d916a40d9893b60a935433"
+    },
+    {
+      "run_name": "research_20261205_yolojoint_loss312_s44",
+      "group": "yolo_confirmation",
+      "source_sha256": "06db290163c7370c60ccf38c3d406b2d7682d33c6fc61749cd601676086649c8",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_yolojoint_loss312_s44\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9970588235294118,
+        "detection_map50": 0.9680444220097193,
+        "segmentation_miou": 0.7847452036794894
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        3.4231395765749184e-06,
+        -1.7939518324849857e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false,
+      "fixed_inference_metrics": {
+        "classification_map": 0.9970588235294118,
+        "detection_map50": 0.9680444220097193,
+        "segmentation_miou": 0.7893358731686912
+      },
+      "fixed_inference_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_yolojoint_loss312_s44\\fixed_inference",
+      "fixed_inference_sha256": "9c7f3a33cf117c7140d00b03f86b8c1b6bc49b0c01b9661cd1e6c3ed8916cf01"
+    },
+    {
+      "run_name": "research_20261205_perf_none_s43",
+      "group": "performance_confirmation",
+      "source_sha256": "58273f5b3ad51db3b2e0483575b73f640220bb255dfec24c4e784f56cebe14ea",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_perf_none_s43\\raw",
+      "raw_metrics": {
+        "classification_map": 0.98080699494498,
+        "detection_map50": 0.9180468612501311,
+        "segmentation_miou": 0.7618719742561227
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        1.2913792951763092e-05,
+        -2.218075696802657e-05
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_perf_rot90_s43",
+      "group": "performance_confirmation",
+      "source_sha256": "c649a0bc4b03f90beab9f48b62bcbd4accf284b569597dac1916d8733d341b99",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_perf_rot90_s43\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9846037581699345,
+        "detection_map50": 0.9216491831965439,
+        "segmentation_miou": 0.7560145974498553
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        1.529564989677379e-05,
+        1.7012490456380647e-06
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    },
+    {
+      "run_name": "research_20261205_perf_none_s44",
+      "group": "performance_confirmation",
+      "source_sha256": "e55f9650823128d00b44e7e6f55a2b4682303282f9469afac4bc1d116174fa5c",
+      "raw_evaluation": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\research_20261205_perf_none_s44\\raw",
+      "raw_metrics": {
+        "classification_map": 0.9812127728449871,
+        "detection_map50": 0.9157835861660804,
+        "segmentation_miou": 0.7587358557223927
+      },
+      "cpu_minus_training_gpu": [
+        0.0,
+        1.5470843839349158e-07,
+        -9.292467526234027e-06
+      ],
+      "agreement_within_0.001": true,
+      "raw_reused_existing_evidence": false
+    }
+  ],
+  "started_unix": 1796452731.4084837,
+  "current_run": "research_20261205_perf_none_s44",
+  "updated_unix": 1796466936.4387274,
+  "validated_completed_runs": 25,
+  "original_planned_main_runs": 26,
+  "cancelled_not_evaluated": [
+    "research_20261205_perf_rot90_s44"
+  ],
+  "user_scope_closed_unix": 1796466940.8617487
+}
