@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="shape-23554" data-pptx-object="picture" data-pptx-frame="0 0 335 82.33" data-pptx-source-ref="slide:23554">
+<image data-pptx-object="picture" data-pptx-frame="0 0 335 82.33" href="../images/image2.png" x="0" y="0" width="335" height="82.33" preserveAspectRatio="none" />
+</g>
+<g id="shape-15" data-pptx-object="shape" data-pptx-frame="318.5 -0.5 961.5 82.83" data-pptx-prst="rect" data-pptx-source-ref="slide:15" data-pptx-semantic-object="shape">
+<path d="M 318.5 -0.5 L 1280 -0.5 L 1280 82.33 L 318.5 82.33 Z" fill="#8C0A41" stroke="none" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="0 617.93 1280 102.07" data-pptx-prst="rect" data-pptx-source-ref="slide:10" data-pptx-semantic-object="shape">
+<path d="M 0 617.93 L 1280 617.93 L 1280 720 L 0 720 Z" fill="#8C0A41" stroke="none" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-16" data-pptx-object="shape" data-pptx-frame="904 667.33 288 38.33" data-ph-type="sldNum" data-pptx-placeholder-index="12" data-pptx-placeholder-size="quarter" data-pptx-prst="rect" data-pptx-source-ref="slide:16" data-pptx-semantic-object="shape">
+<path d="M 904 667.33 L 1192 667.33 L 1192 705.67 L 904 705.67 Z" fill="none" data-ph-type="sldNum" data-pptx-placeholder-index="12" data-pptx-placeholder-size="quarter" data-pptx-part="geometry" />
+
+
+<text x="1182.4" y="692.53" text-anchor="end" xml:space="preserve" font-size="24" fill="#FFFFFF">3</text>
+</g>
+<g id="shape-14" data-pptx-object="picture" data-pptx-frame="987.83 4.85 252 72.67" data-pptx-source-ref="slide:14">
+<svg data-pptx-object="picture" data-pptx-frame="987.83 4.85 252 72.67" x="987.83" y="4.85" width="252" height="72.67" viewBox="0.66867 0.177 0.28001 0.12538" preserveAspectRatio="none" overflow="hidden"><image href="../images/image3.png" x="0" y="0" width="1" height="1" preserveAspectRatio="none" /></svg>
+</g><g id="paper-header" data-pptx-bounds="48 94 1184 88"><text x="48" y="129" font-size="31" fill="#8C0A41" font-weight="bold" text-anchor="start">工作贡献：实现、实验与可复核证据</text><text x="49" y="166" font-size="21" fill="#5B6772" font-weight="normal" text-anchor="start">贡献范围是课程系统设计与实证分析，不宣称新算法或领域最优。</text></g><g id="paper-footer" data-pptx-bounds="48 636 1090 63"><text x="48" y="659" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start">01 / 问题与数据</text><text x="48" y="687" font-size="16" fill="#FFFFFF" font-weight="normal" text-anchor="start">共享多任务遥感视觉  /  课程设计研究汇报  /  2026.12</text></g><g id="paper-exhibit" data-pptx-bounds="48 184 1184 382"><text x="60" y="259" font-size="68" fill="#527EAF" font-weight="bold" text-anchor="start">25</text><text x="60" y="302" font-size="24" fill="#5B6772" font-weight="normal" text-anchor="start">完整新训练 run</text><text x="458" y="259" font-size="68" fill="#42949E" font-weight="bold" text-anchor="start">816</text><text x="458" y="302" font-size="24" fill="#5B6772" font-weight="normal" text-anchor="start">新训练 epoch</text><text x="860" y="259" font-size="68" fill="#8C0A41" font-weight="bold" text-anchor="start">117</text><text x="860" y="302" font-size="24" fill="#5B6772" font-weight="normal" text-anchor="start">逐模型完整验证图</text><text x="60" y="361" font-size="22" fill="#8C0A41" font-weight="bold" text-anchor="start">方法实现</text><text x="60" y="392" font-size="18" fill="#5B6772" font-weight="normal" text-anchor="start">共享编码器、独立 MIL 分类塔、三尺度检测、C2/P3 分割融合。</text><text x="60" y="430" font-size="22" fill="#8C0A41" font-weight="bold" text-anchor="start">实验论证</text><text x="60" y="461" font-size="18" fill="#5B6772" font-weight="normal" text-anchor="start">三种子权重对照、完整末轮复核、条件 bootstrap 与负结果。</text><text x="60" y="499" font-size="22" fill="#8C0A41" font-weight="bold" text-anchor="start">实际交付</text><text x="60" y="530" font-size="18" fill="#5B6772" font-weight="normal" text-anchor="start">冻结模型、三份预测、官方检查、交互平台与真实操作视频。</text></g><g id="paper-caption" data-pptx-bounds="48 574 1184 35"><text x="49" y="597" font-size="16" fill="#5B6772" font-weight="normal" text-anchor="start">816 = 12×24 + 4×24 + 3×24 + 6×60；不包含历史课程检测预训练。</text></g></svg>

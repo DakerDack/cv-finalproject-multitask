@@ -1,5 +1,13 @@
 # 最新补充交付：2026-12-09
 
+<!-- conference-20261210 -->
+## 最新汇报：2026-12-10
+
+[38页模板会议论文式PPT、PDF、科研图源及新版总包](https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/conference-20261210)。
+保留用户深圳大学模板；14组科学图、共享模型/读出机制图、三种子对照、完整EMA探索、误例、实际平台截图及38页讲稿。新总包追加本次材料，旧版成果保留。没有训练或改变最终模型。
+
+正文最终117图验证仍为 **1.000000 / 0.968044 / 0.789336**；隐藏测试精度未知，真实身份和分工待补。完整图源含SVG/PDF/600dpi TIFF和原生模板工作区。见 [版本说明](versions/20261210/README.md)。
+
 **PPT和平台演示已补齐：20页可编辑PPT、逐页讲稿、PDF及30.8秒真实MP4。模型与预测保持冻结。**
 
 [查看本次材料与核验说明](versions/20261209/README.md) · [下载补充包或合并总包](https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/supplement-20261209)

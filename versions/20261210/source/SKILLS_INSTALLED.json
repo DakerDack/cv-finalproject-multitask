@@ -1,0 +1,21 @@
+{
+  "status": "THREE_INSTALLED",
+  "skills": [
+    {
+      "installed_name": "scipilot-figure-skill",
+      "files": 21,
+      "entrypoint_sha256": "79e7438109306d40638728ba8adaadf7312d486215189b320e157ab2e382adcc"
+    },
+    {
+      "installed_name": "nature-figure",
+      "files": 101,
+      "entrypoint_sha256": "3d4c9feb82117ee9c7d5a66c6651b1542d60d17a8ad1b094c348b87d66621280"
+    },
+    {
+      "installed_name": "GPT-Image2-Skill",
+      "files": 44,
+      "entrypoint_sha256": "f8994d19201278d35372dfa0d101f69f67f293a69977a178cfdf99822ca24cca"
+    }
+  ],
+  "commits": "inputs/skill_sources.json"
+}

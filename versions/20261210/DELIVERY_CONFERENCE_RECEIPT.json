@@ -1,0 +1,3133 @@
+{
+  "status": "PASS_CONFERENCE_ADDITIVE_DELIVERY",
+  "source_figures": {
+    "path": "D:\\CV_FinalProject\\delivery\\conference_20261210\\交付文件\\科研图与PPT制作源文件_20261210.zip",
+    "bytes": 26530208,
+    "sha256": "18339b17af2bef8b47b15535a374ee7321324fcd3454ed6979491d60303fbfd6",
+    "files": 249,
+    "members": {
+      "conference_20261210/AI_GENERATION_CALLS.json": {
+        "bytes": 6359,
+        "sha256": "85ed726549456253a2aea1f9f5a32a5753536fbda172718137c3b33379001a6b"
+      },
+      "conference_20261210/CONFERENCE_AUDIT.json": {
+        "bytes": 2641,
+        "sha256": "bac4ba51353ea88fc5794e5a992d1502e42ecb20f0af4c5c02e6e03ab22bdbb7"
+      },
+      "conference_20261210/FIGURE_CONTRACT.md": {
+        "bytes": 1649,
+        "sha256": "6d0d7a356181982c9606f15708a38409819d49e064e0cba8118048f0f088b016"
+      },
+      "conference_20261210/PDF_FONT_AUDIT.json": {
+        "bytes": 3938,
+        "sha256": "dd835be3aa955b7db6f30015095ee9ddf1065e8bd9f52c27351e4cac068a04bf"
+      },
+      "conference_20261210/README.md": {
+        "bytes": 5628,
+        "sha256": "66853f1b3e506f76738b877add8fce4a1b5f433e2e047ba5cd0969aae3873f45"
+      },
+      "conference_20261210/REFERENCES.md": {
+        "bytes": 2527,
+        "sha256": "321c04d83a43694b2098eec1527dd5457b307573fd0b7c1d308ce03e45876c75"
+      },
+      "conference_20261210/SKILLS_INSTALLED.json": {
+        "bytes": 626,
+        "sha256": "27f204e0851bc5ae418e57c25a8e6f4c29f3b0d0cb4d23196411c6a3e939aa16"
+      },
+      "conference_20261210/asset_sources.json": {
+        "bytes": 2390,
+        "sha256": "1dd9af81c32897831dc856e9e55397d23dd017212099c82dc407b54109716c2d"
+      },
+      "conference_20261210/assets/architecture_ai.png": {
+        "bytes": 1434546,
+        "sha256": "0aa351fa2be8be64ec04a953f5312994426e9867afad1af1e521a1eb43b9a3d9"
+      },
+      "conference_20261210/assets/architecture_ai_corrected.png": {
+        "bytes": 1326643,
+        "sha256": "ec650e3d6b71d0f43f6b2f3ebe4b001b9f4dce42280aedf402aac36398f74956"
+      },
+      "conference_20261210/assets/readout_ai.png": {
+        "bytes": 1552264,
+        "sha256": "716d6739ae56dda2a6ab614936c6d57656e32f950120fc9e1978c8f66b9fb95f"
+      },
+      "conference_20261210/build_deck.py": {
+        "bytes": 41714,
+        "sha256": "3877f79f049eb034939e4752165dcd0d33d11d3e8dfc95ba645eb08cc78328b6"
+      },
+      "conference_20261210/build_figures.py": {
+        "bytes": 15061,
+        "sha256": "9d89bfc808c7a7cd6a5ce029ad05d4cb77566c09b58ce5af8990f3f6343436c4"
+      },
+      "conference_20261210/delivery_check.json": {
+        "bytes": 17181,
+        "sha256": "8551abac52034afc08f38c68ead9f7302595b2b5b4df79daf87d4246b00e67ce"
+      },
+      "conference_20261210/figure_compliance.log": {
+        "bytes": 7833,
+        "sha256": "a14f8684de90a37bb677a928bf2a40993ca26252b394a2b68cf5bf07feef45ed"
+      },
+      "conference_20261210/figures/20261205_final_vs_old_bootstrap.json": {
+        "bytes": 2662,
+        "sha256": "30b869ae8d2543ba1a42064dd7242dda013cb495f0c6fc0f54a3e20be083bd32"
+      },
+      "conference_20261210/figures/bootstrap_delta.pdf": {
+        "bytes": 29371,
+        "sha256": "4a061fa111869946a4babf3b8e271304eb3b40fcc135c1ec37c2f01651774964"
+      },
+      "conference_20261210/figures/bootstrap_delta.png": {
+        "bytes": 44453,
+        "sha256": "1c481dbf0b1edbcd56237ba9ccf54cf4f29e0c296d03239430ec9a5f67e30d74"
+      },
+      "conference_20261210/figures/bootstrap_delta.svg": {
+        "bytes": 10033,
+        "sha256": "59de15e511655c2647291503b28ea1fbc8705cbc6b1559e3458f40ecef453411"
+      },
+      "conference_20261210/figures/bootstrap_delta.tiff": {
+        "bytes": 44207278,
+        "sha256": "3cfe913902bec5ce32258dc723620d36666c2bb8106cbffd384608440ceda094"
+      },
+      "conference_20261210/figures/bootstrap_delta_gray.png": {
+        "bytes": 22191,
+        "sha256": "2e2a12a8ccb4cb2c326fddc41906092550344cd538b6bb0200a09837430a155a"
+      },
+      "conference_20261210/figures/candidate_frontier.pdf": {
+        "bytes": 26505,
+        "sha256": "60656775c098dcb656e9fc36ad238227836189688f450085fef0698946e75b0d"
+      },
+      "conference_20261210/figures/candidate_frontier.png": {
+        "bytes": 58218,
+        "sha256": "fd1cb0f7bf1971f0118bb2904adf2afbbc887c5090e667cd40703aa03eebe488"
+      },
+      "conference_20261210/figures/candidate_frontier.svg": {
+        "bytes": 14796,
+        "sha256": "0ee319688cada772a291df0c37cf955c05cdc28e402f496c0c1693fe834aee0a"
+      },
+      "conference_20261210/figures/candidate_frontier.tiff": {
+        "bytes": 50603466,
+        "sha256": "5d8d0c634a90fdb3ea82bb0b7e1191ab97857bcee9e3e12d1234b38a37409c36"
+      },
+      "conference_20261210/figures/candidate_frontier_gray.png": {
+        "bytes": 26514,
+        "sha256": "3bf28bd316dcf3330e415d5e3bba37646ebb3c250d0d5aab1992dbcd67357586"
+      },
+      "conference_20261210/figures/classwise_heatmap.pdf": {
+        "bytes": 41022,
+        "sha256": "fbe6ba8cac06ad9f30e6b7d1e5bd647be05901b1318e1fa9b8051782d837309a"
+      },
+      "conference_20261210/figures/classwise_heatmap.png": {
+        "bytes": 109134,
+        "sha256": "205310e4ff4c7f87810604c6a6fa82c4fe67fa72822506f145b13cf5e604f18b"
+      },
+      "conference_20261210/figures/classwise_heatmap.svg": {
+        "bytes": 74214,
+        "sha256": "36d15f2d1d9dc6496f9e9df40b54dda7038360536663ff324d1fc0ecc4eba3ba"
+      },
+      "conference_20261210/figures/classwise_heatmap.tiff": {
+        "bytes": 54788270,
+        "sha256": "fc575d4ca754fd21595c68043a493acfe7babb7179fbc39fb72ffe5f44ad8bce"
+      },
+      "conference_20261210/figures/classwise_heatmap_gray.png": {
+        "bytes": 46940,
+        "sha256": "8ea51cc19cd931031f0d9f60eb5ca6a3f5b542b4c41aec0acd6e342f274ab9f3"
+      },
+      "conference_20261210/figures/data_support.pdf": {
+        "bytes": 29536,
+        "sha256": "24db7c44a3c3d7b815234bcf7eb9eddb11cce071f740272df7dc5da74077339a"
+      },
+      "conference_20261210/figures/data_support.png": {
+        "bytes": 76398,
+        "sha256": "ad90e11ab43587984241e0c235e423c048127ba38499d982c0770031bee5c43c"
+      },
+      "conference_20261210/figures/data_support.svg": {
+        "bytes": 27483,
+        "sha256": "7e2c041ee17af39cb9f2dad93854c797d457ec8ced8e66bd388963aa1a18e83c"
+      },
+      "conference_20261210/figures/data_support.tiff": {
+        "bytes": 66207526,
+        "sha256": "1ce60bd0f403814b555225e731b0a48bd2f12beb28cbe71e26f80c671873c9ae"
+      },
+      "conference_20261210/figures/data_support_gray.png": {
+        "bytes": 35950,
+        "sha256": "9bebf07b8663b3f75727c0ce8cdf00e8efb8be47f1def8799ca6dd7595c91cf2"
+      },
+      "conference_20261210/figures/detection_pr.pdf": {
+        "bytes": 29048,
+        "sha256": "b9c5ae3365263c30a598108787619417142932019f79af181f47cdc2010bc053"
+      },
+      "conference_20261210/figures/detection_pr.png": {
+        "bytes": 72174,
+        "sha256": "8cdad51337614f9d17b7acacb6d4e1ddec24e78a0885a341ffbdaa4e9a808f86"
+      },
+      "conference_20261210/figures/detection_pr.svg": {
+        "bytes": 26025,
+        "sha256": "fb48e50327a3445ffaa616afda906bd7cd011da6ba56d09ba2eb49906108dd84"
+      },
+      "conference_20261210/figures/detection_pr.tiff": {
+        "bytes": 49664686,
+        "sha256": "ae5a87f6ce9b002484936962a007ed53778277e1f913893098e45b75678957ee"
+      },
+      "conference_20261210/figures/detection_pr_gray.png": {
+        "bytes": 31967,
+        "sha256": "5eb1d147b1d697472249db112ff4c91cbdc9891ca3118d3b612913e63269bd35"
+      },
+      "conference_20261210/figures/evaluation_workflow.pdf": {
+        "bytes": 31515,
+        "sha256": "9f5961d71a510c10fa1b5f2b1bceccb4e9d960c148be6bf5e62bb58bf0caebc8"
+      },
+      "conference_20261210/figures/evaluation_workflow.png": {
+        "bytes": 83192,
+        "sha256": "09d7ff000f5a5023b089e02d88ef041856a37ae19eb786909c08a8a43f80dc69"
+      },
+      "conference_20261210/figures/evaluation_workflow.svg": {
+        "bytes": 7427,
+        "sha256": "48f1d61ec48fbbddeb6c076997d4847ab61f5f79dcad3ad9936d4319bf40d45b"
+      },
+      "conference_20261210/figures/evaluation_workflow.tiff": {
+        "bytes": 62071566,
+        "sha256": "f285737aa2063101d90c09585c29f080692066873ea5e418760dc102c4137dc2"
+      },
+      "conference_20261210/figures/evaluation_workflow_gray.png": {
+        "bytes": 39313,
+        "sha256": "072d281ae77f21bf46ff4dd2e83637b0c0a62d8a7ebf9f1701d2aef94fed655a"
+      },
+      "conference_20261210/figures/figure_manifest.json": {
+        "bytes": 12995,
+        "sha256": "389fc093407cacc152327b3374389fcb130e9a5325c7924c5280403d3003d30d"
+      },
+      "conference_20261210/figures/final_comparison.pdf": {
+        "bytes": 30056,
+        "sha256": "108fa3a9a69d807b1a871cfbde8a27b02470d0b8c83993200be8699d830a8425"
+      },
+      "conference_20261210/figures/final_comparison.png": {
+        "bytes": 89328,
+        "sha256": "84c045a0d8e4bdc5c7df6d5f1a675ee4d197c810f3b975baebaaf557ef552c37"
+      },
+      "conference_20261210/figures/final_comparison.svg": {
+        "bytes": 18976,
+        "sha256": "fcee4c314ecff0195592018e35b4e5662f6e940c9759dafa3be252d5b1e3812c"
+      },
+      "conference_20261210/figures/final_comparison.tiff": {
+        "bytes": 53517918,
+        "sha256": "0b750d9073ed42c8aba3b045842250f732fcafcf22479ca4d62b2fb8155ce006"
+      },
+      "conference_20261210/figures/final_comparison_gray.png": {
+        "bytes": 45195,
+        "sha256": "ac5f4758524f450271791923a144bc3b1bc1722434430277b82effa3576582a4"
+      },
+      "conference_20261210/figures/final_evaluation_metrics.json": {
+        "bytes": 22913,
+        "sha256": "aca1775b0f54f82398868bcffc0b6a57ede02564cb5150162e6524c7df4288f7"
+      },
+      "conference_20261210/figures/loss12_best.pdf": {
+        "bytes": 32505,
+        "sha256": "a4e7af3f27bcb41eeb8cf3a12e18ebb5e89a1672806944c0a242b5b5ffcc3a8a"
+      },
+      "conference_20261210/figures/loss12_best.png": {
+        "bytes": 93555,
+        "sha256": "1e532301f258186ad2a2d754a04c4cfc041e8289853b71f0e8e0b1bca06208ac"
+      },
+      "conference_20261210/figures/loss12_best.svg": {
+        "bytes": 38206,
+        "sha256": "8058e78f830858adac4cbc4754848fc82364eabc42638766501cfbd987ff24c5"
+      },
+      "conference_20261210/figures/loss12_best.tiff": {
+        "bytes": 58404762,
+        "sha256": "e71d1857573a68b324b76b6f28426761f3b534a9d44153f373fa9580ede6700b"
+      },
+      "conference_20261210/figures/loss12_best_gray.png": {
+        "bytes": 45049,
+        "sha256": "addf1bc0eb299bded2489b9a443d665ef37cabfb97c353002c76f63d66619c96"
+      },
+      "conference_20261210/figures/loss12_last.pdf": {
+        "bytes": 32557,
+        "sha256": "4ba40b645e62b74466d666980b617b3f85a34c5bbccbda97c17b16171fda3e46"
+      },
+      "conference_20261210/figures/loss12_last.png": {
+        "bytes": 95621,
+        "sha256": "a7265ad6100d1f1c2b02518993bee26380e5de67029628e00d5b397db21e8637"
+      },
+      "conference_20261210/figures/loss12_last.svg": {
+        "bytes": 39529,
+        "sha256": "e4f6c47499eb1495c916f15106b3142112ffa550754be2c4e45500c70f0dcefc"
+      },
+      "conference_20261210/figures/loss12_last.tiff": {
+        "bytes": 58404762,
+        "sha256": "1feecb219f64693bd4b7ea935f08cce646e92cc3c9366721f0938c1b33426347"
+      },
+      "conference_20261210/figures/loss12_last_gray.png": {
+        "bytes": 46506,
+        "sha256": "120afc2c608e8ea74f266c2c6266ce84ab2fe06da8582988046791c6585ed491"
+      },
+      "conference_20261210/figures/loss_results_summary.json": {
+        "bytes": 11330,
+        "sha256": "0b58f1bcc8572c84a54bb27afbcbf438d7a980b1436bbaecddbb350a2dcdea74"
+      },
+      "conference_20261210/figures/main_frontier_review_summary.json": {
+        "bytes": 12658,
+        "sha256": "52c2231b8fa9265cf625c3d4d48df3ef7392f5f5e4337414e8c3f1ad78805963"
+      },
+      "conference_20261210/figures/performance_results_summary.json": {
+        "bytes": 6415,
+        "sha256": "1dfaf463ddba011a126e953bc3778ca41958e47a70478f67a449f7c5d5e2f522"
+      },
+      "conference_20261210/figures/rotation_partial.pdf": {
+        "bytes": 29088,
+        "sha256": "d0f1cd314e1d108f4a5ad904962ef5faa3216e4f3209323495a8dd384896a4ef"
+      },
+      "conference_20261210/figures/rotation_partial.png": {
+        "bytes": 80998,
+        "sha256": "e04ca3f446bf1c00763c0e686f7ee0fc51399fd4af73f394062f04737b15af55"
+      },
+      "conference_20261210/figures/rotation_partial.svg": {
+        "bytes": 21258,
+        "sha256": "b4db1b553952ebb84e5a78c88b0957cc9058842c289aeb7ab1a677939ac0703b"
+      },
+      "conference_20261210/figures/rotation_partial.tiff": {
+        "bytes": 52202798,
+        "sha256": "28ef71cb26357a3236e536804c439551f54685ab9e927ca9353a7866700b713b"
+      },
+      "conference_20261210/figures/rotation_partial_gray.png": {
+        "bytes": 38572,
+        "sha256": "a2731d410746fa2702d7224624d5debe39c43436e2769dc53784e74b63db73d4"
+      },
+      "conference_20261210/figures/scipilot_data_profile.json": {
+        "bytes": 6331,
+        "sha256": "374c068f9246a29d9bb351a1ba67cba1ec128ddcc93eeba517a4d8825cad5c54"
+      },
+      "conference_20261210/figures/source_run_metrics.csv": {
+        "bytes": 2515,
+        "sha256": "766854ea1a073a95e580423be357e8ce4ac8e339fceea091a84a2309565facb8"
+      },
+      "conference_20261210/figures/training_losses.pdf": {
+        "bytes": 30889,
+        "sha256": "930d2057e47714537d6568de5efcb8677b326d1a96f0fb349b30c5e708396f34"
+      },
+      "conference_20261210/figures/training_losses.png": {
+        "bytes": 98062,
+        "sha256": "647c1994d2ac1fb93dd20fb2f065edd858eff55a028bde3c85cb45d8f949be36"
+      },
+      "conference_20261210/figures/training_losses.svg": {
+        "bytes": 30752,
+        "sha256": "d313eac457722a01776b0ae00ca5ba0bfb5892ff3e96f14d023091e3c0b673c1"
+      },
+      "conference_20261210/figures/training_losses.tiff": {
+        "bytes": 59894346,
+        "sha256": "07329db80318cbff5b18c0d6d1a7b71afeea8a67bdf4879fea1ee86490d8818d"
+      },
+      "conference_20261210/figures/training_losses_gray.png": {
+        "bytes": 43425,
+        "sha256": "3f05ebc23bc1ca272d033f0199291f56473043f6f20eaf5c676d2f2b5b96b2d2"
+      },
+      "conference_20261210/figures/training_metrics.pdf": {
+        "bytes": 27362,
+        "sha256": "78667b53426f09fb6b3ca089c7c93f5700549f4d4490388134f99056ec6081b0"
+      },
+      "conference_20261210/figures/training_metrics.png": {
+        "bytes": 132864,
+        "sha256": "8dc5bc8cbee3f7da5687ff3b9755937415ed811604496ed20c5de3f191ff3007"
+      },
+      "conference_20261210/figures/training_metrics.svg": {
+        "bytes": 28138,
+        "sha256": "3e270152e52441c55262908f2d8611b96796676c7133d00d78413070eeeca3a3"
+      },
+      "conference_20261210/figures/training_metrics.tiff": {
+        "bytes": 49336898,
+        "sha256": "7f43be0061d20c139433a454211e4906bc0dcc4e3de044c1d4775008fd7589a7"
+      },
+      "conference_20261210/figures/training_metrics_gray.png": {
+        "bytes": 60748,
+        "sha256": "4edb06fd49c6c1e0c5112823e2800cae865423e6d714c9474372943120f11e18"
+      },
+      "conference_20261210/figures/yolo6_best.pdf": {
+        "bytes": 30449,
+        "sha256": "5fefc835af2297f1dad871680d3ca7d78d4dbe2a8cce78d263edc3eebcc6010d"
+      },
+      "conference_20261210/figures/yolo6_best.png": {
+        "bytes": 86466,
+        "sha256": "57441edd358889d57a6c831e5598f76df020a9a7e016a89fff75ff227cfef0ed"
+      },
+      "conference_20261210/figures/yolo6_best.svg": {
+        "bytes": 27864,
+        "sha256": "b5b3e89843347e158fd31ff7069088b0c0fefcb576e4ea0e34be821e0b5f3dbd"
+      },
+      "conference_20261210/figures/yolo6_best.tiff": {
+        "bytes": 58404762,
+        "sha256": "64d4fba68b4866febd446886c6ea8ef55fc597ae57f71e9328bccbe5462dac3f"
+      },
+      "conference_20261210/figures/yolo6_best_gray.png": {
+        "bytes": 41227,
+        "sha256": "b24fce69dd1cbf84f1ac095d7ba7e4921726487d0afddf87f07e8d7aec42d653"
+      },
+      "conference_20261210/figures/yolo6_last.pdf": {
+        "bytes": 30466,
+        "sha256": "d76bc9688547ae0bae888767bd5ccad62e93cd83a4a2d7a0ddd3cc72226cd5df"
+      },
+      "conference_20261210/figures/yolo6_last.png": {
+        "bytes": 86318,
+        "sha256": "b1ffb221920aac35a9ea192e4ae0a766129f4bd05574afd873f3380a0a12c761"
+      },
+      "conference_20261210/figures/yolo6_last.svg": {
+        "bytes": 27860,
+        "sha256": "ce3e3ef7a715416acc4be8b46d95b4eb28c20a54722d9d21e5a0ef27c97e0bca"
+      },
+      "conference_20261210/figures/yolo6_last.tiff": {
+        "bytes": 58404762,
+        "sha256": "052bfc0874f4e6c8164544ccb3898181b365f07df93ee94852a30784f8c90f4c"
+      },
+      "conference_20261210/figures/yolo6_last_gray.png": {
+        "bytes": 41183,
+        "sha256": "1f8842c4ed37eda796f102ad6da4292b41deed95a1e2232d8410a9f33a7411cc"
+      },
+      "conference_20261210/figures/yolo_results_summary.json": {
+        "bytes": 17533,
+        "sha256": "4c15542c34aa866c9c468cbf0912893c69a4f6f5f8b26301d8d65355add5e0f6"
+      },
+      "conference_20261210/inputs/gpt_install_receipt.json": {
+        "bytes": 281,
+        "sha256": "f97d96d9b0c997ec599514a1b86016bca8f14e86801e13d77f3f3499bfd8e8b6"
+      },
+      "conference_20261210/inputs/original_template.pptx": {
+        "bytes": 229007,
+        "sha256": "8e3b466ec944d8122ddf4ba9d59cbb55b6e4a9ac9d288a0d54ba4c268598ce96"
+      },
+      "conference_20261210/inputs/skill_sources.json": {
+        "bytes": 970,
+        "sha256": "e08d33cf376e449925494b66e1274790d7d15cf25d045f71a9bb3ab051367343"
+      },
+      "conference_20261210/inputs/template_inspection.json": {
+        "bytes": 401,
+        "sha256": "a85802fea1978a18222798b864e6a27b9cf9693bae2a6686537e53983249a803"
+      },
+      "conference_20261210/quality.json": {
+        "bytes": 5031,
+        "sha256": "4cdb69cbaacb590104d133047b9ff5f5242ec06149c22f544c926597d4ba46a9"
+      },
+      "conference_20261210/render_powerpoint.ps1": {
+        "bytes": 1579,
+        "sha256": "e4b5958bd9d6255b9451f8ece44c23463b64be27bfbdf9901c2d5a37e55877b1"
+      },
+      "conference_20261210/slide_sources.json": {
+        "bytes": 25548,
+        "sha256": "1c1ee2b3f3915688aae0e57c26348113a355b5137a3cfd1e71c4c2f221e49619"
+      },
+      "conference_20261210/source_evidence/artifacts/final_model_20261205_v2.json": {
+        "bytes": 1234,
+        "sha256": "1ab824e0fc4b0f3f385483f6aa64fe2573f992591fa138b9d78ebad428c0a41b"
+      },
+      "conference_20261210/source_evidence/outputs/research_20261205_yolojoint_loss312_s44/config.json": {
+        "bytes": 5750,
+        "sha256": "8617a72cc415736db3531a4be2fc3bb8cb1b80b38eb36e92240df390a1d66c43"
+      },
+      "conference_20261210/source_evidence/outputs/research_20261205_yolojoint_loss312_s44/history.csv": {
+        "bytes": 32250,
+        "sha256": "4c0080a482b40ac192889ab02f6f573be8159d11a507fc3b27c8c871ca2de75a"
+      },
+      "conference_20261210/source_evidence/outputs/research_20261205_yolojoint_loss312_s44/shared_update_verified.json": {
+        "bytes": 128,
+        "sha256": "528d114920c11321a05bd3b69b7413ab98d94cdf6c090ce41c68fce05836fd32"
+      },
+      "conference_20261210/source_evidence/research/20261205/MODEL_SELECTION.md": {
+        "bytes": 4699,
+        "sha256": "55ebc4e40375f9eb4485efd1a7c4ebb473ac2908daa22e469155b93f2e6096e4"
+      },
+      "conference_20261210/source_evidence/research/20261205/NEGATIVE_RESULTS.md": {
+        "bytes": 3202,
+        "sha256": "f8b47ba86767a4ae0d813d0781eea50684638d8cf14d140c8af5cb4df137bc0f"
+      },
+      "conference_20261210/source_evidence/research/20261205/PROTOCOL.md": {
+        "bytes": 4284,
+        "sha256": "0d041fcae1f0d641c32791d8a65d303184e2469290ffbfa2e38c10180db40679"
+      },
+      "conference_20261210/source_evidence/research/20261205/YOLO_PROTOCOL.md": {
+        "bytes": 3941,
+        "sha256": "dfe2a39bac1c4028ca49484344ec8d074991369497a70a42a84e88e95726f819"
+      },
+      "conference_20261210/source_evidence/research/20261205/confirmed_evaluations_v2/execution.json": {
+        "bytes": 20999,
+        "sha256": "ea1cb1351f80c5eb60cd12db213a711089d257ac7e2ef18084b6b3b77fb8d862"
+      },
+      "conference_20261210/source_evidence/research/20261205/final_evaluation/error_analysis.json": {
+        "bytes": 66127,
+        "sha256": "b4a002936321b26276888f3a4ef16544284c312a2861cf332f23bff9bb814517"
+      },
+      "conference_20261210/source_evidence/research/20261205/final_evaluation/paper_examples/manifest.json": {
+        "bytes": 3367,
+        "sha256": "b0908c8b27124713c287dad3b65d006371ac8ef0d8f2c3bc6b1dac8058c85a0b"
+      },
+      "conference_20261210/source_evidence/research/20261205/final_validation_audit.json": {
+        "bytes": 442,
+        "sha256": "b64563aac590070b4c52ffea3f2a8d537401b008363dd9d38a4b7e3cf36f6bb8"
+      },
+      "conference_20261210/source_evidence/research/20261205/performance_exploration/execution.json": {
+        "bytes": 20358,
+        "sha256": "d38d817ff4052e890bdb76056fed6d592daf1eeed1e7aa3b7c2e8eb33747ea1f"
+      },
+      "conference_20261210/template_work/analysis/native_structure.json": {
+        "bytes": 30242,
+        "sha256": "3395c1d4d3ec1c6404b40f77116ebb259ab10f62db0665c80aa3e99ce158d8cd"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/flat/slide_01.svg": {
+        "bytes": 23482,
+        "sha256": "29c95a91a4d5ca9c202c7b5aececbe4658206b847d83bc3d915f517a284afe03"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/flat/slide_02.svg": {
+        "bytes": 20695,
+        "sha256": "5ce63288d379fdfd2f5a81a36da74427f191cbedb0372da1a0c7ee84568369e2"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/inheritance.json": {
+        "bytes": 4234,
+        "sha256": "dceb7705daf9b3288fb3f03ac3fe6746dd8f1c01063474d550b392223ac0a732"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/layout_01_slideLayout1.svg": {
+        "bytes": 5167,
+        "sha256": "b406beafdc3513c899363863cd1a59ceb19f1f673d898b0275f2cf1331bf914f"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/layout_02_slideLayout2.svg": {
+        "bytes": 1171,
+        "sha256": "26f0acf37fdf04b6c6ac58880878956509096dbdc5ed10f2d1dae629a5e94d57"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/layout_03_slideLayout3.svg": {
+        "bytes": 6258,
+        "sha256": "21ff4fe2c3b9bd8e2e853175bc50935f734d2b7e227caa5bd3198f2ef33a4ef4"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/layout_04_slideLayout4.svg": {
+        "bytes": 8173,
+        "sha256": "745d4afc67bd9fe5bbd2b7787cf1c663998f5cb0a985f6dcbf7449d829c63fc4"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/layout_05_slideLayout5.svg": {
+        "bytes": 15883,
+        "sha256": "c173fc6d38b1768dbb33a25a56b7ede8821961ef6d93676990826a46137fe389"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/layout_06_slideLayout6.svg": {
+        "bytes": 646,
+        "sha256": "aeea32a6b466815c4ab9f89be7a82bad1063698837ae7f023953d057f63e44ca"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/layout_07_slideLayout7.svg": {
+        "bytes": 152,
+        "sha256": "a311ff5ed57f022815102ac8172701401d52531a8adb707fd10a74da61a2b86c"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/layout_08_slideLayout8.svg": {
+        "bytes": 9452,
+        "sha256": "6f0019b4e1874f510baf55ec23535a63bf4d66638d277d104fb45964c3377b83"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/layout_09_slideLayout9.svg": {
+        "bytes": 7684,
+        "sha256": "124803092ef1b3a89d328cdc73491c4472bc6284e2b54879dc9da5dad097d775"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/layout_10_slideLayout10.svg": {
+        "bytes": 646,
+        "sha256": "aeea32a6b466815c4ab9f89be7a82bad1063698837ae7f023953d057f63e44ca"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/layout_11_slideLayout11.svg": {
+        "bytes": 4404,
+        "sha256": "3c06eb5e209a4108520c7baf88ec47337f8b7c1cda10f761421e5a4219d810d9"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/layout_12_slideLayout12.svg": {
+        "bytes": 3657,
+        "sha256": "ac1c2df14b04035804745569d6971c42d02dfef6ad194313def7e6305077b4a6"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/master_01_slideMaster1.svg": {
+        "bytes": 12451,
+        "sha256": "3ecf972d01906b44b7279493e18c3fc78bfcdc70dcf508d7b1c3e1350808a02b"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/slide_01.svg": {
+        "bytes": 20342,
+        "sha256": "7a2af42c96df0edeba766a38eb99b254ca739cf3060451b35ade772bdd2a1b86"
+      },
+      "conference_20261210/template_work/analysis/roundtrip-svg/layered/slide_02.svg": {
+        "bytes": 17555,
+        "sha256": "c3c090864e1f6f97bb28dde537febb1e0060b81c02e59e1b5b90c2844e3a5648"
+      },
+      "conference_20261210/template_work/analysis/roundtrip_manifest.json": {
+        "bytes": 4228,
+        "sha256": "c3418ec187ba0a87f2dbd2d6f501d9f2c555425e7fefb7b56728286dd29a01ed"
+      },
+      "conference_20261210/template_work/animations.json": {
+        "bytes": 138,
+        "sha256": "9892a77da2795adca4914dbb619730ab6c3c8ca62a22d78b343d1b90f3ea626f"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/authoring_manifest.json": {
+        "bytes": 3263,
+        "sha256": "59b4a872b2302d957a71c74860320a87924d363a58692faa186430137d6e41fb"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/authoring_summary.json": {
+        "bytes": 19937,
+        "sha256": "7e43991b33f40f689d39fa5450270225df5c809eb65e228b845d5577ed0cc407"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_01.svg": {
+        "bytes": 3800,
+        "sha256": "0d7196fc386494fa21228ce040653144fcce7e6b08a6fda6e4045d8915cf7b00"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_02.svg": {
+        "bytes": 4767,
+        "sha256": "92142588b671bf3a8e71f68041a8197013499077e12dc56a9128785d299e8959"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_03.svg": {
+        "bytes": 4704,
+        "sha256": "5e29f11d00884ddce625712d22f939c7efa6aa123d56c2a7d6f48979d2662416"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_04.svg": {
+        "bytes": 3343,
+        "sha256": "0a81ae57bf2c268eaa0f881cdf34f8992392c421b6a5ee2b2d0e281d59e13bfc"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_05.svg": {
+        "bytes": 3349,
+        "sha256": "59926fd13f2ceba297f0c16800cd19255ca25ae0f81b733ea6aabce87a5d0524"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_06.svg": {
+        "bytes": 3343,
+        "sha256": "4a1d21370e6372d3665859c9a4171fa69c55a6db79fa03b34f2e6fe0b9071e73"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_07.svg": {
+        "bytes": 6008,
+        "sha256": "8a2ccf14b94bca80fc322221cef02cdf685d2a9de5665e5b93951b90170d40a1"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_08.svg": {
+        "bytes": 5427,
+        "sha256": "6f342f7db61b69bf41a10cb3d0d31f8640e9f0aa3e914fbf13dff924754df7d3"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_09.svg": {
+        "bytes": 3337,
+        "sha256": "cad84d00b2bc8957973dfae9781ec09911fb34bac320b275a62531f113f0a5f3"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_10.svg": {
+        "bytes": 4246,
+        "sha256": "1a3eb9e87bb97631cc27447fd123e50dc07eb4be9f8eaa40db31fabb832e5b3c"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_11.svg": {
+        "bytes": 6415,
+        "sha256": "c6271182953330d0a526d4a4a68258cb6adb03ad391e8ef3c09188c0ca809e7a"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_12.svg": {
+        "bytes": 3369,
+        "sha256": "7d61718e14f20fb89b08470f6162b8e6bb279f98853f350c009455e9b03c40b0"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_13.svg": {
+        "bytes": 6295,
+        "sha256": "a089942b5888d768810570dcf7648e6996ea123c4e0799c2f2db59e3cce109eb"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_14.svg": {
+        "bytes": 3369,
+        "sha256": "2406e6e54a654376adf94286321836f2866e88512312d8f4c5146c6591db1513"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_15.svg": {
+        "bytes": 3362,
+        "sha256": "d32742d2b6cf053c5b25c123e4db9e9d2eec3e67a4ea39ccf74ef702a79393df"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_16.svg": {
+        "bytes": 3332,
+        "sha256": "46cfa9e4ce7a25766d67838a937035de88b62bb76f2dbcd943273cb8c016898e"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_17.svg": {
+        "bytes": 3357,
+        "sha256": "54f170f768bf9ce618ab625c3f0303643098ed54b1598ef5b53a585440b5ef24"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_18.svg": {
+        "bytes": 3327,
+        "sha256": "6fba4a2e68035fcdcf98545e91608e75b39fd935fb5253b4263075d37eb3df86"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_19.svg": {
+        "bytes": 3341,
+        "sha256": "bb2e55a74d7b4c560a3b6dee87285dcd2c060cd645eb69ff21f89ce6386921cc"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_20.svg": {
+        "bytes": 5782,
+        "sha256": "baf837af28bb10f52c5bfba34cdb1d74fa651a19cb8fa6be69fb5c7e7b523719"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_21.svg": {
+        "bytes": 3394,
+        "sha256": "93a5696f776a884183b0e1a779b02e0dad873dc88b3e2ab425475574cd384622"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_22.svg": {
+        "bytes": 3312,
+        "sha256": "dbb6dec46d264461bedb5a130c14e8d3deefd4ca0514cce16bb93a6c034f3f74"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_23.svg": {
+        "bytes": 3347,
+        "sha256": "5d2678da5b9aa51b60b66d586c4566284a2fa1ee1bb83f52763886e3bb5d8c95"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_24.svg": {
+        "bytes": 5728,
+        "sha256": "0b5d98fa35f7f33a42cd59ce09f2a8f9fa540a773fe66ede850967e0a3c21acd"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_25.svg": {
+        "bytes": 3677,
+        "sha256": "0db7608c7715ff6899230b2569faba5efdf84e564bf7d9a42a582724108bf421"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_26.svg": {
+        "bytes": 3689,
+        "sha256": "ef420792b5bf03c0c87e1c5f8d73f1af7c32fa5b49c5caaf8c1f422a26482d1e"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_27.svg": {
+        "bytes": 3700,
+        "sha256": "31328ee5ab5fbf4bb18f9fafbe531985149164fcd09ea2e71aee19ac2eb510be"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_28.svg": {
+        "bytes": 4142,
+        "sha256": "f2c96f347be8cd781bfd88a59d99994531f5161421174f52d827c28b37d1d95f"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_29.svg": {
+        "bytes": 5712,
+        "sha256": "c3efa5eb97269d6378728ecedb82b69d7f6fce3951ede90ee372feec1c0d404c"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_30.svg": {
+        "bytes": 4357,
+        "sha256": "449ec79c4fb7daba8393e1588837bd0787cda1f6a5c982ea7f126aec32d884d8"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_31.svg": {
+        "bytes": 3383,
+        "sha256": "29bad9976e42afaf5e5257dac84fcd885cdc71cb79796a29e7006f222578fe74"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_32.svg": {
+        "bytes": 4307,
+        "sha256": "ba88ae4f2e8ff4ab0e469175ee276203b30d9eb2da9f169ce6353440f72cfa5d"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_33.svg": {
+        "bytes": 5882,
+        "sha256": "061295d068c88875f4b00fa4d7c613db6733cfe0deb3a5553d520d268a84ccb8"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_34.svg": {
+        "bytes": 9567,
+        "sha256": "e6829373ba34562c262bfa0ecc730b3283f060322e878f50213ca55ddc45a044"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_35.svg": {
+        "bytes": 7256,
+        "sha256": "61e903803f12f891727b5b4a726356397da5ff50f36275e059b064f9f3ebe5ec"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_36.svg": {
+        "bytes": 6263,
+        "sha256": "106d76f4778c7e4c3dc00b99b4dc2946434ce04b367b28913454e45762518e2d"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_37.svg": {
+        "bytes": 5884,
+        "sha256": "b918e45036e03e376eea47e5f0187310a9db7996334f45d49f94b566ab3c91ff"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/paper_38.svg": {
+        "bytes": 4652,
+        "sha256": "9346d08e45eb6ae4c3803820760e787d3696d1026204d93f2ca65b34eaaa1b2c"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/slide_01.svg": {
+        "bytes": 2168,
+        "sha256": "cfed0d59a7c2dd1c0d06eba88baba5163315fdb669c33478e1b4a183fdf2ba69"
+      },
+      "conference_20261210/template_work/authoring-svg-flat/slide_02.svg": {
+        "bytes": 2135,
+        "sha256": "cb0d268f6e171348ae0e5866c884c26c90c43fb7724fd0c1577b9f4dbd7e92b3"
+      },
+      "conference_20261210/template_work/images/09d7ff000f_evaluation_workflow.png": {
+        "bytes": 83192,
+        "sha256": "09d7ff000f5a5023b089e02d88ef041856a37ae19eb786909c08a8a43f80dc69"
+      },
+      "conference_20261210/template_work/images/1c481dbf0b_bootstrap_delta.png": {
+        "bytes": 44453,
+        "sha256": "1c481dbf0b1edbcd56237ba9ccf54cf4f29e0c296d03239430ec9a5f67e30d74"
+      },
+      "conference_20261210/template_work/images/1e532301f2_loss12_best.png": {
+        "bytes": 93555,
+        "sha256": "1e532301f258186ad2a2d754a04c4cfc041e8289853b71f0e8e0b1bca06208ac"
+      },
+      "conference_20261210/template_work/images/205310e4ff_classwise_heatmap.png": {
+        "bytes": 109134,
+        "sha256": "205310e4ff4c7f87810604c6a6fa82c4fe67fa72822506f145b13cf5e604f18b"
+      },
+      "conference_20261210/template_work/images/4c79dd571f_failure_526_classification.png": {
+        "bytes": 574196,
+        "sha256": "4c79dd571fec63b5d9e2e59584e878bbfa62813005c82edaeace0ef5ac5d2c79"
+      },
+      "conference_20261210/template_work/images/57441edd35_yolo6_best.png": {
+        "bytes": 86466,
+        "sha256": "57441edd358889d57a6c831e5598f76df020a9a7e016a89fff75ff227cfef0ed"
+      },
+      "conference_20261210/template_work/images/5c8a02048f_complex_325_spatial.png": {
+        "bytes": 2825481,
+        "sha256": "5c8a02048ff531f75c7ec4ac856f0a2c9780610a3008b0d6b9e2ab9502a53b3e"
+      },
+      "conference_20261210/template_work/images/647c1994d2_training_losses.png": {
+        "bytes": 98062,
+        "sha256": "647c1994d2ac1fb93dd20fb2f065edd858eff55a028bde3c85cb45d8f949be36"
+      },
+      "conference_20261210/template_work/images/716d6739ae_readout_ai.png": {
+        "bytes": 1552264,
+        "sha256": "716d6739ae56dda2a6ab614936c6d57656e32f950120fc9e1978c8f66b9fb95f"
+      },
+      "conference_20261210/template_work/images/8cdad51337_detection_pr.png": {
+        "bytes": 72174,
+        "sha256": "8cdad51337614f9d17b7acacb6d4e1ddec24e78a0885a341ffbdaa4e9a808f86"
+      },
+      "conference_20261210/template_work/images/8dc5bc8cbe_training_metrics.png": {
+        "bytes": 132864,
+        "sha256": "8dc5bc8cbee3f7da5687ff3b9755937415ed811604496ed20c5de3f191ff3007"
+      },
+      "conference_20261210/template_work/images/949850c2c0_success_214_spatial.png": {
+        "bytes": 3272688,
+        "sha256": "949850c2c024264c69ac21925577a3aa2dbcba80eb44f0cd29ae1cd5d10059c3"
+      },
+      "conference_20261210/template_work/images/a7265ad610_loss12_last.png": {
+        "bytes": 95621,
+        "sha256": "a7265ad6100d1f1c2b02518993bee26380e5de67029628e00d5b397db21e8637"
+      },
+      "conference_20261210/template_work/images/a7e98181f4_failure_526_spatial.png": {
+        "bytes": 3136536,
+        "sha256": "a7e98181f4cd5efeb2d6d388d0235901f3f3680b11307841123eb2f0f588b573"
+      },
+      "conference_20261210/template_work/images/ad90e11ab4_data_support.png": {
+        "bytes": 76398,
+        "sha256": "ad90e11ab43587984241e0c235e423c048127ba38499d982c0770031bee5c43c"
+      },
+      "conference_20261210/template_work/images/b1ffb22192_yolo6_last.png": {
+        "bytes": 86318,
+        "sha256": "b1ffb221920aac35a9ea192e4ae0a766129f4bd05574afd873f3380a0a12c761"
+      },
+      "conference_20261210/template_work/images/c921f70efa_success_214_classification.png": {
+        "bytes": 619459,
+        "sha256": "c921f70efa34ac66b0a21e60d36b8c9f429227002022bb95fa97f4fef30fad96"
+      },
+      "conference_20261210/template_work/images/e04ca3f446_rotation_partial.png": {
+        "bytes": 80998,
+        "sha256": "e04ca3f446bf1c00763c0e686f7ee0fc51399fd4af73f394062f04737b15af55"
+      },
+      "conference_20261210/template_work/images/ec650e3d6b_architecture_ai_corrected.png": {
+        "bytes": 1326643,
+        "sha256": "ec650e3d6b71d0f43f6b2f3ebe4b001b9f4dce42280aedf402aac36398f74956"
+      },
+      "conference_20261210/template_work/images/ee60a0985b_05_detection_segmentation.png": {
+        "bytes": 848092,
+        "sha256": "ee60a0985b78ab7910d1b6444729b54fb0484059b30886f77a20d1bcd3786fb6"
+      },
+      "conference_20261210/template_work/images/fc18aedacf_complex_325_classification.png": {
+        "bytes": 522041,
+        "sha256": "fc18aedacfdb1898199513c5e4b80b4a759c0e7231cd31124baef6403e70fde2"
+      },
+      "conference_20261210/template_work/images/fd1cb0f7bf_candidate_frontier.png": {
+        "bytes": 58218,
+        "sha256": "fd1cb0f7bf1971f0118bb2904adf2afbbc887c5090e667cd40703aa03eebe488"
+      },
+      "conference_20261210/template_work/images/image1.png": {
+        "bytes": 91278,
+        "sha256": "7e587988ffb29be12403f4fdade3cf63ce62383695d77547189d4b2569b3379b"
+      },
+      "conference_20261210/template_work/images/image2.png": {
+        "bytes": 684,
+        "sha256": "2eb19184863dbeff0072449070f4214f103d83d19d8b399f2ab0dc1baff5a55f"
+      },
+      "conference_20261210/template_work/images/image3.png": {
+        "bytes": 84902,
+        "sha256": "165267fd8ce18a84050aa72e7c09a823a80bc3a4f6b90aacd05054ef09139fea"
+      },
+      "conference_20261210/template_work/notes/paper_01.md": {
+        "bytes": 242,
+        "sha256": "335e415853794ee8e8916f6e196bbe2d47b9ce13eb2878516b96adad404ca9cf"
+      },
+      "conference_20261210/template_work/notes/paper_02.md": {
+        "bytes": 230,
+        "sha256": "8a8fd20aa9324e5fe28c8af7b3a321349e60ded56050b3cd5ad6e7bdf2bd823b"
+      },
+      "conference_20261210/template_work/notes/paper_03.md": {
+        "bytes": 338,
+        "sha256": "3f97437cf23a42b03b75df1ba01791db85d5e57eff3f9b1a3923911a51c5255b"
+      },
+      "conference_20261210/template_work/notes/paper_04.md": {
+        "bytes": 302,
+        "sha256": "49a7f29bea7d652e4ea63bbeea188da00899dedbbf264af377f8f305e18647d4"
+      },
+      "conference_20261210/template_work/notes/paper_05.md": {
+        "bytes": 278,
+        "sha256": "0802a794fe97b68440e358d205954cf6422ff2e4b69880a539f082473c435358"
+      },
+      "conference_20261210/template_work/notes/paper_06.md": {
+        "bytes": 276,
+        "sha256": "21e63118bba74315348ac84caadc4d48696ed00a0c79f62174ad4296480ffaf5"
+      },
+      "conference_20261210/template_work/notes/paper_07.md": {
+        "bytes": 307,
+        "sha256": "33917fe29357b75a1890fa0862f72ffa71e07373c416d01fd339a79ebf5fd0f5"
+      },
+      "conference_20261210/template_work/notes/paper_08.md": {
+        "bytes": 332,
+        "sha256": "0e78997d402cfe5099144fe4f8e3ae72fd028c32b1ecb4ebf34d734cda7c963b"
+      },
+      "conference_20261210/template_work/notes/paper_09.md": {
+        "bytes": 251,
+        "sha256": "f13d6723bdc99e1ec203792afd4d127cc42bea99191d35e85b6f73102a4f0862"
+      },
+      "conference_20261210/template_work/notes/paper_10.md": {
+        "bytes": 335,
+        "sha256": "084bc771d79f4bc6058085ba923a1f264289efac3baa1fb8deba343563db8304"
+      },
+      "conference_20261210/template_work/notes/paper_11.md": {
+        "bytes": 317,
+        "sha256": "ff708d8d2ece72a4e809e31e22b9e4fbf38d848f07a80112921d69d9a7d9b41c"
+      },
+      "conference_20261210/template_work/notes/paper_12.md": {
+        "bytes": 304,
+        "sha256": "7583e8662dcb159b415c368cfe1e7470894e442bc29b26f05bc4b01aac72603f"
+      },
+      "conference_20261210/template_work/notes/paper_13.md": {
+        "bytes": 353,
+        "sha256": "bae7bba3720016b0ec9adab324b1c9cfc93e7e6d5b3d2633febf6a6836089108"
+      },
+      "conference_20261210/template_work/notes/paper_14.md": {
+        "bytes": 323,
+        "sha256": "8cbf3327d5dcecde0c73a7585a1c5ecff0fc8eaf156ab9e3225b01fce880a7ce"
+      },
+      "conference_20261210/template_work/notes/paper_15.md": {
+        "bytes": 275,
+        "sha256": "62666915ac3b3813fb64f06ee588d80db6594e09863d108951eff6009d29b14c"
+      },
+      "conference_20261210/template_work/notes/paper_16.md": {
+        "bytes": 284,
+        "sha256": "900dd3a9a97438c9e919ac2b1a35d5ee4e322c27b22f0a9259acf2946a43c2c4"
+      },
+      "conference_20261210/template_work/notes/paper_17.md": {
+        "bytes": 257,
+        "sha256": "3810b136e0caac34a26211c227e250297e9ccd7b4c8ac9d828f4efb66fab445c"
+      },
+      "conference_20261210/template_work/notes/paper_18.md": {
+        "bytes": 233,
+        "sha256": "3aede2ca16e458954d31ce27653bab80bec6c4d809a016f06c2bd1ce5250db8c"
+      },
+      "conference_20261210/template_work/notes/paper_19.md": {
+        "bytes": 248,
+        "sha256": "5b856f25d1280ad7ad7c5a0f35fb6f8c9e9c7df8633efac27d9441bafaf9edad"
+      },
+      "conference_20261210/template_work/notes/paper_20.md": {
+        "bytes": 343,
+        "sha256": "2f8e53336f7a2f6e72dd2b5c5e0340da1c89095175d78d831d2ee3627b473e44"
+      },
+      "conference_20261210/template_work/notes/paper_21.md": {
+        "bytes": 305,
+        "sha256": "39771fceb111a109ae24a2b6146e88ccd8c6b8a7af6a3ea82489f8be11afaa07"
+      },
+      "conference_20261210/template_work/notes/paper_22.md": {
+        "bytes": 255,
+        "sha256": "e6dd921473b10691eb8e5c2717f8489bf0c62a04834ffed7ef051e85597981b4"
+      },
+      "conference_20261210/template_work/notes/paper_23.md": {
+        "bytes": 258,
+        "sha256": "130e6ab852d099aa7a922fd89975fc45b62ad524e548908dc6ffd095dcd1b0ec"
+      },
+      "conference_20261210/template_work/notes/paper_24.md": {
+        "bytes": 407,
+        "sha256": "2b9701f5ae57bf9d255a2d04f44f48dad13f598bd35e3823396625246b8607ef"
+      },
+      "conference_20261210/template_work/notes/paper_25.md": {
+        "bytes": 281,
+        "sha256": "97e8611911a4ef10f5c0ca136419c23b93b87240fdaa1803f916c6877ed53052"
+      },
+      "conference_20261210/template_work/notes/paper_26.md": {
+        "bytes": 281,
+        "sha256": "95803158bc728d5956d3f014c12d4238dc1986d042514602a3f9cd549d013718"
+      },
+      "conference_20261210/template_work/notes/paper_27.md": {
+        "bytes": 302,
+        "sha256": "4aa38707e31d0b8024af736fa57706e91278b352dce9f8001b8d2b73b1eddbb9"
+      },
+      "conference_20261210/template_work/notes/paper_28.md": {
+        "bytes": 284,
+        "sha256": "f614209c9037f46aaf054ac1ac8ed9984bbee0af54822db1833b436872c8ca04"
+      },
+      "conference_20261210/template_work/notes/paper_29.md": {
+        "bytes": 359,
+        "sha256": "40e6adfabbb5f9fb86bebb04f15b44355fc327d7f8e738efeb7a20d8e1c4c277"
+      },
+      "conference_20261210/template_work/notes/paper_30.md": {
+        "bytes": 362,
+        "sha256": "8768b9c63f7989271f44a8c6e2f31ebea4f2968cb040914b7da5d565cc3f541a"
+      },
+      "conference_20261210/template_work/notes/paper_31.md": {
+        "bytes": 241,
+        "sha256": "fc3b389283969c0da4b44c6896dfcc00c83c865efd17b0895b94039fcf774c33"
+      },
+      "conference_20261210/template_work/notes/paper_32.md": {
+        "bytes": 320,
+        "sha256": "7631f44db871f0f6838c6ed397149e001f0ae3d0df02fe93d7cfac10f8078176"
+      },
+      "conference_20261210/template_work/notes/paper_33.md": {
+        "bytes": 326,
+        "sha256": "47f8c2b4f03df30af495d3ff2758f7d4f001cb9d8b15a8ab79278eb3e6009f40"
+      },
+      "conference_20261210/template_work/notes/paper_34.md": {
+        "bytes": 210,
+        "sha256": "ab8695f236e0c8ea20ad86c73e486e209942442c10fe4283fdfdd9d4a20befc7"
+      },
+      "conference_20261210/template_work/notes/paper_35.md": {
+        "bytes": 283,
+        "sha256": "0b82d5e4e61277efba35952fea88d4946ec23d9fddc40080a768a39b33f9b85e"
+      },
+      "conference_20261210/template_work/notes/paper_36.md": {
+        "bytes": 353,
+        "sha256": "cf6875e6c085026f592eef6b6adf77619206a8e8409738763ac2c00381630fb6"
+      },
+      "conference_20261210/template_work/notes/paper_37.md": {
+        "bytes": 281,
+        "sha256": "3c86861607d8b5cf0d294536563908a7a2fbc90f78c0cdfc20eccfa05257beb2"
+      },
+      "conference_20261210/template_work/notes/paper_38.md": {
+        "bytes": 346,
+        "sha256": "628c4a86d74a78d1589993adad952962fc0fec4bfb7389fd3d6a33ce5578682e"
+      },
+      "conference_20261210/template_work/page_plan.json": {
+        "bytes": 2732,
+        "sha256": "2883f6cbb703c5476c49ff3ec3f9d9f6119ddb13adf411e515c6e1f0e6423bfc"
+      },
+      "conference_20261210/template_work/plan.md": {
+        "bytes": 6199,
+        "sha256": "372bc5923691774151670cd204a4398579a1f3e1c41136a9f1428f48bae546f4"
+      },
+      "conference_20261210/template_work/sources/source.pptx": {
+        "bytes": 229007,
+        "sha256": "8e3b466ec944d8122ddf4ba9d59cbb55b6e4a9ac9d288a0d54ba4c268598ce96"
+      },
+      "conference_20261210/template_work/validation/conversion-report.json": {
+        "bytes": 8001,
+        "sha256": "d533430ddafe48931f9c6262305d5478d2731808830a13e42bb9ef50f24969c8"
+      },
+      "conference_20261210/template_work/validation/svg_quality_report.json": {
+        "bytes": 36045,
+        "sha256": "20550034d7ad2a44d26dcdf3dd82f8a993a3a24c4a0d9bab0b6148f80e5311e1"
+      },
+      "conference_20261210/template_work/validation/template_work_20261210_195629.report.json": {
+        "bytes": 53890,
+        "sha256": "28ba11aea15debcdacc4f107569e1dfe14c235420a4d4409cd871c963e124521"
+      },
+      "conference_20261210/template_work/validation/template_work_20261210_200444.report.json": {
+        "bytes": 53890,
+        "sha256": "04a940fc4baa5cd692922bf54c05cee5e724708fe4de9665415be81236e4039d"
+      },
+      "conference_20261210/template_work/validation/template_work_20261210_202035.report.json": {
+        "bytes": 53890,
+        "sha256": "227642de5dcb78f4432d4b6447517ebcab176dc5aeffa23f12641249e4b3e007"
+      },
+      "conference_20261210/verify_materials.py": {
+        "bytes": 6556,
+        "sha256": "14de6e91f42d38676828f7566542b67afaf26921a0b6ecb6a415b2d13eee3aca"
+      }
+    },
+    "all_members_crc_and_sha256": "PASS"
+  },
+  "supplement": {
+    "path": "D:\\CV_FinalProject\\delivery\\conference_20261210\\交付文件\\会议论文式汇报_完整补充包_20261210.zip",
+    "bytes": 46502252,
+    "sha256": "c4268e7647653e6e5ce2e9d5c61d9abc2eb52f17a6628eb44fa9c97688098a6a",
+    "files": 8,
+    "members": {
+      "会议论文式汇报补充/CONFERENCE_AUDIT.json": {
+        "bytes": 2641,
+        "sha256": "bac4ba51353ea88fc5794e5a992d1502e42ecb20f0af4c5c02e6e03ab22bdbb7"
+      },
+      "会议论文式汇报补充/会议论文式汇报_共享多任务视觉_38页_20261210.pdf": {
+        "bytes": 2735498,
+        "sha256": "bcdf9dc76f63824d461ea4cccc3eba4a2ec1e1af26dede83dd42e69e77a8faf4"
+      },
+      "会议论文式汇报补充/会议论文式汇报_共享多任务视觉_38页_20261210.pptx": {
+        "bytes": 15638122,
+        "sha256": "bf0c00dbfb84a3ea80ec74adcff0c30a7398a5e7a777ad46befa5a9df8f8ce17"
+      },
+      "会议论文式汇报补充/使用说明.md": {
+        "bytes": 5628,
+        "sha256": "66853f1b3e506f76738b877add8fce4a1b5f433e2e047ba5cd0969aae3873f45"
+      },
+      "会议论文式汇报补充/参考文献与图源.md": {
+        "bytes": 2527,
+        "sha256": "321c04d83a43694b2098eec1527dd5457b307573fd0b7c1d308ce03e45876c75"
+      },
+      "会议论文式汇报补充/平台真实演示_冻结模型_20261209.mp4": {
+        "bytes": 3112931,
+        "sha256": "f294bf344bf4ed96acb6f8c9a39f26cb31e93f11bcffb4687642506ea0a4b531"
+      },
+      "会议论文式汇报补充/科研图与PPT制作源文件_20261210.zip": {
+        "bytes": 26530208,
+        "sha256": "18339b17af2bef8b47b15535a374ee7321324fcd3454ed6979491d60303fbfd6"
+      },
+      "会议论文式汇报补充/答辩讲稿_38页.md": {
+        "bytes": 13698,
+        "sha256": "4d60b49737b598752adfa4cbd3dec8ea17dbd42531a6ea88118db7cd60e12ca3"
+      }
+    },
+    "all_members_crc_and_sha256": "PASS"
+  },
+  "combined_delivery": {
+    "path": "D:\\CV_FinalProject\\delivery\\conference_20261210\\交付文件\\CV_FinalDelivery_20261210.zip",
+    "bytes": 186751382,
+    "sha256": "b7ccdee838c9875f18c02e547727f83d5f68a61a55cebb548527f2cf2036620b",
+    "files": 518,
+    "members": {
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/CHECKSUMS_20261209.json": {
+        "bytes": 3006,
+        "sha256": "ad6248d11bd8532833a1698ffe73110145112b102fcbbb6956ba744247f7639c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/PPT制作源文件.zip": {
+        "bytes": 12528885,
+        "sha256": "0f245cd442dcb07a236f5a0f610f691a448a725d5425e999e258c7440a06da26"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/SUPPLEMENT_AUDIT.json": {
+        "bytes": 2473,
+        "sha256": "26737cfee37dc55944bb4e2133e6a687f04b9aa4ba78167213b52d6909bc351c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/使用说明.md": {
+        "bytes": 1301,
+        "sha256": "c2de649d279db421046034c6924ea801d977319d20437b67f1db1730e0cf9a67"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/平台演示_最终共享模型_20261209.mp4": {
+        "bytes": 3112931,
+        "sha256": "f294bf344bf4ed96acb6f8c9a39f26cb31e93f11bcffb4687642506ea0a4b531"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/汇报_共享多任务视觉_20261209.pdf": {
+        "bytes": 1935000,
+        "sha256": "0f4784fcf3ae84a7b2d7bda6ac8f63de4e12a47f648fe2d113abebc13f6eafaf"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/汇报_共享多任务视觉_20261209.pptx": {
+        "bytes": 6739181,
+        "sha256": "a2bd6ae965abe051a63edd6f2be1e42a39ce62e5ec4adfd8fb6ebfafaf2fefbe"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/01_before_upload.png": {
+        "bytes": 60963,
+        "sha256": "c8a249abcafc3b915f316886be939adde86b6396ca34013c484f35aa8a0c5f0b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/03_uploaded_preview.png": {
+        "bytes": 517947,
+        "sha256": "c52cfa2df2ac1f2e1b4d353ce6e490c260b921f9048435dd0b670bfd4abb5d6d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/04_results_full_page.png": {
+        "bytes": 1355247,
+        "sha256": "fce71e4dc9227f4b607cd8d2d4140544d66885f5c882690ad4ddfdad0bea251c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/05_detection_segmentation.png": {
+        "bytes": 848092,
+        "sha256": "ee60a0985b78ab7910d1b6444729b54fb0484059b30886f77a20d1bcd3786fb6"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/06_download_complete.png": {
+        "bytes": 1361145,
+        "sha256": "09bab054c60233f8a7da2888a0ae44ad8cb43e273b1412c054b571c2d89e08c2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/actual_initial_page.png": {
+        "bytes": 60963,
+        "sha256": "c8a249abcafc3b915f316886be939adde86b6396ca34013c484f35aa8a0c5f0b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/platform_explore_v2/page_map.json": {
+        "bytes": 14128,
+        "sha256": "d0756d993e7b77a77e9f406e94d58604b9ae418243db06fa138685d6a9e96087"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/platform_explore_v2/provenance.json": {
+        "bytes": 663,
+        "sha256": "76b88214abb8a539ea3bea114b4f67f0ca884117a3c44c511258206ea64a56c2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/platform_recording/downloaded_results.json": {
+        "bytes": 12781,
+        "sha256": "2be6d63b2ce5281ea80fea50a58e54bcf04b00164e6e89d5bd6644d79550e915"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/platform_recording/downloaded_results.zip": {
+        "bytes": 1441735,
+        "sha256": "38bbdb2bf10bf55ba861b24a723836e17ee4a069dd403772ecac47416717d682"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/platform_recording/mp4_decode_check.log": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/platform_recording/page_map.json": {
+        "bytes": 14128,
+        "sha256": "d0756d993e7b77a77e9f406e94d58604b9ae418243db06fa138685d6a9e96087"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/platform_recording/provenance.json": {
+        "bytes": 3745,
+        "sha256": "ff48d03d6270dc3b7c629bb72292d98e5330fb3048b6f7066c3e37f88edb6724"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/platform_recording/transcode.log": {
+        "bytes": 5418,
+        "sha256": "d057bceb3685da9642cebebd0d00ec7f20ae9a61057f04f584c4991f8b9831c3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/platform_rehearsal/downloaded_results.json": {
+        "bytes": 12780,
+        "sha256": "8cddde22eabcb9f802643636aa0573a4c3af22d600f2c415886ec0b833b49c6e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/platform_rehearsal/downloaded_results.zip": {
+        "bytes": 1441736,
+        "sha256": "790767a33fb868721440e7543565cd528068e16afe0c51d2fb0d4eec4b045a05"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/platform_rehearsal/page_map.json": {
+        "bytes": 14128,
+        "sha256": "d0756d993e7b77a77e9f406e94d58604b9ae418243db06fa138685d6a9e96087"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/真实运行证据/platform_rehearsal/provenance.json": {
+        "bytes": 2708,
+        "sha256": "7957ff244061bb0a1c3d6e65d9c4ffe37c82c686851728aa8ec45bdb4881aa79"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/12月9日补充/答辩讲稿_20页.md": {
+        "bytes": 10865,
+        "sha256": "60ba5fa4d1a9e87ab4f2a0e34d90cfc26c1b2863cd48c5c3c0b0f852d60385b4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/CHECKSUMS.json": {
+        "bytes": 60167,
+        "sha256": "34a72d3ef396106cd8078a8d0539b03d242c8c955ffaa6d0e4eb86447813aa3e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/CHECKSUMS_20261209.json": {
+        "bytes": 64311,
+        "sha256": "67b3837bb9da598b6a4bf5d9960569bf7344637cd822083c0a605d5033e24e84"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/confirmed_evaluations_v2/execution.json": {
+        "bytes": 20999,
+        "sha256": "ea1cb1351f80c5eb60cd12db213a711089d257ac7e2ef18084b6b3b77fb8d862"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/confirmed_last_evaluations_v2/execution.json": {
+        "bytes": 22328,
+        "sha256": "28ea091e81dd0ee878c8e7a5d3240322d5b1ab81433eb9334d28451d7d46c575"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/data_integrity_final.json": {
+        "bytes": 313,
+        "sha256": "571d6cc1cee870c66eeb7054a59ba845af14c6e543c1a6da2341cf03f7fa9e95"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/deployment_adapter_check.json": {
+        "bytes": 2129,
+        "sha256": "9228f587eb3ff514cb2bf989639107444326914c4a8ce2842e384125e1bd5316"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/FINAL_AUDIT.md": {
+        "bytes": 12216,
+        "sha256": "aa6233c67ef0356781a27455e5253bb4ccc529f8e36db70c6655ee303308d25d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/detection_pr.json": {
+        "bytes": 107036,
+        "sha256": "eff15663731825816a6722fd31f7dc09f1afb77ff1980e98da208a96f3605f8d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/error_analysis.json": {
+        "bytes": 66127,
+        "sha256": "b4a002936321b26276888f3a4ef16544284c312a2861cf332f23bff9bb814517"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/error_analysis.md": {
+        "bytes": 3056,
+        "sha256": "479106b2d95e634b75e781dc8c8f29a9ccf31ab18dd585f65bae384f7f1490d6"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/example_complex_325.png": {
+        "bytes": 1611594,
+        "sha256": "0f3e829cc7a82bcf82a0cebc7def7b213a39630da3393a4da83e2fb1174100eb"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/example_failure_526.png": {
+        "bytes": 1715654,
+        "sha256": "76383cdae0db00e56aacb41f9ab47264f998c2326fae12b6586f83aa2e1e9e83"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/example_success_214.png": {
+        "bytes": 1898228,
+        "sha256": "5e49a0da0bb7c1499cd36a2821ffbd590c640cefc588fc0838d8f9cb641d72fb"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/examples.md": {
+        "bytes": 1412,
+        "sha256": "4d9683cf02ff54f33b4b28ef009b4192c1b4b815d25101eca90d07c6ef82cfbb"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/1.npz": {
+        "bytes": 9945,
+        "sha256": "b74725656dec8ba3c12ae280bfdfc151baeca52265b67cdf93db42a48578b1c9"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/11.npz": {
+        "bytes": 8066,
+        "sha256": "ad67424d7d8cf05f6b318cce02759298204daad2d4d5f8863142dc821a82b11d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/111.npz": {
+        "bytes": 9337,
+        "sha256": "772a66e99152adee2598fcdc1516917539299e81f76a1cd2c1b6fbce42f9e7dd"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/120.npz": {
+        "bytes": 8164,
+        "sha256": "6f52a1ad2e0434357f75e42b8ab434467c4aa068a8f90a5101e375555cefd33c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/127.npz": {
+        "bytes": 7912,
+        "sha256": "f4e5be5761fe361912a94aee14bba4db480a069b03acb503127ffe017f549313"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/129.npz": {
+        "bytes": 7604,
+        "sha256": "966a264415c51d2ef1a3f92e77b81228283b675da1aa766c4caa684a73aa1f22"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/130.npz": {
+        "bytes": 7882,
+        "sha256": "48cfc924612803809bd04ccfed4cfcd81d3840a4972e9cb79279d75a74a81cd3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/132.npz": {
+        "bytes": 6445,
+        "sha256": "aad5f02f6df6627bdc87d586f60402568bd22da6558216b78ee11c9f6d5d6e1c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/133.npz": {
+        "bytes": 4926,
+        "sha256": "d9942ab1be851842475f17965fc603baf4a6377f0536e412f9af48ae2a378b1b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/138.npz": {
+        "bytes": 5997,
+        "sha256": "4deea0f0e602c12a3ad472c62459e5a9dfe79486337c40f50b308a643ecf10aa"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/144.npz": {
+        "bytes": 5924,
+        "sha256": "826d4fc8262626be24ed665b2837175b7d1f349e7c0be3620fa60589166f982e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/154.npz": {
+        "bytes": 5404,
+        "sha256": "4895959b8c04ec02c9420b45c614818dbaa5218a269b87ee19f5165240aed56e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/155.npz": {
+        "bytes": 3737,
+        "sha256": "fd874ff6479a33e569baa22979789ec47400354e95ef69092ef70e3d856487ba"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/156.npz": {
+        "bytes": 4598,
+        "sha256": "6553fe586922767a2342cc4b6257fc90f79aab7af8965790f86560a07fda13eb"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/16.npz": {
+        "bytes": 11520,
+        "sha256": "43909e4af0713824fe87d20011dae58119b51717a7c40dc7044b7a415f604d2d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/173.npz": {
+        "bytes": 5328,
+        "sha256": "4dfe8ab18a24d4a0d5e6729766e3964cc5b8ed154d5643db0e26dfddeddd5358"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/178.npz": {
+        "bytes": 5691,
+        "sha256": "decd4bc1cd54b81a31737370dc2170b901976760f5dbd4f3136885e638348f0f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/182.npz": {
+        "bytes": 5860,
+        "sha256": "086198065821a1486c71d840aaa4a22202131ab97110e0723b252a3678314d5f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/183.npz": {
+        "bytes": 5034,
+        "sha256": "600c6341603d6d07ede026b2dac7d97feb383df29ab222da60807d2484398cc0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/190.npz": {
+        "bytes": 5877,
+        "sha256": "ca7a9c46b2e64ee57e9e584a47e4b5e0ac726c352a96b614a2639cbfc1e97838"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/20.npz": {
+        "bytes": 19481,
+        "sha256": "1aa1d2325a8778de52f85fcbf2df2c99cc2082096983727ceaa1df334471e0eb"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/214.npz": {
+        "bytes": 6164,
+        "sha256": "bd363b28455ed2e60bdf6458114ffc159dd24b0e6c4cf0eb6290cb77354b50c0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/224.npz": {
+        "bytes": 6329,
+        "sha256": "1e65789bc2cb89f1323e5be2e8ee9d0ad4c9d339bcdf4729d04a2d5860e60334"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/226.npz": {
+        "bytes": 6272,
+        "sha256": "80eb010404734c27229faa1a6cfb8fc472166af4054e8df0c364b7a8f6d81f84"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/249.npz": {
+        "bytes": 6993,
+        "sha256": "a80e28751c032df83c33fc1431043aa35bb55af0080af08afeee4e1a8532bf1a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/25.npz": {
+        "bytes": 7863,
+        "sha256": "61532e7d5eb2fe73b144c7f616d72867fdf624b096d89f28d5c02d0cd314c16a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/254.npz": {
+        "bytes": 6325,
+        "sha256": "9151b0734f0b983ab8ea3f585eb9d089309894c094eb23722db57bd82c9bb56f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/258.npz": {
+        "bytes": 5524,
+        "sha256": "bd94886ce8f1b47f1599075ec288e2e943e32da23e2a4f3712a10944eb1ab62b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/263.npz": {
+        "bytes": 8894,
+        "sha256": "8c709a8902ac7c77d39e14e940f3af04378567904a18da510b50f5ec870d2d52"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/274.npz": {
+        "bytes": 8305,
+        "sha256": "c2fce6ecd3a7dd04cdaa43e43199991938e8949b3b657395e493cd6002522e89"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/288.npz": {
+        "bytes": 8273,
+        "sha256": "19df5a60bc2713a01566273a77c9ed5e66faf1c16dc64171fbb2a54e00d302cf"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/290.npz": {
+        "bytes": 7862,
+        "sha256": "5038b477869a6d8319dbade920f3390ffcdcde59fa92cf2381b315d357899eb3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/297.npz": {
+        "bytes": 7926,
+        "sha256": "653c99da68483e9c57bd30e85b0233ee1fa5027d6f01d6882641d0a877ecac3e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/300.npz": {
+        "bytes": 9614,
+        "sha256": "53c34148f45c8973d0a33a296d01f7a5439b3293a5b76d72d07267c135b17554"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/303.npz": {
+        "bytes": 9148,
+        "sha256": "a28d27fe4e40e87f1313ea2c88a3e0d59fb2e0ab157835ab8e64a02c0e0ea4d0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/305.npz": {
+        "bytes": 7240,
+        "sha256": "aee255a2f506e4f886713dd69b76429c06037c54c46b4b495f23164731fc9b8f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/316.npz": {
+        "bytes": 8283,
+        "sha256": "d2f8d2ab231db54aaa6f3ee0d13036b0c1993fb41566c3ecdbd6a5d0f97a14e1"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/320.npz": {
+        "bytes": 10351,
+        "sha256": "3733ed04fbe338d1c9965dcbe6800363c3f42c0b34fd44c36014e7e831f89c73"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/325.npz": {
+        "bytes": 10983,
+        "sha256": "6f87c10cda83de935d6a7fb3bfbe38cd028262e96696cf3e6c35c36d5fb92abf"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/332.npz": {
+        "bytes": 7104,
+        "sha256": "2e84bd3e3fcafef2a61ce2dbf4a0c978bdcc257ae9ee27b994534f1f52ed73c9"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/333.npz": {
+        "bytes": 5848,
+        "sha256": "3b337b8578adff8c5566b8cd7367bc22e913b2eab196cd0d33d9b5484f8ed913"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/341.npz": {
+        "bytes": 6215,
+        "sha256": "90cf9fdafd0c9b4527500ceaeec8b1633632930314be97e1544146418f982af4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/344.npz": {
+        "bytes": 9089,
+        "sha256": "17f51b7c10fe97e3639209bdfb7077feecbf5f7aef69875c7bc1878debb1585d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/349.npz": {
+        "bytes": 5789,
+        "sha256": "3990e5aef0a55112e0c3fb4fa4c3c3f77fd7c218719cf6e96b20410b0bfb8c1f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/350.npz": {
+        "bytes": 5324,
+        "sha256": "5b05fcbc06be2382a96aaebccedce75d4ecbc83f6311d435c23f497b19afeb47"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/355.npz": {
+        "bytes": 6239,
+        "sha256": "c1f376e19973133c2f97f8b18294d154ab048f8670b101621a25186b6af11277"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/361.npz": {
+        "bytes": 7629,
+        "sha256": "9bebbb2cb3581d3a03079373e71c0bfba1ccd0f7279fb20160e8cca2b369b888"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/369.npz": {
+        "bytes": 7377,
+        "sha256": "4af65eddbeda722b0078f7882b409de62ce4008efffb28a2fa0370d6044bca50"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/370.npz": {
+        "bytes": 7577,
+        "sha256": "c067b660ec329b37d5fc75d47fe6107b6f9e982189d174952ad58747c400689d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/377.npz": {
+        "bytes": 7268,
+        "sha256": "4533268896eefaf86e287f09d69c45ff346c9735ebd943babc50d3e7198b90d6"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/380.npz": {
+        "bytes": 7422,
+        "sha256": "1ce3e9a317806aacd7deea332af5d4b224f18946aec09f3d1afa24d803648a72"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/382.npz": {
+        "bytes": 6825,
+        "sha256": "12214e89490b5fb7c3471d48d71094a17e02d8368487bd9fc85eef8213440fbb"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/40.npz": {
+        "bytes": 9010,
+        "sha256": "1385943b674ee6b786e612db563977c9e6303eb2d9b71917b888202fbe2d6c15"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/402.npz": {
+        "bytes": 5876,
+        "sha256": "353f7ca8b5a0707733dedd469794cb47224f4c9ef917d7e8f2c322aa8f2d2f83"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/409.npz": {
+        "bytes": 6360,
+        "sha256": "eeaf2653b65b7b3a870f9ec22fef75fd44a0e5b277fda25554024fe9b61ee3fa"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/412.npz": {
+        "bytes": 7426,
+        "sha256": "b1302874059e31c98f95268960a2013a753b6fd1bbadab8ff06c4f9cfa07761c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/425.npz": {
+        "bytes": 8709,
+        "sha256": "a58703ac19df3b59bffea5a2d183593856faf0a569cbbf713d32921895264a44"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/426.npz": {
+        "bytes": 8464,
+        "sha256": "57e50cbd82aa13c077d45a3073eac8f5731a8e8b85348e738285c8b05d87f7b3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/427.npz": {
+        "bytes": 10539,
+        "sha256": "3710e76b929cefb9a660f27446bf29cf5aeb2778b76a39445b9b4f678ca1c567"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/434.npz": {
+        "bytes": 8982,
+        "sha256": "6a7e7d5263ee2a862393cdd238d70bb51b5cf2bc14f7605c617cd6bab27b7f08"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/444.npz": {
+        "bytes": 7484,
+        "sha256": "be1f76509a24c684102f00e09c1c6545da67312a7d212e1c024b4185c6a74f95"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/446.npz": {
+        "bytes": 7446,
+        "sha256": "989073098d373825ac52c0a040a606a6b44765f8d4cabcc61f4a22a41266511c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/447.npz": {
+        "bytes": 8212,
+        "sha256": "fb2e3701c9641299cfb68e82acabe5ce15eacb43277de0706a7211ca077d6067"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/450.npz": {
+        "bytes": 7691,
+        "sha256": "ccdd34cf65f3b681dd04ea0c3ae7e4b355f48e89c10fb0ef615ce4e1784dae31"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/457.npz": {
+        "bytes": 5870,
+        "sha256": "ece6529d517336061e1d899135c8fddef747e805c3da86420eaba66ad2c393bc"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/458.npz": {
+        "bytes": 8111,
+        "sha256": "3cb3dc233a6b184e403f9dfeca6bb10f61808da055de84483c2e398ea5542ac9"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/459.npz": {
+        "bytes": 5690,
+        "sha256": "36f12f4e0406c1228be92e432eb5c4ce7133fa32edc3df5e05fe97ed3819718f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/461.npz": {
+        "bytes": 7419,
+        "sha256": "ddd5f84e10230f9b6bf0fdb602a66650c11c46d0ee0c2dd6e94b4abd67da952e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/475.npz": {
+        "bytes": 6370,
+        "sha256": "7de749a7ec263db81e51631bbe1dd0842416b52cefeb7aafd532bda2bf38953f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/480.npz": {
+        "bytes": 6757,
+        "sha256": "716bfee11e3d3e35f043edfee9c19dfd0ee0797bd27f5fedee423422dc575a47"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/483.npz": {
+        "bytes": 6956,
+        "sha256": "e2aedc468f4b4cc4c891ceee3f23db49f960ae3e591507e539c88a4ae7bdae33"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/489.npz": {
+        "bytes": 6198,
+        "sha256": "1385fbdbf20c3505d96e12dec499f9e5bca2cf060878fa699592fd7f2a1953dd"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/49.npz": {
+        "bytes": 11211,
+        "sha256": "c5a00bb2a97575e40b259cea3540b76e810e70701d44e542fb4b95a00189580a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/491.npz": {
+        "bytes": 6029,
+        "sha256": "4a7187667bf4ccc7d931fc3725b06b652e38188eefb04427954834afae339419"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/492.npz": {
+        "bytes": 5720,
+        "sha256": "d8d5e91d988987d6f29822ef1dfd6d382400735315d30df35baee0c66d88fe33"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/50.npz": {
+        "bytes": 13047,
+        "sha256": "43d2a9fe6c63572e92a73c6db7306bcf9f16f85a2ba8fb7ccf45cebdedc2c2e0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/511.npz": {
+        "bytes": 7058,
+        "sha256": "827b2bd6094a5bb6fcde9a9a9eb77e4bc935b95a6c4b21fe1974442ef596239f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/512.npz": {
+        "bytes": 8150,
+        "sha256": "649bc88561cc8b337f9cc0aa02e49c573fdf405e8b2fc5ba8ed18c80f28a38c1"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/515.npz": {
+        "bytes": 8785,
+        "sha256": "96d550102fdd67dab612b29fd815a45c0cc4a98502f03db5997b57072555a207"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/520.npz": {
+        "bytes": 4649,
+        "sha256": "ee9a0fe24689c69e0cf549a55fd966254f3657a02bc52ef0122a58ca71bdf58e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/521.npz": {
+        "bytes": 10052,
+        "sha256": "1021b7f0e6cfb6f0a13a7cc72ef9b87fb2a5736974c5eaadeee7f87a961535fc"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/526.npz": {
+        "bytes": 8103,
+        "sha256": "40672048febbf0b19b0c7be64a9fcbc83b68f1f5899af568cc07b153ae6a9c4c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/527.npz": {
+        "bytes": 5865,
+        "sha256": "46d45b3ed6ec89478453565db0d42fa52aa2b2aa5bd410b39ee01c89a0e4b2f9"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/528.npz": {
+        "bytes": 7402,
+        "sha256": "dd78089681c7101ae25afeb3420ef4004d1026b29563d059af1f9ec666f7e42d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/534.npz": {
+        "bytes": 12175,
+        "sha256": "ca4a44e0972ec69b5d4ec056278f6088896a9abdcef5ff1999fc09af6599b5f2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/536.npz": {
+        "bytes": 12104,
+        "sha256": "66bde9bf2d8a70a4be7f286d00cef17736fbb249e816c34ed5478f950ccf991d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/540.npz": {
+        "bytes": 7162,
+        "sha256": "16aca15a414113f996404e317cae3a3ea07b206014e0c1b4b08a1055288b8a6d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/545.npz": {
+        "bytes": 6012,
+        "sha256": "2bc689c9f23a94624fb0bca72d3ca58187a60a44147a802fdf7cc62fd7b40625"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/548.npz": {
+        "bytes": 5486,
+        "sha256": "50af14c7178e5c5b4d1c6a9c8d7278446b9a1e007b65fcdb02d9d6c22ea3e00f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/549.npz": {
+        "bytes": 6853,
+        "sha256": "79ef1de79ed7f17ebeb4d5bc2ea72a6a3180ea68c3bd5ae8bcc7a761e58a1d7a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/557.npz": {
+        "bytes": 6733,
+        "sha256": "ebcf75d846f55f5efcab3e001f386f5f817a80f1dbc127943b9c5620e6d2e63f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/558.npz": {
+        "bytes": 7399,
+        "sha256": "13c14420d9e118aea7e2aedc54dbab0335b84e66267a2e4524c7d79cdc05b1e4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/560.npz": {
+        "bytes": 5263,
+        "sha256": "a9981ad67f1960f106657f4e75e56617ef1355b4b6b0a7b07d01b95d1a4bd4ec"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/562.npz": {
+        "bytes": 9250,
+        "sha256": "3127ff4fd1531ebd74e67889130a96f3031905818e809809ee8a71cc42dac8e4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/574.npz": {
+        "bytes": 6777,
+        "sha256": "78a7d7d79707419e3617a504c87031640ffe37d06ea218458ed1af94e998781e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/579.npz": {
+        "bytes": 6764,
+        "sha256": "cc26be17302312457b0a5775c681e0235cbc7b2b1d3ce482b4207327998ccc00"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/580.npz": {
+        "bytes": 4732,
+        "sha256": "d2f189378a2cbb0ed8ffbf67f7814c461b3ae68cfbc00c41fb16a34385f31626"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/587.npz": {
+        "bytes": 6542,
+        "sha256": "16c4c14eaa1caabb14010f08eb82d6a54f51f5b62d67ba67eae7c97760de9997"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/589.npz": {
+        "bytes": 6595,
+        "sha256": "c9b4f6a09feb01eeba1cb5424d726c65acd8efa224985ae09eac22d634e929ad"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/59.npz": {
+        "bytes": 8367,
+        "sha256": "24a42ef1e88e9d20f31e03b770501c0b402c68893f9b75d097a3394d9eff6f0f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/591.npz": {
+        "bytes": 6648,
+        "sha256": "7793bcd6b1d9f8665a41083dc214758e21f81d230989fd235051325a74373cbe"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/593.npz": {
+        "bytes": 6993,
+        "sha256": "7a1ca34ff6e728ddfa63c6abffcb9d16f1a9dc90a984b09806f3dfad7f4eb5f7"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/596.npz": {
+        "bytes": 5997,
+        "sha256": "cf3a31f7a991dd43163f496d4eb600f2b7956c76b98355db4e3f76ce873666f5"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/6.npz": {
+        "bytes": 9193,
+        "sha256": "dbfd9b407741c76fe5364928dc003beee63ad273471aa3f90de2026b076139b5"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/600.npz": {
+        "bytes": 6487,
+        "sha256": "18ced50592d21fd02605152146d6eb3119ebfaaa309c23deb3ca2e3acab2a5c0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/61.npz": {
+        "bytes": 8412,
+        "sha256": "8c3691b61d4a25ce993cb1c75340ef6951c9fea2c25497374a7356dbccf9623e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/614.npz": {
+        "bytes": 6130,
+        "sha256": "fd353344bfbbf52f4cf7c6b97a14daef245c1dac1f5a45a5da071a73321c4b6d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/617.npz": {
+        "bytes": 6576,
+        "sha256": "bc4ed33312263f35558263e8e01c97e112808db9f4a5c9fcfcc96a5eb4ad47de"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/62.npz": {
+        "bytes": 8865,
+        "sha256": "ffb40a40326910b303db3de67787668dd7da11d73e19d3262ba5f3fbe0b86755"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/628.npz": {
+        "bytes": 6050,
+        "sha256": "7bb9a45622a62a56f28b92ea0a1e1898ebe0738e94a5f1b49ba3cd58fdb01c14"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/632.npz": {
+        "bytes": 5820,
+        "sha256": "19be074d1c45a9cc89c4c8cd1b64fedd7f00127566c0ef5498020c56a00567c2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/636.npz": {
+        "bytes": 6564,
+        "sha256": "43db181eb115c0ccf32389e39c88df00027dfe82e424b20e22ebc6c8019051d0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/643.npz": {
+        "bytes": 7136,
+        "sha256": "3ad9f7f9c4faa54a3874b03ad234b1e1b36b89ef014f99718285569a24039c58"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/649.npz": {
+        "bytes": 5386,
+        "sha256": "20601b129a879325c4d1f36c0804420a0c27350dec92843515bdd1231cd10c56"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/73.npz": {
+        "bytes": 8237,
+        "sha256": "71947df9059f7155237f874bb1eaccb6d803a8b05d92e40121e8a84c9856e7f4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/86.npz": {
+        "bytes": 6612,
+        "sha256": "b5a6784754a936d8e57da0515cedc60c071dead488fade8f96228579f76a40a5"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/gt_masks/89.npz": {
+        "bytes": 8240,
+        "sha256": "c90e88ccc2145cdbf2fa5ab77b75b1c3acbadb6a1291ba1381bb2dcf9f226ad0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/111_prediction.png": {
+        "bytes": 4483,
+        "sha256": "b1424a6fcd0eac2ed06bc4e60ac9b0ee27f8cafb807129c8bdc9f1a6b9f25a3d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/11_prediction.png": {
+        "bytes": 2467,
+        "sha256": "9c14db7bcebbd5a55ffac856c02213822a57b974f4df9709de5f4ddac683c9ad"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/120_prediction.png": {
+        "bytes": 2589,
+        "sha256": "64831d28d3e5efd6b67b03d8c287a536ce237be52ebc052341bb631f500f1a01"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/127_prediction.png": {
+        "bytes": 2414,
+        "sha256": "e228f73c8d16be6603f6bf354e70f4c0a9edcecb4d4f0e731e4899f3bc9a0a49"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/129_prediction.png": {
+        "bytes": 2683,
+        "sha256": "f29464107a726976a97cd51ba673ef1666f9c5d8ceb9cf0d92901375aef83322"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/130_prediction.png": {
+        "bytes": 2367,
+        "sha256": "c50a3e0c4a59bdd354aeab8632038c813a7c0c5b9b2ab9f2875444b256b37bb7"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/132_prediction.png": {
+        "bytes": 2701,
+        "sha256": "bf497f5e937fd73b38f446e29b3ff7be8b772ebefa84f9156a7572cd00a8bbdc"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/133_prediction.png": {
+        "bytes": 2775,
+        "sha256": "b9ac40faa3f6f8304e798511b20c40ef3a9612d97d22bbfaeca244fe57dfbca4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/138_prediction.png": {
+        "bytes": 2532,
+        "sha256": "f6e3cf520bd14df4af549d1dd9fe66b686d6784ce2ce6e45ac8776ccc90c7ed1"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/144_prediction.png": {
+        "bytes": 3898,
+        "sha256": "5a6ea2d4ba061ead88d6a3af416c65e3d88042fe5cd692d9a7067b32445eedd8"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/154_prediction.png": {
+        "bytes": 2087,
+        "sha256": "931fcb3dbcece01a901868ae7d5351f4fd4e7faf0b0f9218187999868663e2b2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/155_prediction.png": {
+        "bytes": 2540,
+        "sha256": "ca71641c026bd459147b0d4af814be964085a8d6aada6fc6874420358ad18ae0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/156_prediction.png": {
+        "bytes": 1930,
+        "sha256": "f6fe9906d8d42475d0139b57a270a0ebc1a7386e0dd2351d69cdad61bbe828b0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/16_prediction.png": {
+        "bytes": 7610,
+        "sha256": "ef7ab112adff6453708293977650e7f45e260cf40169092a392e4124da24d9b0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/173_prediction.png": {
+        "bytes": 1717,
+        "sha256": "eff91358c2fa2a2e4b86d65038c6a463badb0d42565f1f04ea88c01e257b2417"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/178_prediction.png": {
+        "bytes": 2769,
+        "sha256": "0f09dea4972d022b28475a754bde96349a23867f65dfee181ce3926a52e421c5"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/182_prediction.png": {
+        "bytes": 2335,
+        "sha256": "3761f0f014cc4aeb39e15c01e639af1245bc92bb0c933cfa25f3da1948b533d4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/183_prediction.png": {
+        "bytes": 2703,
+        "sha256": "6c140d84ca1541dcb286307716b8f7ab4caecee34765312752a6cbfa6f1c64f3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/190_prediction.png": {
+        "bytes": 2973,
+        "sha256": "a960443d7ab843b8de41358e8fe57f7f7fc24b3aa4989b9bc829190c7dd937b7"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/1_prediction.png": {
+        "bytes": 4985,
+        "sha256": "389cb4fd708c3a1a2051dac4e9b7f4c56c315f048c3c21d5f1fff8928bb214c1"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/20_prediction.png": {
+        "bytes": 10640,
+        "sha256": "4a1b2220b445227853f8ca2e0ad6bef1526a05bccc221f69827ec291c3a7addf"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/214_prediction.png": {
+        "bytes": 2712,
+        "sha256": "a8c2c4aa4262ad46be78664550b384d41ca3eef1954475e76b37045045ecb7af"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/224_prediction.png": {
+        "bytes": 2865,
+        "sha256": "e4ebece48a3223127634236a3990c9b618f0e521d7fb35de2e8f66724a94452a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/226_prediction.png": {
+        "bytes": 2670,
+        "sha256": "54477e87bcb40b8bf6b76bd7d2f7dc47c183784f48e84f8c59f4addbe4b5debb"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/249_prediction.png": {
+        "bytes": 4666,
+        "sha256": "b7c4d06ce7569c129a01f34a6000a5380b3437d8376301b0adb4d93e92d65e50"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/254_prediction.png": {
+        "bytes": 3052,
+        "sha256": "3fbb9db3242fe0f81763ee01e4da8aabcc97caf29840ff2ec99a2fc7eaf39d9b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/258_prediction.png": {
+        "bytes": 3446,
+        "sha256": "b6ac8744f9775883141a541a673ece3f08bd24ae23acea07d4893fc0caf307f2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/25_prediction.png": {
+        "bytes": 3916,
+        "sha256": "8fac174ff44249a8f747728a911ef87f636e7b0277a0b4d24049672cdc8e7ab2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/263_prediction.png": {
+        "bytes": 4986,
+        "sha256": "ee30b9557cb9d8bd2955b0e75fc25e2a8b5c520595240c560d50b5cb2235f974"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/274_prediction.png": {
+        "bytes": 4591,
+        "sha256": "57f62a307c702a1fa2e4112fc4f0548d181887fac2252a38abb4095e58e5ba98"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/288_prediction.png": {
+        "bytes": 3058,
+        "sha256": "224770b37e754f999840cb203707c2739976d83c71596e69842804d027f795d7"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/290_prediction.png": {
+        "bytes": 2739,
+        "sha256": "c5e8baa387e36e19c09b8ae5ad5fbd1a9736e89fa8064561580f34d8b3f1630f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/297_prediction.png": {
+        "bytes": 3054,
+        "sha256": "e4163154359b78dce64abde33f3dbaaac42ae64e13b6dd5e2594a636cb1b2afd"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/300_prediction.png": {
+        "bytes": 3351,
+        "sha256": "3676ab4b0eb9accc627f5c721bb128077b1fa4d73fac0bd9168690305b99f17b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/303_prediction.png": {
+        "bytes": 6220,
+        "sha256": "37959a398e67370a9cf8d4f51f2ff50d5dbda0fd5d9f4dbc951889906dd3cbc1"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/305_prediction.png": {
+        "bytes": 2464,
+        "sha256": "4b394b307df2d28b29ef7f4af6f3d1695435d0603ebe22982ef8d3ed93d32bec"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/316_prediction.png": {
+        "bytes": 3376,
+        "sha256": "ee433881d6ab945ed96798cb222c3be3102484c594a3be13a6994d094756c8f6"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/320_prediction.png": {
+        "bytes": 6692,
+        "sha256": "59f09fca808f59e01dfc52b6d50e258bec067fe084e8f103cec5b6cdf6f1ac6d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/325_prediction.png": {
+        "bytes": 6791,
+        "sha256": "2fbd6ef84992aa98eea9a7616a08c9789540c1f5fa9e3bf45e08be348e6088f3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/332_prediction.png": {
+        "bytes": 3237,
+        "sha256": "6d95d42fcc9fe5e574f418ee584dbdc372339332107d42494d4d2766eba2c395"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/333_prediction.png": {
+        "bytes": 2597,
+        "sha256": "de26dfd0a8c35fac11e2640496098816e78c623d5ebebc43943d107ba12aab49"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/341_prediction.png": {
+        "bytes": 2959,
+        "sha256": "e96c338ff1fd924f907cf9c594ade6e001c9cdaf0027c75e5d2767eb8dc1d9bc"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/344_prediction.png": {
+        "bytes": 6937,
+        "sha256": "6e1431eaf7fced95e131f9d62c925b0f512cd4fba0d8db4bcc7b6ce6eead5620"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/349_prediction.png": {
+        "bytes": 3361,
+        "sha256": "465759e11d122e5834367f8c32924fee87f4e5c73d41ff444dea8557e187e4e0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/350_prediction.png": {
+        "bytes": 2248,
+        "sha256": "648e678f6f16e920067285578cf0c5ffd6521ccc2dd153907a1db0c5ade8a2c1"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/355_prediction.png": {
+        "bytes": 3058,
+        "sha256": "545f3638b2f3f05006ba38ce8002aecf2efab1fe1d50595d8762015e5171742c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/361_prediction.png": {
+        "bytes": 6650,
+        "sha256": "d8327d90dd7858232a91e79d93e0c6dce5dba6bb553105413abc603756e51434"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/369_prediction.png": {
+        "bytes": 2632,
+        "sha256": "2390f11bd35c3553e1a7d59518a19364cf490b0eda7e496e8dcd1f0298454b3e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/370_prediction.png": {
+        "bytes": 3378,
+        "sha256": "02479f1d43d576a7a29b9eb5be4f22fad5d63babb9a24a7f8bf571daa68079cf"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/377_prediction.png": {
+        "bytes": 2925,
+        "sha256": "ce00f9bc4d9d30b5fe8216c2b7c1dc7687fd163a160b21e7fb1d65a9aaadfe8b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/380_prediction.png": {
+        "bytes": 2600,
+        "sha256": "cb2d55c23a3aeb9939f325f1e02412bea56d7f498c4d81f4df8fce8cd978fd61"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/382_prediction.png": {
+        "bytes": 2352,
+        "sha256": "7288996ede43c1f4027a2fe7acfe88d78faca67aa45f658b523dc827b276b91a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/402_prediction.png": {
+        "bytes": 2477,
+        "sha256": "cce8cc9a321fe1732bb0d7c5a4544ebbcd2bd58feb89c28db4d49ade1a9b9c52"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/409_prediction.png": {
+        "bytes": 2380,
+        "sha256": "f715fded727343e7a8561739aa2ca36e02767a344f1afa8d928707958b822974"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/40_prediction.png": {
+        "bytes": 4878,
+        "sha256": "7c1875abd2f06a978f1d358167e72681baad124b9c2dcb96accaec2e1f218d35"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/412_prediction.png": {
+        "bytes": 3151,
+        "sha256": "2f54275598edc19bfaa694f468ab66a35aa258d9b3f46595b49fed547d64733e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/425_prediction.png": {
+        "bytes": 4101,
+        "sha256": "32f614df5fa168ca916889e4e1f735382238b860f26ff9c43a88899a5a1b0c0c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/426_prediction.png": {
+        "bytes": 3374,
+        "sha256": "afc59142edc2a9b1e36f4dd5aaf13fc9ad49a74702f1ff5d90bb5fc02170e26a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/427_prediction.png": {
+        "bytes": 5746,
+        "sha256": "490704efad5b6d9936d491f32381fe594f939ec13a207921f711d1466c92a7df"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/434_prediction.png": {
+        "bytes": 3877,
+        "sha256": "acc95c77fbf70ba4cf2597450d16c6cfa74e1653548dbdd6147579f48102e40d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/444_prediction.png": {
+        "bytes": 2498,
+        "sha256": "dc23377be3fd43cfe407fe034f79964e7bcdf52fd15b554ff286cb672e595a84"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/446_prediction.png": {
+        "bytes": 2573,
+        "sha256": "8d24112dd642f1497d05ef8ffcca27e4a6fad7fb8e6e5da40bb924b4c634ded1"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/447_prediction.png": {
+        "bytes": 3112,
+        "sha256": "81639e6aac4f3fad2d4ab2ce01cbb8f500e1d09b76fa69897e0a00f9f558359c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/450_prediction.png": {
+        "bytes": 2946,
+        "sha256": "ffef003c29b242dfadb76a54d5426c1ff3703b2fa61f59b638ae0f025052ae75"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/457_prediction.png": {
+        "bytes": 2756,
+        "sha256": "b54f5383dea3617ee191e43cfee9e9501881b0a53920646fd9c5464aeab9ae8b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/458_prediction.png": {
+        "bytes": 3493,
+        "sha256": "649fb42bc1255f54b3f98e6a78ac652b8aa1758a59a84d9cd3a7f85212ea95e8"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/459_prediction.png": {
+        "bytes": 2376,
+        "sha256": "675ac02a1fbc67251200e36a10dd041c3b3c6a876c5416727cf8db6ca8e381a3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/461_prediction.png": {
+        "bytes": 3669,
+        "sha256": "9260e85aaea5e90acad35de1088b6e776fd1212ae37f6d690c7bd9e1686812e3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/475_prediction.png": {
+        "bytes": 2700,
+        "sha256": "de2e63b10c31e93c5ebe2ce757f698bf522802d93c2d25687d9337a0a0278a53"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/480_prediction.png": {
+        "bytes": 3148,
+        "sha256": "9fca4ddd937677de2c14e7c114bef0bf13bb0e867df753f048a2bb73c5ffbe32"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/483_prediction.png": {
+        "bytes": 3307,
+        "sha256": "b25935244865be1c0d681de3a096bc5fb155cdee789c3cf56c12d5c664508fff"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/489_prediction.png": {
+        "bytes": 2107,
+        "sha256": "be826e6482efab5e46d466f073dc9d6d049d31ae051744d93532a6deeb519e75"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/491_prediction.png": {
+        "bytes": 3072,
+        "sha256": "26ebb83816eaffbbe076d48876743d2f6df79058b93d35a475915b9e8c7270cb"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/492_prediction.png": {
+        "bytes": 2993,
+        "sha256": "b88ab02b957cc9278ab8c4475d186b4245d88c1400787f68de6bc5fd7c21035d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/49_prediction.png": {
+        "bytes": 6215,
+        "sha256": "675660d6c19447451fd7c3a2d0d513d6933c033478ce33f9ea65ad3fb4d35593"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/50_prediction.png": {
+        "bytes": 9318,
+        "sha256": "17e7e8b5f2ea9bc8f82c0953c751db36d5817a062ba159c76cc708bb67ab8e76"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/511_prediction.png": {
+        "bytes": 3992,
+        "sha256": "cf6acdb59222e4858a5c620625bde1ed364b9f3f0658cb7d8ac0edabfdb5ee10"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/512_prediction.png": {
+        "bytes": 3289,
+        "sha256": "38a547170a4a778fee20979843551b1cb5f6a2f4a5cecb4374e71c77a04aaef0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/515_prediction.png": {
+        "bytes": 4061,
+        "sha256": "acc90ed2c8b66073993591b3632937f67eef57f29808f0ad6aeff0ba7bba3b63"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/520_prediction.png": {
+        "bytes": 2622,
+        "sha256": "a4970af17ad671e7a7b3a50e9f4cebfca9abe6024cefe0cc7ec77769c7342ade"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/521_prediction.png": {
+        "bytes": 6499,
+        "sha256": "ee63cae65b5d677729c0c39e7ba2243284a6eee2028b962d5f4a66665eaca8e1"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/526_prediction.png": {
+        "bytes": 1834,
+        "sha256": "5bea571f9bcc6bbcd94b8a74e63e20d7f24411e9073ab4109c932d96ca4c1f70"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/527_prediction.png": {
+        "bytes": 3290,
+        "sha256": "7d482e853078578d33014bc2674a30941a2e067f5928fcbf9642294386daab17"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/528_prediction.png": {
+        "bytes": 3665,
+        "sha256": "fb4752dcda38e921e03f9c17765880752a2bb3ae61a8ecc2ad165ec9fd3e26a0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/534_prediction.png": {
+        "bytes": 8722,
+        "sha256": "496936b44a46fe2abd8bc0051488005704637a4766ee8250fe5e99e8c12537b8"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/536_prediction.png": {
+        "bytes": 9779,
+        "sha256": "11c7941676f7161de564122babfea56248768f9ed7d327f227f9f7fd1c09f284"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/540_prediction.png": {
+        "bytes": 2525,
+        "sha256": "74d45e2d72ef3c5361a359679ed396d018061d4ffeacefc93522c217519072d4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/545_prediction.png": {
+        "bytes": 2601,
+        "sha256": "a9ba495aed79e89b024a0e65e72209903c974338d8934fe5c6c6f8fecf55f606"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/548_prediction.png": {
+        "bytes": 2611,
+        "sha256": "19f5ef76314863f66f1f9d89f1b04ba581655b38964780357c28f5c6060b208c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/549_prediction.png": {
+        "bytes": 2665,
+        "sha256": "c3dbb4fb10fa38b59ccd4117d9c47a7e257e37108aab085b3896d45c8d3014f2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/557_prediction.png": {
+        "bytes": 3326,
+        "sha256": "e41861bf7b5ee1eb6f4431cc925c31e21cdf3371038aafdce0fc99db0255e38b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/558_prediction.png": {
+        "bytes": 3252,
+        "sha256": "0bc03cbdff89a80cf614ab9534259e1d61a22266df24e22378c2892c4d344445"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/560_prediction.png": {
+        "bytes": 2279,
+        "sha256": "0e144d0f55f7d97851d1a83b727c1d04cd0f058bef48ba653fc034b5572dac86"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/562_prediction.png": {
+        "bytes": 4945,
+        "sha256": "b5689062ab9367149346315ad069cae553e14dcdd584ecb680830757a22c7f3d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/574_prediction.png": {
+        "bytes": 3623,
+        "sha256": "f178cb44c084b2e9a177a936ec0cdd55ed3b6df0d98f37f4e6d2a6815bedba3e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/579_prediction.png": {
+        "bytes": 3134,
+        "sha256": "86f45a8ce079cbcfc20739e647ac7764c8ea1052294d0a2c27aac6b15d69203b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/580_prediction.png": {
+        "bytes": 2118,
+        "sha256": "7cd2fc2ac9094ad6946e7915825e67e2bce4e30442c9706a99cf40b6e4e559fc"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/587_prediction.png": {
+        "bytes": 3410,
+        "sha256": "d33e193e95c506a27943d7b72e7f48ccadba8769c12969bce73f30acc3ed9420"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/589_prediction.png": {
+        "bytes": 3334,
+        "sha256": "26665ab0107bac05d57b1c44c1ecb6875cbc89f6952b79b84fe57be7d2e7fe4c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/591_prediction.png": {
+        "bytes": 3469,
+        "sha256": "52d2fc9815ca34932f1a359e24876669389b2b2105e68aa2489e5249d73b81b9"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/593_prediction.png": {
+        "bytes": 3544,
+        "sha256": "d4fbf75b8735b86a10e1e2a692a8f5391556fe19e4a3065f9db9000443356404"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/596_prediction.png": {
+        "bytes": 3274,
+        "sha256": "5034c785653fc12099ec5383cefc973fcac26de591c49170010a5151dd362864"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/59_prediction.png": {
+        "bytes": 3029,
+        "sha256": "054037864c229a9c49e6b0fedf5379a7df603a5807ed00b5490dd744eba7fed4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/600_prediction.png": {
+        "bytes": 2711,
+        "sha256": "84517d2781606a31a0678c1dcbb0f05502f1317583b6ce0bf6859b6252b6d709"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/614_prediction.png": {
+        "bytes": 3436,
+        "sha256": "17adc4c681bc880d30a1b8692547aad1ef7e8852d82f01191dea1bffbbf483af"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/617_prediction.png": {
+        "bytes": 3702,
+        "sha256": "bea81df0e7d38a61063c9b71d7367a1261e88a12d27c030e0d7da040de93ef88"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/61_prediction.png": {
+        "bytes": 3352,
+        "sha256": "360ee28cd19c761468ec9029c40eca4ee1ecdfa1adb10d717965e53127999cee"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/628_prediction.png": {
+        "bytes": 2842,
+        "sha256": "bc391fd2a18cf9b3cbe966240c8996cf2a6473a8b5efc7078a496acdad020e22"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/62_prediction.png": {
+        "bytes": 4273,
+        "sha256": "d841ff274a1149b9211f71a9d5f9e763d4df387789e0993b8791c66a2ae26bc6"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/632_prediction.png": {
+        "bytes": 3456,
+        "sha256": "5f8189f20a937c4167093f6d5b92d87b385c129d52bf428a5b062b06d27397ef"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/636_prediction.png": {
+        "bytes": 3488,
+        "sha256": "d0d6fcad57230b1cde8ace4bc5827b013b7ec6f3c0ee255721d255e3d92a3ed7"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/643_prediction.png": {
+        "bytes": 3726,
+        "sha256": "861d47fdc66b91c0abcf398de1c3e689fb0cddb8456147930f1dd1ecd8d7fd94"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/649_prediction.png": {
+        "bytes": 2318,
+        "sha256": "2f3a6a0c56b735780e79bebfb68307815ea614e51fe4455450f0cf919152e104"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/6_prediction.png": {
+        "bytes": 4300,
+        "sha256": "384619abcf11186dbe7d3632bf7307fbbaf95240b5eab8f77e10c2dd625b1ca6"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/73_prediction.png": {
+        "bytes": 2988,
+        "sha256": "7939c7082351558921fbcf1f59d08da184b944d016b7c640a1b60673a4041986"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/86_prediction.png": {
+        "bytes": 2947,
+        "sha256": "8d0c18e65e72f53d7f04788ee5aa724540757e253dd61c55b8099a14dd7c26e6"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/masks/89_prediction.png": {
+        "bytes": 3135,
+        "sha256": "c7f26b9a9df7200e1696782a0d7b9c90727a575e284e38850d910e7485ab71c7"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/metrics.json": {
+        "bytes": 22913,
+        "sha256": "aca1775b0f54f82398868bcffc0b6a57ede02564cb5150162e6524c7df4288f7"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/metrics_by_class.png": {
+        "bytes": 111472,
+        "sha256": "69f0713cbaf003341a46883d942caa8bab64ec0fb35d0f032124a510622f4d80"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/paper_examples/complex_325_classification.pdf": {
+        "bytes": 71958,
+        "sha256": "42f27fa89f5f6cac9d5ae1989de7890afb42642ad8315f91598f11d72d9bb650"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/paper_examples/complex_325_classification.png": {
+        "bytes": 522041,
+        "sha256": "fc18aedacfdb1898199513c5e4b80b4a759c0e7231cd31124baef6403e70fde2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/paper_examples/complex_325_spatial.pdf": {
+        "bytes": 403229,
+        "sha256": "fac93848797ca8186dfd000fc5e14eaa27b7786d63134be906d37706180d2054"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/paper_examples/complex_325_spatial.png": {
+        "bytes": 2825481,
+        "sha256": "5c8a02048ff531f75c7ec4ac856f0a2c9780610a3008b0d6b9e2ab9502a53b3e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/paper_examples/failure_526_classification.pdf": {
+        "bytes": 79818,
+        "sha256": "e4a2cb4c08b8db078e69fd026b355cfbbe14f328c3b0acc566343983b5f3ec70"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/paper_examples/failure_526_classification.png": {
+        "bytes": 574196,
+        "sha256": "4c79dd571fec63b5d9e2e59584e878bbfa62813005c82edaeace0ef5ac5d2c79"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/paper_examples/failure_526_spatial.pdf": {
+        "bytes": 456622,
+        "sha256": "24b7a4a62055eaad4de8e515a8086683365d67152bcbe87d4e1737cb57b1b4ef"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/paper_examples/failure_526_spatial.png": {
+        "bytes": 3136536,
+        "sha256": "a7e98181f4cd5efeb2d6d388d0235901f3f3680b11307841123eb2f0f588b573"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/paper_examples/manifest.json": {
+        "bytes": 3367,
+        "sha256": "b0908c8b27124713c287dad3b65d006371ac8ef0d8f2c3bc6b1dac8058c85a0b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/paper_examples/success_214_classification.pdf": {
+        "bytes": 89152,
+        "sha256": "3b479a0f1d74b26db798b31c311080a493fc4539089c289ecdaf2a6ec7720e0a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/paper_examples/success_214_classification.png": {
+        "bytes": 619459,
+        "sha256": "c921f70efa34ac66b0a21e60d36b8c9f429227002022bb95fa97f4fef30fad96"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/paper_examples/success_214_spatial.pdf": {
+        "bytes": 511646,
+        "sha256": "7a4112cb1fd324a83692a12b86f4dd51e8f68e9e1a572bba5bdf410412bba510"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/paper_examples/success_214_spatial.png": {
+        "bytes": 3272688,
+        "sha256": "949850c2c024264c69ac21925577a3aa2dbcba80eb44f0cd29ae1cd5d10059c3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/precision_recall.png": {
+        "bytes": 88142,
+        "sha256": "d89e1735adb1b2e6d8183ac614921821eb665a91ed12ab8eebd51e62add17694"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/submission_roundtrip/audit.json": {
+        "bytes": 2603,
+        "sha256": "99d1f86b7d380046beacb5bae6a3d7228c1d4e337f74e7155f476b15cdaf28b7"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/submission_roundtrip/validation_classification.json": {
+        "bytes": 12156,
+        "sha256": "36b0d866ee6f33beb3b07dc81fd715a30e6948fe9b250e1cd1fe6f474f807f3d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/submission_roundtrip/validation_detection.json": {
+        "bytes": 170372,
+        "sha256": "161e990d8ab6077de6f4c140132390669c9c3b5dcc5153bf7b4abba440908fb5"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/submission_roundtrip/validation_segmentation.json": {
+        "bytes": 792641,
+        "sha256": "1567850f3f98b05c9ac89e8d25a8b127450cf23d70977e5b2acc104b15abcceb"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/training_curves.png": {
+        "bytes": 228157,
+        "sha256": "089eb80e3cfa24510d1693a48f3416f03cc1465e9f82b667d08b9a171c9f2787"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_evaluation/validation_predictions_and_truth.json": {
+        "bytes": 3416454,
+        "sha256": "dfad4310aaeb49d167208746e61e4b69c539a5ae691aab5657c1bc91eda433f8"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_frontier_queue/execution.json": {
+        "bytes": 317,
+        "sha256": "e7f737828dea4f6fb530cda11bc4d001527843cec4e24474f3af988586fe7149"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_model_20261205_v2.json": {
+        "bytes": 1234,
+        "sha256": "1ab824e0fc4b0f3f385483f6aa64fe2573f992591fa138b9d78ebad428c0a41b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_validation_audit.json": {
+        "bytes": 442,
+        "sha256": "b64563aac590070b4c52ffea3f2a8d537401b008363dd9d38a4b7e3cf36f6bb8"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/final_vs_old_bootstrap.json": {
+        "bytes": 2662,
+        "sha256": "30b869ae8d2543ba1a42064dd7242dda013cb495f0c6fc0f54a3e20be083bd32"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/loss_results/COST_NOTES.md": {
+        "bytes": 532,
+        "sha256": "7e797cf65cc4edd25a694f8106d53023dce707dc19e4c0fee6394114cb157fb2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/loss_results/paired_last_epoch.png": {
+        "bytes": 174222,
+        "sha256": "8461f9f8f1512d5d766047243897ce47711e49f0e6f8dc73ff88678852961cda"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/loss_results/RESULTS.md": {
+        "bytes": 2219,
+        "sha256": "bd4794e00429ca29e3fd0c6e412f34a09cfe369ca1607b28598b38db048b72d5"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/loss_results/summary.json": {
+        "bytes": 11330,
+        "sha256": "0b58f1bcc8572c84a54bb27afbcbf438d7a980b1436bbaecddbb350a2dcdea74"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/main_frontier_review/candidates.csv": {
+        "bytes": 1484,
+        "sha256": "1177afc71d4511f86170eb954b96dd503efd599dc31d69688a347a050d9efa30"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/main_frontier_review/fixed_candidate_frontier.pdf": {
+        "bytes": 17719,
+        "sha256": "4117b8b2345f10019ddf8d56a556097044f07e1c102e83e66223cf9a8132105f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/main_frontier_review/fixed_candidate_frontier.png": {
+        "bytes": 67978,
+        "sha256": "49ea4accaa08d7c4647ecfd45cbfd1dfdf84ac4bb7c68517ee703c6da7592cf2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/main_frontier_review/fixed_candidate_frontier.svg": {
+        "bytes": 44658,
+        "sha256": "092eb90b45a40f16a76415d15266450d2b1c16a65c428b1263c11a5829eaa464"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/main_frontier_review/REVIEW.md": {
+        "bytes": 1680,
+        "sha256": "8458a8595cab7268134ea400b0ab0f4e870c01975a70494df261f70b606d91bd"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/main_frontier_review/summary.json": {
+        "bytes": 12658,
+        "sha256": "52c2231b8fa9265cf625c3d4d48df3ef7392f5f5e4337414e8c3f1ad78805963"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/MODEL_SELECTION.md": {
+        "bytes": 4699,
+        "sha256": "55ebc4e40375f9eb4485efd1a7c4ebb473ac2908daa22e469155b93f2e6096e4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/official_classification_checker.log": {
+        "bytes": 552,
+        "sha256": "719846ad30529beace33f391356d7aac074235c66826e9d3ba9818b79434b266"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/official_detection_checker.log": {
+        "bytes": 463,
+        "sha256": "a7fb1d2ff217e5d723254e9c45b7d52f17ce06c793204e330158a218655b6b23"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/official_segmentation_checker.log": {
+        "bytes": 488,
+        "sha256": "74a902cf00738d92b7fda4c6d30ae4904db9b27d1f4f696dc592c28245f4fc3e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/optional_evaluations/execution.json": {
+        "bytes": 336,
+        "sha256": "23278f8168532276924669c84d3e136521cf2e34e43020ea071c79499a69f27a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/paper_examples_manifest.json": {
+        "bytes": 3367,
+        "sha256": "b0908c8b27124713c287dad3b65d006371ac8ef0d8f2c3bc6b1dac8058c85a0b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/performance_results/RESULTS.md": {
+        "bytes": 788,
+        "sha256": "0a314da206f4a3b97df366406024c6df615a6abc53b01fbc988717bb1675a0e5"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/performance_results/runs.csv": {
+        "bytes": 957,
+        "sha256": "2800903fa6c64df40a6c92d9bbfc8f53c57912c01cbddb8470f0860becdee868"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/performance_results/summary.json": {
+        "bytes": 6415,
+        "sha256": "1dfaf463ddba011a126e953bc3778ca41958e47a70478f67a449f7c5d5e2f522"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/photometric_gate_v2/execution.json": {
+        "bytes": 331,
+        "sha256": "da98f36bf2f1404b8f338bf87293d1eef35ca45668587da8b0d31321d811d7e8"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/platform_demo_user_cancelled.json": {
+        "bytes": 709,
+        "sha256": "d3ded98f664d6d58cbe872debaf4b1ce8f6c1534ee5cccfbdc8693b27cdf3347"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/real_validation_inference.log": {
+        "bytes": 2258,
+        "sha256": "23bcae27160f50b062f96091548610489831aeeadb5dacd6b274ab42f1e0c83f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_qa.json": {
+        "bytes": 3658,
+        "sha256": "d167e0d758bcc1cb6357fcd2d68b9e12386074971e7d01981a7262d64ba0cedc"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-01.png": {
+        "bytes": 79014,
+        "sha256": "452797687eb833834d73dd08385d84265063b2530176935d2012ed9cf1d6aa1b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-02.png": {
+        "bytes": 90664,
+        "sha256": "97bfc181cd6d0b204be2143371225f260744382c51d0d31f9e9993ede7064a87"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-03.png": {
+        "bytes": 170284,
+        "sha256": "412238e181b440bebdc512d9aeaf6bd2682230706f456fa50b29b0af8198526e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-04.png": {
+        "bytes": 196993,
+        "sha256": "d25bae7130f4740f5a875a5dbac67ff55cecb88e9e12398af709055a839ad338"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-05.png": {
+        "bytes": 270938,
+        "sha256": "8119341f77697ad227865eb4be6b17360467347f09904779b2a3705f56a97c08"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-06.png": {
+        "bytes": 200156,
+        "sha256": "04c5d52976339a68866a9c33cdb1c6044a5573cdd7e6b8ac6f74dfde2b05c848"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-07.png": {
+        "bytes": 153273,
+        "sha256": "482996b1fd76c08432d774df1512e3de9d7813da335d9a8308894a3bfbe1d6d4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-08.png": {
+        "bytes": 180224,
+        "sha256": "5a0e5c20318a7061551c25aeaf315fe66b57c4e7c80770d25c14835f04fb685b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-09.png": {
+        "bytes": 171608,
+        "sha256": "c199ebd9ad371e84b9edcdc6ccc34d8ce4df1c3bdf400f78af17cc919c3afea2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-10.png": {
+        "bytes": 170041,
+        "sha256": "3337129818c8e3d82dd65e422185d5347bc277777684b1110ad327e70f2089f2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-11.png": {
+        "bytes": 209455,
+        "sha256": "7ce17b286c2ad2f8e1c30e163505b30ac3db43f7b5ddc295bc22fefcfd2ddd32"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-12.png": {
+        "bytes": 219565,
+        "sha256": "e02ef0fc3d5e3cefcd9428cb808f599ac7e3caf8034abe32c324d2f38f033b08"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-13.png": {
+        "bytes": 178754,
+        "sha256": "ec29d3a04d2ee19c032bfe30e475487ec630ae36a38eaaddce79ad8302970455"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-14.png": {
+        "bytes": 104231,
+        "sha256": "3950d9e9c2a4e4c06220fff26a36e331413f461b04b809421eacad9d61b7a1a1"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-15.png": {
+        "bytes": 159547,
+        "sha256": "d3fc5d516f90ac750a7f8383ade54d9c9ef5c7de1fdd28b806a8cff45edf50e0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-16.png": {
+        "bytes": 141178,
+        "sha256": "b47d6dd62d4fdb3dea4d0c036e307ab4a3b4e317673e67af43a2c97dd1e12073"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-17.png": {
+        "bytes": 822984,
+        "sha256": "bb6ed922c8bfa00ff424c24149f22e6abadf814e0611b5fba9761ad75b58d814"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-18.png": {
+        "bytes": 207296,
+        "sha256": "89f845b38b63c7974bf639ab32bb558c97f135833a39226a7e728b007ab96499"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-19.png": {
+        "bytes": 635440,
+        "sha256": "95e8968d0195b1cc2874c705aa61ef4a10b772b55458af88cd6465628284aa74"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-20.png": {
+        "bytes": 658267,
+        "sha256": "ca6651a98cef3121d46a6099eaffcea65bae6d38e2e276e84958b31618b0ac03"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-21.png": {
+        "bytes": 215664,
+        "sha256": "729b2d95ae544b855707de2b91fe30fb51c9af7f475af034270e8c06ea61ae39"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-22.png": {
+        "bytes": 103620,
+        "sha256": "314828e1b6ed06a675ec67eaa5d6439acc2400287071bbc7281eda14f0685073"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-23.png": {
+        "bytes": 221888,
+        "sha256": "a6ad5949498e00f74522559b194d316888709c938bbbb9a3906c0dadc0b66976"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/report_rendered_pages/page-24.png": {
+        "bytes": 124928,
+        "sha256": "e7a927c39523a718621de2185376fd5c0e120ba4fdd0e909fbc77d509a709429"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/reproduction_manifest.json": {
+        "bytes": 1761,
+        "sha256": "23927d5d3e146c1edfab2d2d2dec81cfd7582a05189a2ba038834a2fbfea47e1"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/segmentation_balance_gate/execution.json": {
+        "bytes": 329,
+        "sha256": "2a56eb730c283b27697c1dfde16595e0fd6749c0d9260e075a020b08e1e903c6"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/submission_roundtrip_audit.json": {
+        "bytes": 2603,
+        "sha256": "99d1f86b7d380046beacb5bae6a3d7228c1d4e337f74e7155f476b15cdaf28b7"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s42/best_metrics.json": {
+        "bytes": 2167,
+        "sha256": "4715f2079a1907a7f2c9bb907d3d8980643f979f50eb86716b6ab00f993daca3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s42/config.json": {
+        "bytes": 1960,
+        "sha256": "9159db302fa05139048aa4d6fa4ece626eaaf0608af493198c7bf96a4214c92e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s42/history.csv": {
+        "bytes": 5494,
+        "sha256": "8fd04e8a8cd5e5ce26d10815b455e4585e53cba1f51060feea8dd43d3b551efa"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s42/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s42/source.zip": {
+        "bytes": 301702,
+        "sha256": "9dc2494ebd4c7e7aaff2188cda19f1f6d3cfc8f8b5221d7f85dcf38e98fa4390"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s43/best_metrics.json": {
+        "bytes": 2152,
+        "sha256": "3b038d93937303d0bd33ef7e7e4343007c8c32459c5dcbd253048da54cbc7d1d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s43/config.json": {
+        "bytes": 1960,
+        "sha256": "3b14253e7badd62a9248b6ddea878151755d79c0cb67fc0f0f9ca08c9e856b71"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s43/history.csv": {
+        "bytes": 5482,
+        "sha256": "a76dadcefc129c7c8eca470b7fabcfe79ed42d6cdc00b4733cab4f9ee91c24ff"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s43/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s43/source.zip": {
+        "bytes": 372581,
+        "sha256": "2a274a26c15d58867800f4e78ba96a61d6b3e688727254cfae1af67d90bc6bbe"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s44/best_metrics.json": {
+        "bytes": 2169,
+        "sha256": "698a84c8320b561784b7f68312fecd3d747367dc6743f6d6393544d967d3381e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s44/config.json": {
+        "bytes": 1960,
+        "sha256": "2e45b7761f42f5f4007d15a4991974934c8a1cec3c4ef51c54d67cebc092c659"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s44/history.csv": {
+        "bytes": 5465,
+        "sha256": "20cfe566e01a9f7f0221f4baa471dfbc4cd779cee7434e9df2606d97330ec035"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s44/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss111_s44/source.zip": {
+        "bytes": 404911,
+        "sha256": "d113c2607ec03b80eb4f90a7c4bcb1949abad45c08a201933283e778392af4af"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s42/best_metrics.json": {
+        "bytes": 2184,
+        "sha256": "60b457fe51bc6003780558057de24ccdb487e2d07df9407c0fddb245ebfe46d6"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s42/config.json": {
+        "bytes": 1960,
+        "sha256": "b8b112e094429c879087ded025e826d6006a42bd830622b85a8074ffce570c4c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s42/history.csv": {
+        "bytes": 5483,
+        "sha256": "8ab6fb330cf38b0346b95b7ac702617d97d02cabdde1e03d9ab2ffd873f8586b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s42/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s42/source.zip": {
+        "bytes": 337817,
+        "sha256": "0076093438d8f7dfffe57b47a95f9fed0e88dbff23959d1d170cebf3a2882d35"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s43/best_metrics.json": {
+        "bytes": 2174,
+        "sha256": "43fb9cf95e56d89d78c665f2883aa0647e4803875b64f625d2fb56b40b88b9f2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s43/config.json": {
+        "bytes": 1960,
+        "sha256": "ea9e39d6a4ac74283c7a14a241c335af4a8198a74ec108ec29933c30f655f9d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s43/history.csv": {
+        "bytes": 5480,
+        "sha256": "e75f0d81dbc130733f52c9a648657497f82270d40039bd13fe560b57fb271470"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s43/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s43/source.zip": {
+        "bytes": 373975,
+        "sha256": "4d5d8ecfcc84ee7827e8c0d6cfb84ec784ed6e2a02416d4acf6ff8aec88069dc"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s44/best_metrics.json": {
+        "bytes": 2170,
+        "sha256": "cf29ebfc1bc82d6316ebdd6a44942c90e6c2dd93b6db92c00712603622a4a565"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s44/config.json": {
+        "bytes": 1960,
+        "sha256": "f6b8e07b779b29862551a9ef114ea0f9ac267756e3b36a719c8257fc302c802f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s44/history.csv": {
+        "bytes": 5475,
+        "sha256": "5db79e2fb94a6f6a95a45e78c65b230e927b366d83b33de69cb248e7df2b2596"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s44/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss112_s44/source.zip": {
+        "bytes": 410948,
+        "sha256": "6f15635304e7db1eb588d0ab4cf9543b195600246bcf1b3d8171d3136287913e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s42/best_metrics.json": {
+        "bytes": 2170,
+        "sha256": "9282348746a155bcd3c30475879980390b15171b8a168b685409a43e32d7604a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s42/config.json": {
+        "bytes": 1960,
+        "sha256": "4264f876c1fe3cc6dff1410c72cc91dfcba7f5bd91aa41e0e08fa7c5b8a75076"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s42/history.csv": {
+        "bytes": 5479,
+        "sha256": "1c2f543d305f0783b654946ceab48de6cdd0ba54169b82dba7e75666faf04fa8"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s42/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s42/source.zip": {
+        "bytes": 342034,
+        "sha256": "c5e861a0799c4d461e4c3cd9ff4faa1c56f45b099d0750bf2ae0e5aeea2cc327"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s43/best_metrics.json": {
+        "bytes": 2171,
+        "sha256": "7691ad7855af62c1fa6235b98a3f63118caf9924deddcdd1e71faeb4da2a8e2c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s43/config.json": {
+        "bytes": 1960,
+        "sha256": "115346a397547e8aee352f29270deebd45416ccedbe438343f398ed172e0dbd0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s43/history.csv": {
+        "bytes": 5490,
+        "sha256": "dcf8d9e02ae1f55fd251f4e908173de34f4028a2a7471a5899ffe2756d1ebd57"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s43/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s43/source.zip": {
+        "bytes": 375015,
+        "sha256": "a3d9a0a34ecc4191c9b954c0b7cb213881b941e6a37596d86f1e56b1d16305e1"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s44/best_metrics.json": {
+        "bytes": 2173,
+        "sha256": "065ea61459724244b9c590e356e3b1c3eb403b0a7f1d5111ef592bd29dcdc3db"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s44/config.json": {
+        "bytes": 1960,
+        "sha256": "1e9d2746f790af7e114beec9e86d75827b93239f0ce173234136f944e2a96b2a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s44/history.csv": {
+        "bytes": 5489,
+        "sha256": "24aea4ec7d22cecb1d414b0f8ea4758110abf778277cc719d3709df291ee430b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s44/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss311_s44/source.zip": {
+        "bytes": 415095,
+        "sha256": "3c6cb49a454b7c6eb55a161bb78e8462ae93d9122078dcd2c85ba99bc08187c6"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s42/best_metrics.json": {
+        "bytes": 2184,
+        "sha256": "81a4c4035b6e428c85025791d2c9046aa6f221ffd2b62087b45248b1482bca14"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s42/config.json": {
+        "bytes": 1960,
+        "sha256": "319aa22434cb7614ac9f6d88864cfbd4b33a21898a69c44b6afe6f710697ec86"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s42/history.csv": {
+        "bytes": 5476,
+        "sha256": "cf415775306b9695dd485fa9986f73f2752fc05168f4af79eea90f58d6aa4540"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s42/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s42/source.zip": {
+        "bytes": 349657,
+        "sha256": "107cf8e62779e82a33b47b7cb78ab6c32529fe90074d80053adfebec3c4f1e25"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s43/best_metrics.json": {
+        "bytes": 2170,
+        "sha256": "7c5091e3bb26686ebdf05da18dc731419e09d3ab7a372d5a0fc8c543047302fb"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s43/config.json": {
+        "bytes": 1960,
+        "sha256": "1f0e07051cad97ef6a69cb47383753e7661255912971d78bce366c636b233422"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s43/history.csv": {
+        "bytes": 5490,
+        "sha256": "07ec409b987a8bb64f1c1b477dd4f143fcf8580f5ebf537ad78c21b5a2d4493d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s43/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s43/source.zip": {
+        "bytes": 394329,
+        "sha256": "19836dbcedc8629e675e25ef4bd645b9d8d6101474731fba1677a84cfe8fac3a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s44/best_metrics.json": {
+        "bytes": 2169,
+        "sha256": "4670610ba202f36fc0d9b5c6b46d52d1b4bc26485e00421f3da16cb3e1802669"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s44/config.json": {
+        "bytes": 1960,
+        "sha256": "8f5dff1ccd509b2de844d75953837ef4aa0b21d269f1eaa9d7b9205d22faf9a2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s44/history.csv": {
+        "bytes": 5486,
+        "sha256": "3001ad0932497b0dbe083acd88f98b75fdd567a23279f657b1525de37ab462e9"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s44/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_loss312_s44/source.zip": {
+        "bytes": 415146,
+        "sha256": "34598a2ea2d35a2534ad6d9cac9ceca12329ff5ae0e1ba527637ecd981000029"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_ema_s42/best_metrics.json": {
+        "bytes": 2160,
+        "sha256": "acce485d226e5dc784e6c53115e608d9b92ef7d340ab79025a28b5a5184f3a04"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_ema_s42/config.json": {
+        "bytes": 1230,
+        "sha256": "1e72486c1f1cb92c2a75e369765e96c94b2ae528671643c86b376dc007d9a506"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_ema_s42/history.csv": {
+        "bytes": 12085,
+        "sha256": "e8adb66fb2621e275c06755f10c0c727e034e06152a94249905034d8cb26e743"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_ema_s42/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_ema_s42/source.zip": {
+        "bytes": 372993,
+        "sha256": "859b9ebbae626565894890e900b17ec5994c51a43d1df0cded99b2a450bd65c3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s42/best_metrics.json": {
+        "bytes": 2167,
+        "sha256": "65793d4e8961a46781da740d6fb994ddcc81401195c7f81a6a687188826f293a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s42/config.json": {
+        "bytes": 1230,
+        "sha256": "1753859b2e124554b3922a1a2de34904572d2f44eac6dab6f3b1f0dc2e0903f3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s42/history.csv": {
+        "bytes": 12139,
+        "sha256": "6e3aafeeb6d9d361a0d689a5a062d271ad62898853f91701afb994fa1eecc0c2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s42/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s42/source.zip": {
+        "bytes": 333004,
+        "sha256": "937f5f0639dc919de46187a487fcba87c4ae112cfdd5cb78544ca9c5ca780834"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s43/best_metrics.json": {
+        "bytes": 2170,
+        "sha256": "952b778c24a046f35526c6cbc971755517b723a97f2e8ab2b21f707673ccda02"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s43/config.json": {
+        "bytes": 1231,
+        "sha256": "ed6803a13c012010951ebedf058ba43948919a08c6c22d9031bb4aec7485d481"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s43/history.csv": {
+        "bytes": 12140,
+        "sha256": "8a802eb401a3d482fbbb9b56fba72c763a773c09213bade75585faebfdd52455"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s43/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s43/source.zip": {
+        "bytes": 481563,
+        "sha256": "bd5da83cb9fc3367f57efc1fe7f3f814135216a0b5f53cb5e07ac0b0a28dc162"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s44/best_metrics.json": {
+        "bytes": 2169,
+        "sha256": "321e0a7324c9dd387b76a4aada80509bdc8f3f72a8a24dcc62f24ec7b75c1422"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s44/config.json": {
+        "bytes": 1231,
+        "sha256": "ee7bed394187e6f39a7c1eff11760bb13bec135b11205c85cb82bfa662f43086"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s44/history.csv": {
+        "bytes": 12149,
+        "sha256": "5b2d2eaa67c3ae1df329550bc3a365a50cb7e798f1a55971f0b44d8cd27e7f2b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s44/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_none_s44/source.zip": {
+        "bytes": 497050,
+        "sha256": "1d6bd12cafc969bb7b27cc06426b5bfabbd402c5ff5ab0bcd1ee021ea282de2a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90_s42/best_metrics.json": {
+        "bytes": 2170,
+        "sha256": "504112243113d33fa3520aa1de19dbd3f1afca2a22b9c89408d090919c0591ad"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90_s42/config.json": {
+        "bytes": 1231,
+        "sha256": "0d8010052faec5320c415954a740f7bfc5275770403407c33d048aa67122e0b4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90_s42/history.csv": {
+        "bytes": 12121,
+        "sha256": "76ee4cb3363cdb5b5f74eb09d98141e302f3a52be0ed5963fc15bf14b284ec2e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90_s42/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90_s42/source.zip": {
+        "bytes": 342445,
+        "sha256": "bac4d5916d79e473db5799be702658411eee6a38a3564f717983a005b7218b5b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90_s43/best_metrics.json": {
+        "bytes": 2170,
+        "sha256": "178cc834d94900f294794fd062043cfeedeb2b776f933b06eeea9e2c762c002f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90_s43/config.json": {
+        "bytes": 1232,
+        "sha256": "da7fa88fee9550d85acb1acc9e154e20f7d4e6297b9757105d9fe0fcc7e450d6"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90_s43/history.csv": {
+        "bytes": 12107,
+        "sha256": "eb93a5dc734d7d4a068a3596a585f5e565a70c9fc32e977660ff491fb81fe342"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90_s43/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90_s43/source.zip": {
+        "bytes": 488871,
+        "sha256": "9a1c0e0156328f58c39e6e0a250df01a477b7a8d2c837e38202cf6135f3e775f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90ema_s42/best_metrics.json": {
+        "bytes": 2173,
+        "sha256": "4abc4a78f594cd0d550f0f0ef0711c6355634584f0ba44f799bc57d6e79f6a17"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90ema_s42/config.json": {
+        "bytes": 1239,
+        "sha256": "c8cb02adef866c666c8f9fb138b779c77eb259a50c59cb8002c9d30621bfd2c8"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90ema_s42/history.csv": {
+        "bytes": 12060,
+        "sha256": "baceebe04de654d5aa74c97bdcb280f457e38ad207d847b54678982f94ad1a69"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90ema_s42/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_perf_rot90ema_s42/source.zip": {
+        "bytes": 374391,
+        "sha256": "98f2f0de3b0535e6162a378ce12c6c33b136d7edfba4802ff2870312279284bc"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s42/best_metrics.json": {
+        "bytes": 2153,
+        "sha256": "3c89fa5d331f97b179b74734b4b77dfa7f2225c45eb9b57869a16fa19a425ff7"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s42/config.json": {
+        "bytes": 5749,
+        "sha256": "b33b78c73ffd2dc877b25968c8e053bb4c0d1035097ff7ddd71ef69a46a26b85"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s42/history.csv": {
+        "bytes": 32269,
+        "sha256": "aa9aa6f19d67ca4cbc0d55ff71dc032cc8b6614cc8cddfcf040e52fb51554071"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s42/metrics_by_epoch.jsonl": {
+        "bytes": 89645,
+        "sha256": "01af456e9c1d4be0bf398c3e53ab0557e5b5c791bfb6a531c898aa161f12113c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s42/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s42/shared_update_verified.json": {
+        "bytes": 128,
+        "sha256": "d015b314dc1a5036a55fde91870991fc041f128d8393a32242460c97a80539e5"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s42/source.zip": {
+        "bytes": 376115,
+        "sha256": "b15d3417d4da1d3b040d6748a94f5e6b0c44e055ca41a8abeffcda8dca11a32b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s43/best_metrics.json": {
+        "bytes": 2154,
+        "sha256": "6e3a87f9232e2cdcf2013146837f5dfb3b75bf75a2ac5f7be5400c3fd4ce079b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s43/config.json": {
+        "bytes": 5750,
+        "sha256": "3b716ed67f1e09a419a21384485c3bbd8286a2328cf2fddfdcb377dc206885b9"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s43/history.csv": {
+        "bytes": 32313,
+        "sha256": "3cc74301c84633a87160beb80ea3df48ab38b1120696f569df01b91ef655a15d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s43/metrics_by_epoch.jsonl": {
+        "bytes": 90186,
+        "sha256": "64506e585cbce5d7a0ad1ae6311c4b8c27abdd979576b11ea92aff600bf1480a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s43/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s43/shared_update_verified.json": {
+        "bytes": 128,
+        "sha256": "d015b314dc1a5036a55fde91870991fc041f128d8393a32242460c97a80539e5"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s43/source.zip": {
+        "bytes": 420045,
+        "sha256": "a184c08bd9f2a7b71cec222388a7463fa4e497961cddda1e99ff414c45b32d66"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s44/best_metrics.json": {
+        "bytes": 2153,
+        "sha256": "6696ca6489a24765285356ce79de54605e017963c44164b2b4b0995b1c7999a6"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s44/config.json": {
+        "bytes": 5750,
+        "sha256": "500a299251b4d3db4e06d15d9fb413e3d167ad948c897dbcff724ab99fe2b54b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s44/history.csv": {
+        "bytes": 32241,
+        "sha256": "6c204db5a19c6d8151cec398ef34c3722eeb4b6674e2d98cc26b3282a08dc354"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s44/metrics_by_epoch.jsonl": {
+        "bytes": 89184,
+        "sha256": "4d1454b3c9cc96e9c0925034658048e9a753fbccf5a9efcb677d52a74efab2a2"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s44/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s44/shared_update_verified.json": {
+        "bytes": 128,
+        "sha256": "d015b314dc1a5036a55fde91870991fc041f128d8393a32242460c97a80539e5"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss111_s44/source.zip": {
+        "bytes": 429094,
+        "sha256": "3b7fcb08fe43f0b9f9e888287cc039f5afdc3af4ebcac861383d0f16f7dc5139"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s42/best_metrics.json": {
+        "bytes": 2136,
+        "sha256": "1dff0426e73dca630d4800b9b4589f2d86d5a1d3c142bf2b40724c1a63c44b3f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s42/config.json": {
+        "bytes": 5749,
+        "sha256": "cfbe8a6d9df72f48726032590c538a09035e959b7b4ae2069aebb7a32a0d3587"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s42/history.csv": {
+        "bytes": 32305,
+        "sha256": "cd8641adb77e34b1829de353f2fd04163697501e680553567353b3e2a0697ebc"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s42/metrics_by_epoch.jsonl": {
+        "bytes": 89307,
+        "sha256": "c1f2d97863834b07434d5258cc1f060a76c8b4bf24bebdba2e57df9afdab0bcb"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s42/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s42/shared_update_verified.json": {
+        "bytes": 128,
+        "sha256": "528d114920c11321a05bd3b69b7413ab98d94cdf6c090ce41c68fce05836fd32"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s42/source.zip": {
+        "bytes": 376115,
+        "sha256": "28d295890284216430fb3ee37ac8c71d3133e46cde98594a612612e1bafce5bb"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s43/best_metrics.json": {
+        "bytes": 2147,
+        "sha256": "ba9d544c677e26a887323737e05e0052d9ada4d18e0f04498aa609c5bca3a07c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s43/config.json": {
+        "bytes": 5750,
+        "sha256": "099454d1169e4fe1ea884b6cf4dcbdc08d6c59082915fa5375ae26202f97a422"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s43/history.csv": {
+        "bytes": 32267,
+        "sha256": "5d838c268206e57757627ce8cc050112eefea79af94384551e86f1b145c4761d"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s43/metrics_by_epoch.jsonl": {
+        "bytes": 89316,
+        "sha256": "51be668aef524286e850f567e38dcd37d2223f610bbbaa84a545f68b63f94d41"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s43/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s43/shared_update_verified.json": {
+        "bytes": 128,
+        "sha256": "528d114920c11321a05bd3b69b7413ab98d94cdf6c090ce41c68fce05836fd32"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s43/source.zip": {
+        "bytes": 425795,
+        "sha256": "94df55afe4e76bfa3a301e4c92b0fd2be93d3973813e7925412db80f9b8eb4bd"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s44/best_metrics.json": {
+        "bytes": 2137,
+        "sha256": "1dd5c3fc4b8a53548f7e30186e310b77ce245c48645747ccde96bd0a150f6aee"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s44/config.json": {
+        "bytes": 5750,
+        "sha256": "8617a72cc415736db3531a4be2fc3bb8cb1b80b38eb36e92240df390a1d66c43"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s44/history.csv": {
+        "bytes": 32250,
+        "sha256": "4c0080a482b40ac192889ab02f6f573be8159d11a507fc3b27c8c871ca2de75a"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s44/metrics_by_epoch.jsonl": {
+        "bytes": 88264,
+        "sha256": "7740e58b171aa0ba0b83ffc7b1dbac026885142c3536c4b951831af4fffdbe77"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s44/pip_freeze.txt": {
+        "bytes": 876,
+        "sha256": "72c59993b27310ab7564f32288bb7c639c5856b9e00ec16c64463112c1ed51d3"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s44/shared_update_verified.json": {
+        "bytes": 128,
+        "sha256": "528d114920c11321a05bd3b69b7413ab98d94cdf6c090ce41c68fce05836fd32"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/training/research_20261205_yolojoint_loss312_s44/source.zip": {
+        "bytes": 438517,
+        "sha256": "0e26107a3853ccf00e8236950d22f07ba8bce1d6a0b14ec4a42d03e67dfcecf0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/user_scope_stop_execution.json": {
+        "bytes": 2525,
+        "sha256": "cbc448b011e690256434a33b30faea0c54bb6dbf22ce18eb795cf89c97920c7e"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/weights_identity.json": {
+        "bytes": 2470,
+        "sha256": "dbaeb2b68092e38f2a81f6a79aab14b0e3a8e9cf620933673c13329b87ff93b4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/yolo_results/paired_final_epoch.pdf": {
+        "bytes": 18780,
+        "sha256": "0ed338446333b920abcc4ca21603a4e23ef0e479263363c7c9c4d2513efa541f"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/yolo_results/paired_final_epoch.png": {
+        "bytes": 128029,
+        "sha256": "b9068b21aa7b1675d320d3d58fa93f4b98fc2d1a0b603981b27608fa25ad7665"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/yolo_results/RESULTS.md": {
+        "bytes": 1122,
+        "sha256": "accf575e84f33cce7fb2ed31ae9494e5bcc4ad845e153714aaa83abe68943274"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/yolo_results/runs.csv": {
+        "bytes": 1588,
+        "sha256": "757835a76600919ca54bbc62360199ee21956d5a749370f07edaf5a29f2b366c"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/evidence/yolo_results/summary.json": {
+        "bytes": 17533,
+        "sha256": "4c15542c34aa866c9c468cbf0912893c69a4f6f5f8b26301d8d65355add5e0f6"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/PACKAGE_AUDIT.json": {
+        "bytes": 11047,
+        "sha256": "672f715db373a2e83dc70762c92ce88066a3d942954027bdbd6855ccfe386670"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/predictions/classification_predictions.json": {
+        "bytes": 6751,
+        "sha256": "cf520624db009e9d0ed0741932131e241d784f20ce3ed4da892563b8ddaea4b0"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/predictions/detection_predictions.json": {
+        "bytes": 93792,
+        "sha256": "1ebcf1cf3fef5051eb9feaa4875118d40652336c949c7b846b9101f725f968ad"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/predictions/export_manifest.json": {
+        "bytes": 3012,
+        "sha256": "f343fde84e2c5a0a3a407b8e7025dc03de835898f2a929d6149d806b302fee72"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/predictions/segmentation_predictions.json": {
+        "bytes": 428833,
+        "sha256": "5f6de9c80807b24c4f43b519bf5863a228572d1896a3a3561f9f8bd6db8db9af"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/weights/best_joint.pt": {
+        "bytes": 39922658,
+        "sha256": "ed3fa02de9ceda5fcea0fb46994263e33e530754b32b10d6dbe8afbac5887aa4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/weights/yolo11s_course_80ep.pt": {
+        "bytes": 19181146,
+        "sha256": "6cf862037ebce9c9c8f62dcfb1889c63d62590b1f680c9e34a20a032a73a2549"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/平台演示_最终共享模型_20261209.mp4": {
+        "bytes": 3112931,
+        "sha256": "f294bf344bf4ed96acb6f8c9a39f26cb31e93f11bcffb4687642506ea0a4b531"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/提交前必读.md": {
+        "bytes": 591,
+        "sha256": "2bbf9fac1be05962d48f927d6d8ba312fbb5e76b43808da8d51c433e60f29c08"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/本版先读.md": {
+        "bytes": 1493,
+        "sha256": "af69a324f88cea3cc507a70bd6dd00e72176d11262b27e9473fcbc24f261355b"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/汇报_共享多任务视觉_20261209.pdf": {
+        "bytes": 1935000,
+        "sha256": "0f4784fcf3ae84a7b2d7bda6ac8f63de4e12a47f648fe2d113abebc13f6eafaf"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/汇报_共享多任务视觉_20261209.pptx": {
+        "bytes": 6739181,
+        "sha256": "a2bd6ae965abe051a63edd6f2be1e42a39ce62e5ec4adfd8fb6ebfafaf2fefbe"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/源码.zip": {
+        "bytes": 383414,
+        "sha256": "c53706ae114bab57cc01e7310b20294f0f301d9a07013881ee69caf7de643c81"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/答辩讲稿_20页.md": {
+        "bytes": 10865,
+        "sha256": "60ba5fa4d1a9e87ab4f2a0e34d90cfc26c1b2863cd48c5c3c0b0f852d60385b4"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/项目设计报告_资料待确认.docx": {
+        "bytes": 11896861,
+        "sha256": "3d4bbbee31745888aa5d07356f1dc7864c8d64b7b54868623beaf26f1cb48e76"
+      },
+      "资料待确认_多任务视觉_补齐演示与PPT_20261209/项目设计报告_资料待确认.pdf": {
+        "bytes": 2133209,
+        "sha256": "4b9174565eda5a83078ad321110294a9155b4150b5507b40a16507b3c118a42c"
+      },
+      "20261210会议论文式汇报补充/CONFERENCE_AUDIT.json": {
+        "bytes": 2641,
+        "sha256": "bac4ba51353ea88fc5794e5a992d1502e42ecb20f0af4c5c02e6e03ab22bdbb7"
+      },
+      "20261210会议论文式汇报补充/会议论文式汇报_共享多任务视觉_38页_20261210.pdf": {
+        "bytes": 2735498,
+        "sha256": "bcdf9dc76f63824d461ea4cccc3eba4a2ec1e1af26dede83dd42e69e77a8faf4"
+      },
+      "20261210会议论文式汇报补充/会议论文式汇报_共享多任务视觉_38页_20261210.pptx": {
+        "bytes": 15638122,
+        "sha256": "bf0c00dbfb84a3ea80ec74adcff0c30a7398a5e7a777ad46befa5a9df8f8ce17"
+      },
+      "20261210会议论文式汇报补充/使用说明.md": {
+        "bytes": 5628,
+        "sha256": "66853f1b3e506f76738b877add8fce4a1b5f433e2e047ba5cd0969aae3873f45"
+      },
+      "20261210会议论文式汇报补充/参考文献与图源.md": {
+        "bytes": 2527,
+        "sha256": "321c04d83a43694b2098eec1527dd5457b307573fd0b7c1d308ce03e45876c75"
+      },
+      "20261210会议论文式汇报补充/平台真实演示_冻结模型_20261209.mp4": {
+        "bytes": 3112931,
+        "sha256": "f294bf344bf4ed96acb6f8c9a39f26cb31e93f11bcffb4687642506ea0a4b531"
+      },
+      "20261210会议论文式汇报补充/答辩讲稿_38页.md": {
+        "bytes": 13698,
+        "sha256": "4d60b49737b598752adfa4cbd3dec8ea17dbd42531a6ea88118db7cd60e12ca3"
+      },
+      "20261210会议论文式汇报补充/科研图与PPT制作源文件_20261210.zip": {
+        "bytes": 26530208,
+        "sha256": "18339b17af2bef8b47b15535a374ee7321324fcd3454ed6979491d60303fbfd6"
+      }
+    },
+    "all_members_crc_and_sha256": "PASS"
+  },
+  "previous_combined_sha256_unchanged": "d109d363bf64f6a2b184c397d6193a7e75a8d9b765fd2f06d6f5ff89492ce917",
+  "model_sha256_unchanged": "ed3fa02de9ceda5fcea0fb46994263e33e530754b32b10d6dbe8afbac5887aa4",
+  "no_training_or_new_inference": true
+}

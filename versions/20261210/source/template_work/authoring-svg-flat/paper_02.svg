@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="shape-23554" data-pptx-object="picture" data-pptx-frame="0 0 335 82.33" data-pptx-source-ref="slide:23554">
+<image data-pptx-object="picture" data-pptx-frame="0 0 335 82.33" href="../images/image2.png" x="0" y="0" width="335" height="82.33" preserveAspectRatio="none" />
+</g>
+<g id="shape-15" data-pptx-object="shape" data-pptx-frame="318.5 -0.5 961.5 82.83" data-pptx-prst="rect" data-pptx-source-ref="slide:15" data-pptx-semantic-object="shape">
+<path d="M 318.5 -0.5 L 1280 -0.5 L 1280 82.33 L 318.5 82.33 Z" fill="#8C0A41" stroke="none" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="0 617.93 1280 102.07" data-pptx-prst="rect" data-pptx-source-ref="slide:10" data-pptx-semantic-object="shape">
+<path d="M 0 617.93 L 1280 617.93 L 1280 720 L 0 720 Z" fill="#8C0A41" stroke="none" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-16" data-pptx-object="shape" data-pptx-frame="904 667.33 288 38.33" data-ph-type="sldNum" data-pptx-placeholder-index="12" data-pptx-placeholder-size="quarter" data-pptx-prst="rect" data-pptx-source-ref="slide:16" data-pptx-semantic-object="shape">
+<path d="M 904 667.33 L 1192 667.33 L 1192 705.67 L 904 705.67 Z" fill="none" data-ph-type="sldNum" data-pptx-placeholder-index="12" data-pptx-placeholder-size="quarter" data-pptx-part="geometry" />
+
+
+<text x="1182.4" y="692.53" text-anchor="end" xml:space="preserve" font-size="24" fill="#FFFFFF">2</text>
+</g>
+<g id="shape-14" data-pptx-object="picture" data-pptx-frame="987.83 4.85 252 72.67" data-pptx-source-ref="slide:14">
+<svg data-pptx-object="picture" data-pptx-frame="987.83 4.85 252 72.67" x="987.83" y="4.85" width="252" height="72.67" viewBox="0.66867 0.177 0.28001 0.12538" preserveAspectRatio="none" overflow="hidden"><image href="../images/image3.png" x="0" y="0" width="1" height="1" preserveAspectRatio="none" /></svg>
+</g><g id="paper-header" data-pptx-bounds="48 94 1184 88"><text x="48" y="129" font-size="31" fill="#8C0A41" font-weight="bold" text-anchor="start">研究问题：同一幅图像，需要三个粒度的答案</text><text x="49" y="166" font-size="21" fill="#5B6772" font-weight="normal" text-anchor="start">同时回答“有什么、在哪里、像素属于什么类别”。</text></g><g id="paper-footer" data-pptx-bounds="48 636 1090 63"><text x="48" y="659" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start">01 / 问题与数据</text><text x="48" y="687" font-size="16" fill="#FFFFFF" font-weight="normal" text-anchor="start">共享多任务遥感视觉  /  课程设计研究汇报  /  2026.12</text></g><g id="paper-exhibit" data-pptx-bounds="48 184 1184 382"><g><rect x="55" y="215" width="354" height="92" rx="8" fill="#F2F6F9" stroke="#527EAF" stroke-width="1.5" /><text x="232.0" y="246" font-size="23" fill="#527EAF" font-weight="bold" text-anchor="middle">图像级分类</text><text x="232.0" y="276" font-size="17" fill="#5B6772" font-weight="normal" text-anchor="middle">10 类独立概率</text></g><g><rect x="461" y="215" width="354" height="92" rx="8" fill="#F2F6F9" stroke="#42949E" stroke-width="1.5" /><text x="638.0" y="246" font-size="23" fill="#42949E" font-weight="bold" text-anchor="middle">实例级检测</text><text x="638.0" y="276" font-size="17" fill="#5B6772" font-weight="normal" text-anchor="middle">类别、置信度、边界框</text></g><g><rect x="867" y="215" width="354" height="92" rx="8" fill="#F2F6F9" stroke="#C79C60" stroke-width="1.5" /><text x="1044.0" y="246" font-size="23" fill="#C79C60" font-weight="bold" text-anchor="middle">像素级分割</text><text x="1044.0" y="276" font-size="17" fill="#5B6772" font-weight="normal" text-anchor="middle">背景 + 10 个前景类</text></g><image href="../images/c921f70efa_success_214_classification.png" x="74.17241379310346" y="327.0" width="459.6551724137931" height="214.99999999999997" preserveAspectRatio="xMidYMid meet" /><text x="606" y="368" font-size="25" fill="#243443" font-weight="normal" text-anchor="start">核心约束<tspan x="606" dy="48">共享同一个可训练编码器</tspan><tspan x="606" dy="48">三个任务损失共同更新参数</tspan><tspan x="606" dy="48">以完整三项验证成绩选择一组权重</tspan></text></g><g id="paper-caption" data-pptx-bounds="48 574 1184 35"><text x="49" y="597" font-size="16" fill="#5B6772" font-weight="normal" text-anchor="start">图像来自真实验证 ID 214 的已保存分类结果；三个任务均独立计分。</text></g></svg>

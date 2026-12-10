@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="shape-23554" data-pptx-object="picture" data-pptx-frame="0 0 335 82.33" data-pptx-source-ref="slide:23554">
+<image data-pptx-object="picture" data-pptx-frame="0 0 335 82.33" href="../images/image2.png" x="0" y="0" width="335" height="82.33" preserveAspectRatio="none" />
+</g>
+<g id="shape-15" data-pptx-object="shape" data-pptx-frame="318.5 -0.5 961.5 82.83" data-pptx-prst="rect" data-pptx-source-ref="slide:15" data-pptx-semantic-object="shape">
+<path d="M 318.5 -0.5 L 1280 -0.5 L 1280 82.33 L 318.5 82.33 Z" fill="#8C0A41" stroke="none" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="0 617.93 1280 102.07" data-pptx-prst="rect" data-pptx-source-ref="slide:10" data-pptx-semantic-object="shape">
+<path d="M 0 617.93 L 1280 617.93 L 1280 720 L 0 720 Z" fill="#8C0A41" stroke="none" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-16" data-pptx-object="shape" data-pptx-frame="904 667.33 288 38.33" data-ph-type="sldNum" data-pptx-placeholder-index="12" data-pptx-placeholder-size="quarter" data-pptx-prst="rect" data-pptx-source-ref="slide:16" data-pptx-semantic-object="shape">
+<path d="M 904 667.33 L 1192 667.33 L 1192 705.67 L 904 705.67 Z" fill="none" data-ph-type="sldNum" data-pptx-placeholder-index="12" data-pptx-placeholder-size="quarter" data-pptx-part="geometry" />
+
+
+<text x="1182.4" y="692.53" text-anchor="end" xml:space="preserve" font-size="24" fill="#FFFFFF">10</text>
+</g>
+<g id="shape-14" data-pptx-object="picture" data-pptx-frame="987.83 4.85 252 72.67" data-pptx-source-ref="slide:14">
+<svg data-pptx-object="picture" data-pptx-frame="987.83 4.85 252 72.67" x="987.83" y="4.85" width="252" height="72.67" viewBox="0.66867 0.177 0.28001 0.12538" preserveAspectRatio="none" overflow="hidden"><image href="../images/image3.png" x="0" y="0" width="1" height="1" preserveAspectRatio="none" /></svg>
+</g><g id="paper-header" data-pptx-bounds="48 94 1184 88"><text x="48" y="129" font-size="31" fill="#8C0A41" font-weight="bold" text-anchor="start">明确每个系数：训练权重与推理读出互不混用</text><text x="49" y="166" font-size="21" fill="#5B6772" font-weight="normal" text-anchor="start">最终配置 β=0.75，α=0，γ=1，δ=1，温度 T=1。</text></g><g id="paper-footer" data-pptx-bounds="48 636 1090 63"><text x="48" y="659" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="start">02 / 方法</text><text x="48" y="687" font-size="16" fill="#FFFFFF" font-weight="normal" text-anchor="start">共享多任务遥感视觉  /  课程设计研究汇报  /  2026.12</text></g><g id="paper-exhibit" data-pptx-bounds="48 184 1184 382"><text x="60" y="222" font-size="24" fill="#8C0A41" font-weight="bold" text-anchor="start">分类读出</text><text x="60" y="253" font-size="20" fill="#5B6772" font-weight="normal" text-anchor="start">p = sigmoid(0.25 zMIL + 0.75 maxspace zdet)</text><text x="60" y="305" font-size="24" fill="#8C0A41" font-weight="bold" text-anchor="start">分割读出</text><text x="60" y="336" font-size="20" fill="#5B6772" font-weight="normal" text-anchor="start">q = sigmoid(zMIL)；z′fg = zfg + log q；z′bg = zbg + 1</text><text x="60" y="388" font-size="24" fill="#8C0A41" font-weight="bold" text-anchor="start">输出恢复</text><text x="60" y="419" font-size="20" fill="#5B6772" font-weight="normal" text-anchor="start">在输入画布 argmax，再去除 letterbox 并恢复原图 mask。</text><text x="60" y="471" font-size="24" fill="#8C0A41" font-weight="bold" text-anchor="start">检测保持原评分</text><text x="60" y="502" font-size="20" fill="#5B6772" font-weight="normal" text-anchor="start">α=0：不使用图像分类概率给检测置信度再加权。</text></g><g id="paper-caption" data-pptx-bounds="48 574 1184 35"><text x="49" y="597" font-size="16" fill="#5B6772" font-weight="normal" text-anchor="start">精确实现以 src/yolo_postprocess.py 为准；没有向已冻结模型补做新搜索。</text></g></svg>

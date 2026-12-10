@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720" font-family="Microsoft YaHei, Arial, sans-serif"><rect x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+<g id="shape-17410" data-pptx-object="shape" data-pptx-frame="655.67 367.67 420.5 61.67" data-pptx-prst="rect" data-pptx-source-ref="slide:17410" data-pptx-semantic-object="shape">
+<path d="M 655.67 367.67 L 1076.17 367.67 L 1076.17 429.33 L 655.67 429.33 Z" fill="none" stroke="none" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-10" data-pptx-object="shape" data-pptx-frame="27.5 652.83 44.5 44.5" data-pptx-prst="rect" data-pptx-source-ref="slide:10" data-pptx-semantic-object="shape">
+<path d="M 27.5 652.83 L 72 652.83 L 72 697.33 L 27.5 697.33 Z" fill="#8C0A41" stroke="#808080" stroke-width="1" data-pptx-part="geometry" />
+
+
+</g>
+<g id="shape-7" data-pptx-object="connector" data-pptx-frame="27.5 696.67 1202.33 1.33" data-pptx-prst="line" data-pptx-source-ref="slide:7" data-pptx-semantic-object="shape">
+<path d="M 27.5 696.67 L 1229.83 698" stroke="#808080" stroke-width="1" fill="none" data-pptx-part="geometry" />
+
+</g>
+<g id="shape-17416" data-pptx-object="picture" data-pptx-frame="14.46 0 226.67 229.67" data-pptx-source-ref="slide:17416">
+<svg data-pptx-object="picture" data-pptx-frame="14.46 0 226.67 229.67" x="14.46" y="0" width="226.67" height="229.67" viewBox="0.29861 0.16312 0.35235 0.51847" preserveAspectRatio="none" overflow="hidden"><image href="../images/image1.png" x="0" y="0" width="1" height="1" preserveAspectRatio="none" /></svg>
+</g>
+<g id="shape-3" data-pptx-object="shape" data-pptx-frame="904 667.33 288 38.33" data-ph-type="sldNum" data-pptx-placeholder-index="12" data-pptx-placeholder-size="quarter" data-pptx-prst="rect" data-pptx-source-ref="slide:3" data-pptx-semantic-object="shape">
+<path d="M 904 667.33 L 1192 667.33 L 1192 705.67 L 904 705.67 Z" fill="none" data-ph-type="sldNum" data-pptx-placeholder-index="12" data-pptx-placeholder-size="quarter" data-pptx-part="geometry" />
+
+
+<text x="1182.4" y="692.53" text-anchor="end" xml:space="preserve" font-size="24" fill="#000000">1</text>
+</g><g id="cover-title" data-pptx-bounds="285 90 930 210"><text x="290" y="133" font-size="17" fill="#8C0A41" font-weight="bold" text-anchor="start">COMPUTER VISION  ·  RESEARCH PRESENTATION</text><text x="285" y="204" font-size="43" fill="#8C0A41" font-weight="bold" text-anchor="start">共享多任务遥感视觉<tspan x="285" dy="54">从联合训练到可信验证</tspan></text></g><g id="cover-abstract" data-pptx-bounds="80 332 1120 264"><text x="80" y="362" font-size="24" fill="#243443" font-weight="bold" text-anchor="start">一个可训练骨干  /  分类、检测、语义分割  /  同一冻结权重</text><text x="82" y="444" font-size="46" fill="#527EAF" font-weight="bold" text-anchor="start">1.000000</text><text x="84" y="483" font-size="21" fill="#5B6772" font-weight="normal" text-anchor="start">分类 Macro-mAP</text><text x="475" y="444" font-size="46" fill="#42949E" font-weight="bold" text-anchor="start">0.968044</text><text x="477" y="483" font-size="21" fill="#5B6772" font-weight="normal" text-anchor="start">检测 mAP@0.5</text><text x="863" y="444" font-size="46" fill="#8C0A41" font-weight="bold" text-anchor="start">0.789336</text><text x="865" y="483" font-size="21" fill="#5B6772" font-weight="normal" text-anchor="start">前景 mIoU</text><text x="82" y="539" font-size="21" fill="#243443" font-weight="normal" text-anchor="start">固定 117 图验证集  ·  25 个完整新 run  ·  65 图规范预测与官方格式检查</text><text x="82" y="578" font-size="18" fill="#5B6772" font-weight="normal" text-anchor="start">组号、成员及指导教师：待确认</text></g></svg>

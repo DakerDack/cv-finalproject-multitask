@@ -1,0 +1,35 @@
+[
+  {
+    "repo": "Haojae/scipilot-figure-skill",
+    "ref": "43098ddb9e6a6d142218540c114f9ed38922fc42",
+    "branch": "main",
+    "skill_paths": [
+      "SKILL.md"
+    ]
+  },
+  {
+    "repo": "jing1312/nature-figure-skill",
+    "ref": "cb233215d6d9dbb25956c27c19b86377c1e9353e",
+    "branch": "main",
+    "skill_paths": [
+      "skills/nature-academic-search/SKILL.md",
+      "skills/nature-citation/SKILL.md",
+      "skills/nature-data/SKILL.md",
+      "skills/nature-figure/SKILL.md",
+      "skills/nature-paper2ppt/SKILL.md",
+      "skills/nature-polishing/SKILL.md",
+      "skills/nature-reader/SKILL.md",
+      "skills/nature-response/SKILL.md",
+      "skills/nature-writing/SKILL.md"
+    ]
+  },
+  {
+    "repo": "wuyoscar/GPT-Image2-Skill",
+    "ref": "8a1e114104a5c0eb4cdccaad21d90ba7819379a5",
+    "branch": "main",
+    "skill_paths": [
+      "skills/get-prompt-from-image/SKILL.md",
+      "skills/gpt-image/SKILL.md"
+    ]
+  }
+]
