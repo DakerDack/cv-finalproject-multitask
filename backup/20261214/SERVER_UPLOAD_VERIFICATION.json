@@ -1,0 +1,582 @@
+{
+  "status": "PASS_ALL_SERVER_SHA256_AND_SIZES",
+  "verified_at": "2026-12-14T23:36:44.188470+08:00",
+  "release_url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/complete-backup-20261214",
+  "manifest_sha256": "ba632024a58b820567219efbb7c6ccd08dc3578cc442f5879ec13d5405d873d3",
+  "file_paths": 45279,
+  "objects": 23266,
+  "verified_payload_assets": 71,
+  "assets": [
+    {
+      "id": 879937192,
+      "name": "project_objects_001.zip",
+      "bytes": 367676325,
+      "sha256": "5f644866f58b2783159becacab191e9206e22ee12fb5cf115ace589e9d0bbdb3",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_001.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879937425,
+      "name": "project_objects_004.zip",
+      "bytes": 402227693,
+      "sha256": "e37a038255987084335f76f88476b8f589bd3257b2f89540f32bdc6822b6d48b",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_004.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879937203,
+      "name": "project_objects_003.zip",
+      "bytes": 371508598,
+      "sha256": "3d2b8a9c93c8bcaf7b1dabf54c69ee6a56d5a6b17db2d10497825223bac804f8",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_003.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879937292,
+      "name": "project_objects_002.zip",
+      "bytes": 403688680,
+      "sha256": "b6903f85b709096e231058c804b5a6fdca12d3bcc0e47a7dd09319c96f405fd6",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_002.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879961077,
+      "name": "project_objects_006.zip",
+      "bytes": 326824319,
+      "sha256": "4fbbbe7e1b3bea490019b1d95d34a0b15de58f1c9828f80bbd77c5ebbed497b1",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_006.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879961487,
+      "name": "project_objects_007.zip",
+      "bytes": 320624240,
+      "sha256": "77f4b902306f757fb1b765ecbe38a59a927fa06e2e0524942033dd00aabb5ff4",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_007.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879962800,
+      "name": "project_objects_008.zip",
+      "bytes": 377867665,
+      "sha256": "ca8572bb079052f9d4d3af7efa27b77538a36505536eec7a1724438c7bffa202",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_008.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879959683,
+      "name": "project_objects_005.zip",
+      "bytes": 418837516,
+      "sha256": "2f524ff15f168f68288a3303d72d9f3df4173e217e506928967466cc383ddf2b",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_005.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879983773,
+      "name": "project_objects_009.zip",
+      "bytes": 357909893,
+      "sha256": "8cb39176e929d5ad44f521c68e389e8174f325f15e330240d6f70ae69ae24e98",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_009.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879989440,
+      "name": "project_objects_011.zip",
+      "bytes": 439375554,
+      "sha256": "2d17865e1c672fb5708d26ca152d4a264fc42bf65201bafcef374df743b68bc3",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_011.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879984812,
+      "name": "project_objects_010.zip",
+      "bytes": 429662550,
+      "sha256": "42f87397315f9eb04822e7a9507ad75c3b42628c510ffbc5ff2a00a51f90bba2",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_010.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879991064,
+      "name": "project_objects_012.zip",
+      "bytes": 412988752,
+      "sha256": "0a61e15e2abb6495096167a69253565a344fab0e500f13e6b698672a3d2500fa",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_012.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880008910,
+      "name": "project_objects_013.zip",
+      "bytes": 367171253,
+      "sha256": "28f59fd9dc0fb017f47fa97f1eb62232ab9effa118f35cf3e77bff5dc3173706",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_013.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880019092,
+      "name": "project_objects_015.zip",
+      "bytes": 329540899,
+      "sha256": "13de94fcff2e24fe23959e5616e2f629db66857a1229da93f1ceaca9674c0701",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_015.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880020860,
+      "name": "project_objects_016.zip",
+      "bytes": 354028545,
+      "sha256": "dbb1834dc2cefcba26ec42d336bcc353c102cf7269ff8782fd7d6589470e7f07",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_016.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880019333,
+      "name": "project_objects_014.zip",
+      "bytes": 444113026,
+      "sha256": "74c9f01dcb366703a509e0470d0ff6309524bc97e147f5822953e868e4eb8f21",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_014.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880039864,
+      "name": "project_objects_018.zip",
+      "bytes": 278554926,
+      "sha256": "d0ddc76017bc7d9b01eed25d87d6be7a68ce69f4f613519c7778bf2683a3e4b4",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_018.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880032981,
+      "name": "project_objects_017.zip",
+      "bytes": 450720087,
+      "sha256": "9956d18105850d27b3e85d231f0d3b04b778de152763857af1d334cbd2c176e0",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_017.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880043930,
+      "name": "project_objects_019.zip",
+      "bytes": 372094370,
+      "sha256": "6617bd57f7a71d2d1216ba777b7b31bd3a73019ec7d86ba73b4f0fc399391454",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_019.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880047140,
+      "name": "project_objects_020.zip",
+      "bytes": 422448111,
+      "sha256": "c1fa7edda5bffaea3ffa668b6f9d63ddac9e9fbe1a54423425e714cead607565",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_020.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880059308,
+      "name": "project_objects_021.zip",
+      "bytes": 459245508,
+      "sha256": "167c728ead8f38cf84f1ea4eaa068afc3c744a47df5db884ce6ceb25ccecd448",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_021.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880069286,
+      "name": "project_objects_023.zip",
+      "bytes": 422881567,
+      "sha256": "bd1cd2f52d5fa9637f32d1e504fc1cff8640c31a19e42a94a8daaae26b776bd3",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_023.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880076038,
+      "name": "project_objects_024.zip",
+      "bytes": 396870414,
+      "sha256": "ba90fa1ef1fbc3f6475cb07cdf1a86f85f246fe1fd8ee713af1f59d541deb4d2",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_024.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880088648,
+      "name": "project_objects_025.zip",
+      "bytes": 417737197,
+      "sha256": "b3620cbc646ea2c7e97a3c8aca613d39cd0cc16933f1fc37dd762b69c0074348",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_025.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880097293,
+      "name": "project_objects_026.zip",
+      "bytes": 429406057,
+      "sha256": "8407a5469fa5457ded900fa50b19f3ab8f88327deb243e4cfebd534e46a3a8e8",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_026.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880103805,
+      "name": "project_objects_027.zip",
+      "bytes": 400666694,
+      "sha256": "741b4064f0e084b0dab61c00ff4a155d40cf63fda8995a01aab3bb9bab76829a",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_027.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880104174,
+      "name": "project_objects_028.zip",
+      "bytes": 418853088,
+      "sha256": "ff5f166bae80ec6b885524267e05a61e5714a7445401bb332158a8a7e34eb04f",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_028.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880119406,
+      "name": "project_objects_029.zip",
+      "bytes": 427636630,
+      "sha256": "6b276d849bc297506ead7a06c63e45dcd5a6de5846b6a7f023d4825b95a434d6",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_029.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880126274,
+      "name": "project_objects_030.zip",
+      "bytes": 454219883,
+      "sha256": "dbd2e2b093603c2e39b3cb6e07d39f1c8ee985eb8bea437911434151c41b737d",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_030.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880129313,
+      "name": "project_objects_031.zip",
+      "bytes": 411418597,
+      "sha256": "ea3d8c95e953fe4d43f24b73fd60f1583c57f2da83219f6eb96b96800b472630",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_031.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880129813,
+      "name": "project_objects_032.zip",
+      "bytes": 413731001,
+      "sha256": "bbf8ee237fc0d8f86ee060d23e8298bf47b0c84f63689b9917215a6963aea375",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_032.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880146738,
+      "name": "project_objects_033.zip",
+      "bytes": 453984084,
+      "sha256": "fa28e6d15f30ecf53a735693e454b9bce60c6a997a9ac10adb052811a0e6f08c",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_033.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880157033,
+      "name": "project_objects_035.zip",
+      "bytes": 439282786,
+      "sha256": "ed20be8f5dfce87423feb2501958be72eb210948e02ea0b798e4daaa7d04fc49",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_035.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880157224,
+      "name": "project_objects_034.zip",
+      "bytes": 452548917,
+      "sha256": "80f7848ac11c5fcb6f9b0ed695acd0c804d07b8aa548f48f04bf450290177959",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_034.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880160636,
+      "name": "project_objects_036.zip",
+      "bytes": 446509998,
+      "sha256": "62e13f1d4bf59b950c9fe11a51b8a3605c91b2686fe41f029254e17fb4a399b9",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_036.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880178005,
+      "name": "project_objects_037.zip",
+      "bytes": 445128244,
+      "sha256": "056940fba7f5aee0568f63e6c0b1d27f75bd9087485db47e32e8175aaaf5adb9",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_037.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880186925,
+      "name": "project_objects_038.zip",
+      "bytes": 377387150,
+      "sha256": "44900e8ae5f9182697c8857fffacd409bd4816e24e8b9b8437b3968eb4c57df2",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_038.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880193374,
+      "name": "project_objects_040.zip",
+      "bytes": 384536720,
+      "sha256": "5ebfa33d58f44c65fcd2fb764f7db39b93f65651d9e90e737f4bda4e0a8457a8",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_040.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880192158,
+      "name": "project_objects_039.zip",
+      "bytes": 434059830,
+      "sha256": "21e8184890eb1e6767d54bbd5a24466b372ab7028276fe2956e7728e0b83a17c",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_039.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880214087,
+      "name": "project_objects_042.zip",
+      "bytes": 194442753,
+      "sha256": "2cc2cf02fdc86a0634ed541698f56b2676fb668406cf4f5018c045f35f8213e8",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_042.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880209689,
+      "name": "project_objects_041.zip",
+      "bytes": 340379988,
+      "sha256": "24c9f98977bf725e4e07cc855484cfa4ea88b9eb15bfa30857486268cb691783",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_041.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880220411,
+      "name": "project_objects_043.zip",
+      "bytes": 392094982,
+      "sha256": "cbd898efba4faa0f60dc1cec9255dfa5c5336f51bd77e9001f131417491c1837",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_043.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 880115133,
+      "name": "project_objects_022.zip",
+      "bytes": 445068677,
+      "sha256": "e8cf832290807b8774acb8be0dfac232ef751cecc3fc4b3ef4864b9775b46426",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/project_objects_022.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 820382477,
+      "name": "best_joint.pt",
+      "bytes": 48700495,
+      "sha256": "b42575ca1cd0bb52c70ff9d40c1a74160b0646f49355972d5f3f09f141069245",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/handoff-20261202/best_joint.pt",
+      "tag": "handoff-20261202"
+    },
+    {
+      "id": 836443842,
+      "name": "best_joint_20261205.pt",
+      "bytes": 39922658,
+      "sha256": "ed3fa02de9ceda5fcea0fb46994263e33e530754b32b10d6dbe8afbac5887aa4",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/final-20261205/best_joint_20261205.pt",
+      "tag": "final-20261205"
+    },
+    {
+      "id": 836445855,
+      "name": "yolo11s_course_80ep.pt",
+      "bytes": 19181146,
+      "sha256": "6cf862037ebce9c9c8f62dcfb1889c63d62590b1f680c9e34a20a032a73a2549",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/final-20261205/yolo11s_course_80ep.pt",
+      "tag": "final-20261205"
+    },
+    {
+      "id": 860304812,
+      "name": "CONFERENCE_AUDIT.json",
+      "bytes": 2641,
+      "sha256": "bac4ba51353ea88fc5794e5a992d1502e42ecb20f0af4c5c02e6e03ab22bdbb7",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/conference-20261210/CONFERENCE_AUDIT.json",
+      "tag": "conference-20261210"
+    },
+    {
+      "id": 860304716,
+      "name": "DELIVERY_CONFERENCE_RECEIPT.json",
+      "bytes": 177246,
+      "sha256": "9656b08ea3ec341bc139e2306d555b41fa3f318bc35cd59fe9d6db63a0293504",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/conference-20261210/DELIVERY_CONFERENCE_RECEIPT.json",
+      "tag": "conference-20261210"
+    },
+    {
+      "id": 860286529,
+      "name": "presentation_conference_20261210.pptx",
+      "bytes": 15638122,
+      "sha256": "bf0c00dbfb84a3ea80ec74adcff0c30a7398a5e7a777ad46befa5a9df8f8ce17",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/conference-20261210/presentation_conference_20261210.pptx",
+      "tag": "conference-20261210"
+    },
+    {
+      "id": 860292968,
+      "name": "CV_FinalDelivery_20261210.zip",
+      "bytes": 186751382,
+      "sha256": "b7ccdee838c9875f18c02e547727f83d5f68a61a55cebb548527f2cf2036620b",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/conference-20261210/CV_FinalDelivery_20261210.zip",
+      "tag": "conference-20261210"
+    },
+    {
+      "id": 860287398,
+      "name": "presentation_conference_20261210.pdf",
+      "bytes": 2735498,
+      "sha256": "bcdf9dc76f63824d461ea4cccc3eba4a2ec1e1af26dede83dd42e69e77a8faf4",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/conference-20261210/presentation_conference_20261210.pdf",
+      "tag": "conference-20261210"
+    },
+    {
+      "id": 860289072,
+      "name": "presentation_bundle_20261210.zip",
+      "bytes": 46502252,
+      "sha256": "c4268e7647653e6e5ce2e9d5c61d9abc2eb52f17a6628eb44fa9c97688098a6a",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/conference-20261210/presentation_bundle_20261210.zip",
+      "tag": "conference-20261210"
+    },
+    {
+      "id": 853696397,
+      "name": "actual_platform_demo_20261209.mp4",
+      "bytes": 3112931,
+      "sha256": "f294bf344bf4ed96acb6f8c9a39f26cb31e93f11bcffb4687642506ea0a4b531",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/supplement-20261209/actual_platform_demo_20261209.mp4",
+      "tag": "supplement-20261209"
+    },
+    {
+      "id": 860287609,
+      "name": "scientific_figures_and_sources_20261210.zip",
+      "bytes": 26530208,
+      "sha256": "18339b17af2bef8b47b15535a374ee7321324fcd3454ed6979491d60303fbfd6",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/conference-20261210/scientific_figures_and_sources_20261210.zip",
+      "tag": "conference-20261210"
+    },
+    {
+      "id": 879934859,
+      "name": "FINAL_REPRODUCTION_AUDIT.json",
+      "bytes": 11671,
+      "sha256": "36d612da719862fc2453669e2f3017072d1ed32de2b46b8cff20480051b5bee2",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/FINAL_REPRODUCTION_AUDIT.json",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879916031,
+      "name": "CV_FinalDelivery_group05_20261214.zip",
+      "bytes": 100100674,
+      "sha256": "5cafa5fc242a24a13e93fa67c75966a5af376288f468df6bc4a54180a4d83da1",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/CV_FinalDelivery_group05_20261214.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879934748,
+      "name": "source_group05_20261214.zip",
+      "bytes": 91995,
+      "sha256": "572bb564b23a47d19c0fb497c0129d69a6e5e094005650686369f976a590261f",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/source_group05_20261214.zip",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879922900,
+      "name": "report_group05_20261214.docx",
+      "bytes": 13852599,
+      "sha256": "7e1ed406da567ceb0e50f850126a18e6f639384537433dbb67efcea955d45cdd",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/report_group05_20261214.docx",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 879923978,
+      "name": "report_group05_20261214.pdf",
+      "bytes": 2528494,
+      "sha256": "c2825554f9689e879252325eea2e42d3ec01dde5313711066eaf614395788a93",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/report_group05_20261214.pdf",
+      "tag": "complete-backup-20261214"
+    },
+    {
+      "id": 836447866,
+      "name": "DELIVERY_VERIFICATION.json",
+      "bytes": 1021,
+      "sha256": "937a0a5c183ba76d3982050e0de2c1501cb525c8be078db82e2efa3a08bf4e0f",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/final-20261205/DELIVERY_VERIFICATION.json",
+      "tag": "final-20261205"
+    },
+    {
+      "id": 836447702,
+      "name": "report_20261205.pdf",
+      "bytes": 2133209,
+      "sha256": "4b9174565eda5a83078ad321110294a9155b4150b5507b40a16507b3c118a42c",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/final-20261205/report_20261205.pdf",
+      "tag": "final-20261205"
+    },
+    {
+      "id": 836440074,
+      "name": "CV_FinalProject_final_20261205.zip",
+      "bytes": 97336444,
+      "sha256": "b2043d323a065560bb73cf6d464c8db2cac8d4ed8c2e164e1652b9a3dc460f3e",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/final-20261205/CV_FinalProject_final_20261205.zip",
+      "tag": "final-20261205"
+    },
+    {
+      "id": 836443706,
+      "name": "source_20261205.zip",
+      "bytes": 383414,
+      "sha256": "c53706ae114bab57cc01e7310b20294f0f301d9a07013881ee69caf7de643c81",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/final-20261205/source_20261205.zip",
+      "tag": "final-20261205"
+    },
+    {
+      "id": 836446997,
+      "name": "report_20261205.docx",
+      "bytes": 11896861,
+      "sha256": "3d4bbbee31745888aa5d07356f1dc7864c8d64b7b54868623beaf26f1cb48e76",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/final-20261205/report_20261205.docx",
+      "tag": "final-20261205"
+    },
+    {
+      "id": 853696560,
+      "name": "DELIVERY_SUPPLEMENT_RECEIPT.json",
+      "bytes": 1523,
+      "sha256": "36b1242c0f11838d6bad83c19cae309fb2ef2ffe99718905ea9cc6aee2282e56",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/supplement-20261209/DELIVERY_SUPPLEMENT_RECEIPT.json",
+      "tag": "supplement-20261209"
+    },
+    {
+      "id": 853694111,
+      "name": "PPT_demo_supplement_20261209.zip",
+      "bytes": 31250783,
+      "sha256": "f94a463c4e1cfa1a55be72e990d5a9be5d0ad5a8b53af88a6de0a4c7739f93ed",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/supplement-20261209/PPT_demo_supplement_20261209.zip",
+      "tag": "supplement-20261209"
+    },
+    {
+      "id": 853687231,
+      "name": "CV_final_with_PPT_demo_20261209.zip",
+      "bytes": 140249024,
+      "sha256": "d109d363bf64f6a2b184c397d6193a7e75a8d9b765fd2f06d6f5ff89492ce917",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/supplement-20261209/CV_final_with_PPT_demo_20261209.zip",
+      "tag": "supplement-20261209"
+    },
+    {
+      "id": 853695907,
+      "name": "presentation_20261209.pptx",
+      "bytes": 6739181,
+      "sha256": "a2bd6ae965abe051a63edd6f2be1e42a39ce62e5ec4adfd8fb6ebfafaf2fefbe",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/supplement-20261209/presentation_20261209.pptx",
+      "tag": "supplement-20261209"
+    },
+    {
+      "id": 853696282,
+      "name": "presentation_20261209.pdf",
+      "bytes": 1935000,
+      "sha256": "0f4784fcf3ae84a7b2d7bda6ac8f63de4e12a47f648fe2d113abebc13f6eafaf",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/supplement-20261209/presentation_20261209.pdf",
+      "tag": "supplement-20261209"
+    },
+    {
+      "id": 820405696,
+      "name": "CV_FinalProject_complete_handoff_20261202.zip",
+      "bytes": 1559848521,
+      "sha256": "351271a090a3c4065037b126ab8e2d88a2e6567ae61f3f2434d6a9116c08b698",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/handoff-20261202/CV_FinalProject_complete_handoff_20261202.zip",
+      "tag": "handoff-20261202"
+    },
+    {
+      "id": 820382992,
+      "name": "best_joint_512.pt",
+      "bytes": 48701519,
+      "sha256": "0efb57b826c2140d4673a34e707aff3de43e14109f54918060b20bc73a0edb54",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/handoff-20261202/best_joint_512.pt",
+      "tag": "handoff-20261202"
+    }
+  ],
+  "asset_payloads_downloaded_by_this_check": false,
+  "verification_scope": "GitHub-computed full-asset SHA256 and byte size, uploaded state, public release metadata",
+  "full_download_recovery_checks": "Cancelled by explicit user instruction; not claimed complete"
+}

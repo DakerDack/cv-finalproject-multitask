@@ -1,0 +1,11 @@
+[
+  "delivery/final_20261214_v2/第5组期末大作业_多任务计算机视觉智能分析平台.zip",
+  "artifacts/final_model_20261205_v2/best_joint.pt",
+  "src/yolo_joint.py",
+  "tests/test_delivery_paths.py",
+  "outputs/research_20261205_yolojoint_loss312_s44/best_joint.pt",
+  "data/train/images/052.jpg",
+  "outputs/research_20261205_loss311_s43/last_joint.pt",
+  "research/20261205/bn_recalibration_pilot/evaluation/gt_masks/182.npz",
+  "handoff/FINAL_PUBLICATION_PLAN_20261205.json"
+]

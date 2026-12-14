@@ -1,0 +1,43 @@
+{
+  "status": "PASS_AUDITS_UPLOADED_SERVER_SHA256_VERIFIED",
+  "assets": {
+    "backup_tools_and_audit_20261214.zip": {
+      "kind": "raw",
+      "asset_id": 880411642,
+      "name": "backup_tools_and_audit_20261214.zip",
+      "tag": "complete-backup-20261214",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/backup_tools_and_audit_20261214.zip",
+      "bytes": 11125439,
+      "sha256": "860b5c0372f9ca8a14ab52afbbf9a576d8af97a023392289be1b31f8e8e1e2e8"
+    },
+    "CLOUD_BACKUP_FINAL_AUDIT.json": {
+      "kind": "raw",
+      "asset_id": 880412607,
+      "name": "CLOUD_BACKUP_FINAL_AUDIT.json",
+      "tag": "complete-backup-20261214",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/CLOUD_BACKUP_FINAL_AUDIT.json",
+      "bytes": 1812,
+      "sha256": "a3791979b24a39d54c2f659f4de122dc8b62e75243a74c48fa34c4647e9624b9"
+    },
+    "SERVER_UPLOAD_VERIFICATION.json": {
+      "kind": "raw",
+      "asset_id": 880412757,
+      "name": "SERVER_UPLOAD_VERIFICATION.json",
+      "tag": "complete-backup-20261214",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/SERVER_UPLOAD_VERIFICATION.json",
+      "bytes": 27101,
+      "sha256": "94bc7be017d39587a3d9d3ce614f59bb7af658cc6608b1bf35a1c42983e55b52"
+    },
+    "course_data_and_checkers.zip": {
+      "kind": "raw",
+      "asset_id": 880259451,
+      "name": "course_data_and_checkers.zip",
+      "tag": "complete-backup-20261214",
+      "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/course_data_and_checkers.zip",
+      "bytes": 63678795,
+      "sha256": "5797faab6787a2be5edc5490afc1c2e52a4d3dbcd237a445a465af87e1dd1ff3"
+    }
+  },
+  "asset_payload_downloads": false,
+  "release_url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/complete-backup-20261214"
+}

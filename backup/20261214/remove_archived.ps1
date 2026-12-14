@@ -2,9 +2,9 @@ $ErrorActionPreference = 'Stop'
 $taskRoot = (Resolve-Path -LiteralPath 'D:\CV_FinalProject').Path.TrimEnd('\')
 $backupRoot = Join-Path $taskRoot 'delivery\cloud_backup_20261214'
 $plan = Get-Content -LiteralPath (Join-Path $backupRoot 'archive_cleanup_plan.json') -Raw | ConvertFrom-Json
-if ($plan.status -ne 'PASS_COMPLETE_REMOTE_BACKUP_AND_UNCHANGED_LOCAL_SOURCES') { throw 'Pre-delete verification did not pass.' }
-$verification = Get-Content -LiteralPath (Join-Path $backupRoot 'full_download_verification\RESTORE_VERIFICATION.json') -Raw | ConvertFrom-Json
-if ($verification.status -ne 'PASS_ANONYMOUS_FULL_PAYLOAD_VERIFICATION') { throw 'Full anonymous remote verification missing.' }
+if ($plan.status -ne 'PASS_SERVER_BACKUP_AND_UNCHANGED_LOCAL_SOURCES') { throw 'Pre-delete verification did not pass.' }
+$verification = Get-Content -LiteralPath (Join-Path $backupRoot 'SERVER_UPLOAD_VERIFICATION.json') -Raw | ConvertFrom-Json
+if ($verification.status -ne 'PASS_ALL_SERVER_SHA256_AND_SIZES') { throw 'Server checksum verification missing.' }
 $manifestHash = (Get-FileHash -LiteralPath (Join-Path $backupRoot 'backup_manifest.json') -Algorithm SHA256).Hash.ToLowerInvariant()
 if ($manifestHash -ne $plan.manifest_sha256 -or $manifestHash -ne $verification.manifest_sha256) { throw 'Manifest hash differs.' }
 $beforeFree = (Get-PSDrive -Name D).Free

@@ -1,0 +1,42 @@
+{
+  "status": "PASS_ANONYMOUS_RESTORE",
+  "anonymous": true,
+  "selected_files": 4,
+  "selected_logical_bytes": 19335,
+  "manifest_sha256": "e27f47be7fdfda81285219f62af9b8c04e91c1312d3b996372aaeb81c64d9a29",
+  "selection_sha256": "cfb22fb43bf8829d7df8dabdde93cb4d25c025534cb2b8aef1e93cd17367a0ec",
+  "verified_assets": [
+    {
+      "name": "fixture_2",
+      "asset_id": 2,
+      "sha256": "fae8e9c68f6ffcadc555c94a1d64069534959e38a79398f24bc17a1319a8b1bf",
+      "bytes": 11483,
+      "objects": 1
+    },
+    {
+      "name": "fixture_3",
+      "asset_id": 3,
+      "sha256": "aa8e90dce0cf9915829813514e7d3e1522b5a2ecc4f2131838db5a6384735019",
+      "bytes": 1510,
+      "objects": 1
+    },
+    {
+      "name": "fixture_1",
+      "asset_id": 1,
+      "sha256": "1dc9d453b26fb0ddd47fae6c7fc33ae592a2cb3dbab01a7215aaffb00179ce7f",
+      "bytes": 352,
+      "objects": 1
+    },
+    {
+      "name": "fixture_0",
+      "asset_id": 0,
+      "sha256": "816617ebdc872ac12f53e0d94dd05c88b2954c3e461fc36821f5b241aa94725d",
+      "bytes": 5990,
+      "objects": 1
+    }
+  ],
+  "verified_objects": 4,
+  "restored_files": 4,
+  "verify_only": false,
+  "seconds": 0.4741020202636719
+}

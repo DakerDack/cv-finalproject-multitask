@@ -1,0 +1,35 @@
+{
+  "status": "CANCELLED_BY_USER_NO_FURTHER_DOWNLOADS",
+  "anonymous": true,
+  "selected_files": 9,
+  "selected_logical_bytes": 326013174,
+  "manifest_sha256": "ba632024a58b820567219efbb7c6ccd08dc3578cc442f5879ec13d5405d873d3",
+  "selection_sha256": "3eea1a3afa194bd6e6acb913caf9a9157b2eaee2ac770016ff04b5bdd04bdae0",
+  "verified_assets": [
+    {
+      "name": "best_joint_20261205.pt",
+      "asset_id": 836443842,
+      "sha256": "ed3fa02de9ceda5fcea0fb46994263e33e530754b32b10d6dbe8afbac5887aa4",
+      "bytes": 39922658,
+      "objects": 1
+    },
+    {
+      "name": "CV_FinalDelivery_group05_20261214.zip",
+      "asset_id": 879916031,
+      "sha256": "5cafa5fc242a24a13e93fa67c75966a5af376288f468df6bc4a54180a4d83da1",
+      "bytes": 100100674,
+      "objects": 1
+    },
+    {
+      "name": "project_objects_003.zip",
+      "asset_id": 879937203,
+      "sha256": "3d2b8a9c93c8bcaf7b1dabf54c69ee6a56d5a6b17db2d10497825223bac804f8",
+      "bytes": 371508598,
+      "objects": 6
+    }
+  ],
+  "verified_objects": 8,
+  "restored_files": 8,
+  "verify_only": false,
+  "cancellation_reason": "User explicitly requested upload only and no recovery downloads because local space is limited"
+}

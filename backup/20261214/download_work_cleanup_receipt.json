@@ -1,0 +1,22 @@
+{
+  "status": "PASS_USER_CANCELLED_DOWNLOADS_AND_TEMPORARIES_REMOVED",
+  "removed": [
+    {
+      "path": "D:\\CV_FinalProject\\delivery\\cloud_backup_20261214\\full_download_verification",
+      "bytes": 1170372778.0
+    },
+    {
+      "path": "D:\\CV_FinalProject\\delivery\\cloud_backup_20261214\\sample_restore",
+      "bytes": 443452527.0
+    },
+    {
+      "path": "D:\\CV_FinalProject\\delivery\\cloud_backup_20261214\\local_fixture_restored",
+      "bytes": 20546.0
+    },
+    {
+      "path": "D:\\CV_FinalProject\\delivery\\cloud_backup_20261214\\benchmark_download.pt.download",
+      "bytes": 16777216
+    }
+  ],
+  "free_after": 21769166848
+}

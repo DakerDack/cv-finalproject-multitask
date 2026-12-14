@@ -1,17 +1,17 @@
-"""Read-only pre-delete gate: require complete anonymous payload verification."""
+"""Read-only pre-delete gate: require server hashes, without recovery downloads."""
 from pathlib import Path
 import hashlib, json, os
 
 B = Path(__file__).resolve().parent
 ROOT = B.parents[1]
 manifest = json.loads((B / 'backup_manifest.json').read_text(encoding='utf-8'))
-verification = json.loads((B / 'full_download_verification/RESTORE_VERIFICATION.json').read_text(encoding='utf-8'))
-assert verification['status'] == 'PASS_ANONYMOUS_FULL_PAYLOAD_VERIFICATION'
-assert verification['selected_files'] == len(manifest['files'])
-assert verification['verified_objects'] == len(manifest['objects'])
+verification = json.loads((B / 'SERVER_UPLOAD_VERIFICATION.json').read_text(encoding='utf-8'))
+assert verification['status'] == 'PASS_ALL_SERVER_SHA256_AND_SIZES'
+assert verification['file_paths'] == len(manifest['files'])
+assert verification['objects'] == len(manifest['objects'])
 assert verification['manifest_sha256'] == hashlib.sha256((B / 'backup_manifest.json').read_bytes()).hexdigest()
-restored = json.loads((B / 'sample_restore/RESTORE_VERIFICATION.json').read_text(encoding='utf-8'))
-assert restored['status'] == 'PASS_ANONYMOUS_RESTORE' and restored['restored_files'] > 0
+published = json.loads((B / 'public_release.json').read_text(encoding='utf-8'))
+assert published['manifest_sha256'] == verification['manifest_sha256']
 
 directories = [
     'handoff', 'research', 'delivery/conference_20261210', 'delivery/documents',
@@ -57,7 +57,7 @@ for item in manifest['files']:
         path = ROOT / rel
         verify(path)
         targets.append({'path': str(path.resolve()), 'recursive': False})
-result = {'status': 'PASS_COMPLETE_REMOTE_BACKUP_AND_UNCHANGED_LOCAL_SOURCES',
+result = {'status': 'PASS_SERVER_BACKUP_AND_UNCHANGED_LOCAL_SOURCES',
     'targets': targets, 'files': count, 'bytes': total,
     'manifest_sha256': verification['manifest_sha256']}
 (B / 'archive_cleanup_plan.json').write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding='utf-8')

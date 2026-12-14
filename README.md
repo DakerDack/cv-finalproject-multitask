@@ -1,6 +1,15 @@
 # 多任务计算机视觉智能分析平台
 
-> **第5组最新正式成果与完整历史备份**：[下载最终总包、最终报告及完整工程备份](https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/complete-backup-20261214)；[恢复说明](backup/20261214/RECOVERY.md)。最新源码与冻结模型记录已同步本次版本；模型、数据及历史大文件位于Release，git clone本身不下载这些资产。
+<!-- cloud-backup-20261214 -->
+> **第5组最终成果与可恢复备份（2026-12-14）。** [下载最新正式总包、最终报告和完整历史备份](https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/complete-backup-20261214)。最新总包 `CV_FinalDelivery_group05_20261214.zip`，课序号02，教师孙玉玺；包含报告、38页PPT、真实视频、修复源码、冻结模型、65图预测和真实复测记录。
+>
+> 当前最终模型是共享YOLO11s特征网络与三任务头，117张固定开发验证指标为1.000000 / 0.968044 / 0.789336；本轮没有训练、调参或改变预测。下文ResNet18/FCOS及早期取消项属于日期明确的历史记录，运行以最新总包源码README为准。
+>
+> 完整备份保留45,279个原始文件路径；71份有效载荷的GitHub服务器完整SHA256和大小均与本地一致。按用户要求停止回下载，临时副本已清掉，不宣称完成全量恢复检查。历史大文件已移出本机，原路径可用 [恢复脚本](https://github.com/DakerDack/cv-finalproject-multitask/blob/main/backup/20261214/restore_backup.py) 和 Release 的 `backup_manifest.json` 还原，详见 [恢复说明](https://github.com/DakerDack/cv-finalproject-multitask/blob/main/backup/20261214/RECOVERY.md)。`git clone` 获取源码；模型、数据和历史备份在Release。
+>
+> **组员直接接手**：下载该Release的 `CV_FinalDelivery_group05_20261214.zip` 和 `course_data_and_checkers.zip`，前者有源码及两份所需权重，后者为原始课程数据/检查脚本。按源码README准备环境，以 `--bundle` 指定数据ZIP；无需先下载历次中间模型。仓库源码运行最终平台时显式指定 `--checkpoint artifacts/final_model_20261205_v2/best_joint.pt`，源码ZIP按包内README使用相邻weights默认路径。
+>
+> 本次共清理约34.57 GiB文件；原始课程数据、教师资料、最终模型及最新总包仍保留本机。以下日期记录是历史状态，当前以本段、最终总包和本次审计为准。
 
 
 > **2026-12-14 P1复现修订版（最新）。** 已补课序号02与孙玉玺老师，修复默认权重/测试夹具/运行时目录，新增25次原始实验日志索引。全新隔离环境真实安装、8/8回归、117图三指标完全一致、平台实际交互、65图重导出及三官方检查全部通过；三JSON字节与原预测相同。请使用[最新正式提交包](delivery/final_20261214_v2/第5组期末大作业_多任务计算机视觉智能分析平台.zip)或[新版目录](delivery/final_20261214_v2/第5组期末大作业_多任务计算机视觉智能分析平台/)。源码README给出路径与元数据解释，复现证据在包内results/reproducibility；旧版本均保留。

@@ -1,0 +1,13 @@
+{
+  "release_url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/complete-backup-20261214",
+  "id": 481719311,
+  "assets": 53,
+  "manifest_sha256": "ba632024a58b820567219efbb7c6ccd08dc3578cc442f5879ec13d5405d873d3",
+  "source_commit_at_publication": "699f36fa978e970afad09a1f89012e19f1a84026",
+  "tag_object": {
+    "sha": "699f36fa978e970afad09a1f89012e19f1a84026",
+    "type": "commit",
+    "url": "https://api.github.com/repos/DakerDack/cv-finalproject-multitask/git/commits/699f36fa978e970afad09a1f89012e19f1a84026"
+  },
+  "status": "PUBLIC_AWAITING_FULL_DOWNLOAD_CHECK"
+}

@@ -1,5 +1,18 @@
 # 最终交付审计
 
+## 2026-12-14 完整公开备份与空间清理
+
+|项目|状态|证据|
+|---|---|---|
+|完整历史工程异地备份|PASS|45,279原始路径、23,266独立内容对象；最新总包及全部历次检查点进入GitHub Release或其既有公开资产，原始路径由backup_manifest.json保留|
+|服务器上传验收|PASS|71份有效载荷的GitHub完整SHA256、大小、uploaded状态均符合清单；只读取公开元数据，SERVER_UPLOAD_VERIFICATION.json|
+|回下载/恢复检查|用户取消|已按最新指令停止全部下载，移除临时副本；保留partial_receipt如实记录此前范围，不写成全量下载通过|
+|本地清理|PASS|可重建环境/下载缓存先清；历史成果在服务器上传哈希确认及本地文件再次一致后删除；总37,115,709,899字节（34.57GiB），清理回执和逐项计划保留|
+|最终成果保护|PASS|最终总包SHA仍5cafa5fc...3da1、190成员，与此前CRC通过的正式包逐字节相同；冻结权重仍ed3fa02d...7aa4；本机656个课程数据文件SHA与清单一致；本轮无训练/调参|
+
+恢复入口：https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/complete-backup-20261214。工具与最终审计：delivery/cloud_backup_20261214/CLOUD_BACKUP_FINAL_AUDIT.json。历史目录移至云端后，旧日志中的本机路径需先按清单恢复；未覆盖任何原始数据、教师文件或成果内容。
+
+
 ## 2026-12-14 P1路径与干净环境全流程验收（最新）
 
 |项目|状态|实际证据与范围|

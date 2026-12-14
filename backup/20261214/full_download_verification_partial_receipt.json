@@ -1,0 +1,70 @@
+{
+  "status": "CANCELLED_BY_USER_NO_FURTHER_DOWNLOADS",
+  "anonymous": true,
+  "selected_files": 45279,
+  "selected_logical_bytes": 25758262421,
+  "manifest_sha256": "ba632024a58b820567219efbb7c6ccd08dc3578cc442f5879ec13d5405d873d3",
+  "selection_sha256": "3524bfcbf4c0a988e6458c898de36d6fcd1ed5371c7261cc72fb24d0ab91280f",
+  "verified_assets": [
+    {
+      "name": "project_objects_003.zip",
+      "asset_id": 879937203,
+      "sha256": "3d2b8a9c93c8bcaf7b1dabf54c69ee6a56d5a6b17db2d10497825223bac804f8",
+      "bytes": 371508598,
+      "objects": 353
+    },
+    {
+      "name": "project_objects_007.zip",
+      "asset_id": 879961487,
+      "sha256": "77f4b902306f757fb1b765ecbe38a59a927fa06e2e0524942033dd00aabb5ff4",
+      "bytes": 320624240,
+      "objects": 482
+    },
+    {
+      "name": "project_objects_010.zip",
+      "asset_id": 879984812,
+      "sha256": "42f87397315f9eb04822e7a9507ad75c3b42628c510ffbc5ff2a00a51f90bba2",
+      "bytes": 429662550,
+      "objects": 315
+    },
+    {
+      "name": "project_objects_011.zip",
+      "asset_id": 879989440,
+      "sha256": "2d17865e1c672fb5708d26ca152d4a264fc42bf65201bafcef374df743b68bc3",
+      "bytes": 439375554,
+      "objects": 509
+    },
+    {
+      "name": "project_objects_008.zip",
+      "asset_id": 879962800,
+      "sha256": "ca8572bb079052f9d4d3af7efa27b77538a36505536eec7a1724438c7bffa202",
+      "bytes": 377867665,
+      "objects": 588
+    },
+    {
+      "name": "project_objects_009.zip",
+      "asset_id": 879983773,
+      "sha256": "8cb39176e929d5ad44f521c68e389e8174f325f15e330240d6f70ae69ae24e98",
+      "bytes": 357909893,
+      "objects": 596
+    },
+    {
+      "name": "project_objects_013.zip",
+      "asset_id": 880008910,
+      "sha256": "28f59fd9dc0fb017f47fa97f1eb62232ab9effa118f35cf3e77bff5dc3173706",
+      "bytes": 367171253,
+      "objects": 477
+    },
+    {
+      "name": "project_objects_002.zip",
+      "asset_id": 879937292,
+      "sha256": "b6903f85b709096e231058c804b5a6fdca12d3bcc0e47a7dd09319c96f405fd6",
+      "bytes": 403688680,
+      "objects": 176
+    }
+  ],
+  "verified_objects": 3496,
+  "restored_files": 0,
+  "verify_only": true,
+  "cancellation_reason": "User explicitly requested upload only and no recovery downloads because local space is limited"
+}

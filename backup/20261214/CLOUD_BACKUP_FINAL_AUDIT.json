@@ -1,0 +1,40 @@
+{
+  "status": "PASS_SERVER_VERIFIED_CLOUD_BACKUP_AND_LOCAL_CLEANUP",
+  "release_url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/complete-backup-20261214",
+  "completed_at": "2026-12-14T23:43:15.664128+08:00",
+  "manifest_sha256": "ba632024a58b820567219efbb7c6ccd08dc3578cc442f5879ec13d5405d873d3",
+  "original_file_paths": 45279,
+  "unique_objects": 23266,
+  "logical_bytes": 25758262421,
+  "server_sha256_verified_payload_assets": 71,
+  "download_recovery_checks": "Cancelled by explicit user instruction; not claimed complete",
+  "temporary_downloads_removed": true,
+  "preserved_data_files_verified": 656,
+  "removed_logical_bytes": 37115709899,
+  "removed_GiB": 34.56669850181788,
+  "drive_D_free_bytes": 45106741248,
+  "net_drive_D_free_increase_bytes": 41324994560,
+  "final_package_sha256": "5cafa5fc242a24a13e93fa67c75966a5af376288f468df6bc4a54180a4d83da1",
+  "frozen_model_sha256": "ed3fa02de9ceda5fcea0fb46994263e33e530754b32b10d6dbe8afbac5887aa4",
+  "training_or_tuning_performed": false,
+  "older_public_releases_preserved": true,
+  "retained_locally": [
+    "root source/tests/scripts",
+    "all original teacher files and data",
+    "artifacts including the final frozen model",
+    "all experiment configuration/logs in outputs",
+    "latest final package and expanded contents",
+    "recovery scripts, manifest and verification receipts"
+  ],
+  "archived_and_removed_locally": [
+    "historical handoff/research/delivery copies",
+    "295 training checkpoint files under outputs",
+    "latest report rendering and fresh reproduction duplicate working directories"
+  ],
+  "excluded_disposable_only": [
+    "fresh .venv",
+    "verified wheel downloads/duplicate wheel parts",
+    "failed pip temp/cache",
+    "Python bytecode"
+  ]
+}

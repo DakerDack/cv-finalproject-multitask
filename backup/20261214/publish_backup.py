@@ -73,7 +73,7 @@ def commit():
         if p.exists():
             text_files[name] = p.read_text(encoding='utf-8-sig')
     for p in sorted(B.iterdir()):
-        if p.is_file() and p.name not in {'backup_plan.json', 'backup_manifest.json', 'inventory_before.json'} and p.stat().st_size < 3 * 1024**2:
+        if p.is_file() and p.suffix in {'.py', '.ps1', '.json', '.md', '.cfg', '.txt'} and p.name not in {'backup_plan.json', 'backup_manifest.json', 'inventory_before.json'} and p.stat().st_size < 3 * 1024**2:
             text_files['backup/20261214/' + p.name] = p.read_text(encoding='utf-8-sig')
     packet = ROOT / 'delivery/final_20261214_v2/第5组期末大作业_多任务计算机视觉智能分析平台'
     import zipfile

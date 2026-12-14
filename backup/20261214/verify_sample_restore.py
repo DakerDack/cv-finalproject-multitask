@@ -24,7 +24,7 @@ assert len(selected) >= 7
 (B / 'sample_restore_selection.json').write_text(json.dumps(selected, ensure_ascii=False, indent=2), encoding='utf-8')
 command = [sys.executable, str(B / 'full_download_verification/restore_backup.py'), '--manifest',
     str(B / 'full_download_verification/.cv_backup_downloads/backup_manifest.json'),
-    '--target', str(B / 'sample_restore'), '--proxy', 'http://127.0.0.1:7890']
+    '--target', str(B / 'sample_restore'), '--proxy', 'http://127.0.0.1:7890', '--workers', '4']
 for path in selected:
     command.extend(['--include', path])
 subprocess.run(command, check=True)
