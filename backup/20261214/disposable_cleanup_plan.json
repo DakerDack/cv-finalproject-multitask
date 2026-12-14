@@ -1,0 +1,30 @@
+[
+  {
+    "path": "D:\\CV_FinalProject\\delivery\\final_20261214_v2\\reproduction\\.venv",
+    "files": 44181,
+    "bytes": 5664214327.0,
+    "reason": "Reinstallable dependency environment, duplicate verified wheels, or failed pip temporary downloads",
+    "deleted": false
+  },
+  {
+    "path": "D:\\CV_FinalProject\\delivery\\final_20261214_v2\\wheelhouse",
+    "files": 258,
+    "bytes": 5846264285.0,
+    "reason": "Reinstallable dependency environment, duplicate verified wheels, or failed pip temporary downloads",
+    "deleted": false
+  },
+  {
+    "path": "D:\\CV_FinalProject\\delivery\\final_20261214_v2\\temp",
+    "files": 647,
+    "bytes": 1472942680.0,
+    "reason": "Reinstallable dependency environment, duplicate verified wheels, or failed pip temporary downloads",
+    "deleted": false
+  },
+  {
+    "path": "D:\\CV_FinalProject\\delivery\\final_20261214_v2\\pip_cache",
+    "files": 452,
+    "bytes": 39123151.0,
+    "reason": "Reinstallable dependency environment, duplicate verified wheels, or failed pip temporary downloads",
+    "deleted": false
+  }
+]

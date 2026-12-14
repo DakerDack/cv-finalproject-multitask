@@ -1,0 +1,47 @@
+{
+  "training_source": "D:\\CV_FinalProject\\outputs\\research_20261205_yolojoint_loss312_s44\\best_joint.pt",
+  "training_source_sha256": "06db290163c7370c60ccf38c3d406b2d7682d33c6fc61749cd601676086649c8",
+  "inference_candidate": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\research_20261205_yolojoint_loss312_s44\\fixed_fusion.pt",
+  "inference_candidate_sha256": "efe84160c922dd643c003f8d7b93a46e16cc47fd02988f779d9b1cd4b6a2ce9b",
+  "selected_epoch": 28,
+  "completed_training_epochs": 60,
+  "model_tensors_changed": 0,
+  "all_state_tensors_finite": true,
+  "registered_studies": {
+    "serial_queue": {
+      "path": "D:\\CV_FinalProject\\research\\20261205\\serial_queue\\execution.json",
+      "sha256": "dfb8676d75e33462f6fbfda92ec0c2184577f3475d74ea05d4d75547ab321124",
+      "status": "CLOSED_USER_SCOPE"
+    },
+    "confirmed_evaluations_v2": {
+      "path": "D:\\CV_FinalProject\\research\\20261205\\confirmed_evaluations_v2\\execution.json",
+      "sha256": "ea1cb1351f80c5eb60cd12db213a711089d257ac7e2ef18084b6b3b77fb8d862",
+      "status": "COMPLETE_AVAILABLE_RUNS_USER_CLOSED"
+    },
+    "confirmed_last_evaluations_v2": {
+      "path": "D:\\CV_FinalProject\\research\\20261205\\confirmed_last_evaluations_v2\\execution.json",
+      "sha256": "28ea091e81dd0ee878c8e7a5d3240322d5b1ab81433eb9334d28451d7d46c575",
+      "status": "COMPLETE_AVAILABLE_RUNS_USER_CLOSED"
+    },
+    "fusion_evaluations": {
+      "path": "D:\\CV_FinalProject\\research\\20261205\\fusion_evaluations\\execution.json",
+      "sha256": "d5a5735036718bc494cd01940f984d3dd1f301a9f3022182617cb0afe649b40f",
+      "status": "COMPLETE"
+    },
+    "frontier_final": {
+      "path": "D:\\CV_FinalProject\\research\\20261205\\frontier_final\\execution.json",
+      "sha256": "c5757f5cad56a25b23ccce3be5acee961856883a0964bef285a58b09557dbc28",
+      "status": "COMPLETE"
+    },
+    "photometric_gate_v2": {
+      "path": "D:\\CV_FinalProject\\research\\20261205\\photometric_gate_v2\\execution.json",
+      "sha256": "da98f36bf2f1404b8f338bf87293d1eef35ca45668587da8b0d31321d811d7e8",
+      "status": "CANCELLED_BY_USER_BEFORE_TRAINING"
+    },
+    "segmentation_balance_gate": {
+      "path": "D:\\CV_FinalProject\\research\\20261205\\segmentation_balance_gate\\execution.json",
+      "sha256": "2a56eb730c283b27697c1dfde16595e0fd6749c0d9260e075a020b08e1e903c6",
+      "status": "CANCELLED_BY_USER_BEFORE_TRAINING"
+    }
+  }
+}

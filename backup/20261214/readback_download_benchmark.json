@@ -1,0 +1,7 @@
+{
+  "status": "PASS_ANONYMOUS_SHA256",
+  "bytes": 39922658,
+  "seconds": 30.218999999997322,
+  "MiB_per_second": 1.2599097778640551,
+  "route": "existing Windows system proxy 127.0.0.1:7890"
+}

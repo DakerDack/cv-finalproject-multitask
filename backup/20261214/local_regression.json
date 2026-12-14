@@ -1,0 +1,7 @@
+{
+  "status": "PASS_LOCAL_PARALLEL_RESTORE_AND_PATH_SAFETY",
+  "fixture_files": 4,
+  "workers": 4,
+  "blocked_path_traversals": 5,
+  "not_remote_backup_evidence": true
+}

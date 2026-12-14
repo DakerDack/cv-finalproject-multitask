@@ -1,155 +1,106 @@
-# 最新补充交付：2026-12-09
+# 多任务计算机视觉智能分析平台
 
-<!-- conference-20261210 -->
-## 最新汇报：2026-12-10
+> **第5组最新正式成果与完整历史备份**：[下载最终总包、最终报告及完整工程备份](https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/complete-backup-20261214)；[恢复说明](backup/20261214/RECOVERY.md)。最新源码与冻结模型记录已同步本次版本；模型、数据及历史大文件位于Release，git clone本身不下载这些资产。
 
-[38页模板会议论文式PPT、PDF、科研图源及新版总包](https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/conference-20261210)。
-保留用户深圳大学模板；14组科学图、共享模型/读出机制图、三种子对照、完整EMA探索、误例、实际平台截图及38页讲稿。新总包追加本次材料，旧版成果保留。没有训练或改变最终模型。
 
-正文最终117图验证仍为 **1.000000 / 0.968044 / 0.789336**；隐藏测试精度未知，真实身份和分工待补。完整图源含SVG/PDF/600dpi TIFF和原生模板工作区。见 [版本说明](versions/20261210/README.md)。
+> **2026-12-14 P1复现修订版（最新）。** 已补课序号02与孙玉玺老师，修复默认权重/测试夹具/运行时目录，新增25次原始实验日志索引。全新隔离环境真实安装、8/8回归、117图三指标完全一致、平台实际交互、65图重导出及三官方检查全部通过；三JSON字节与原预测相同。请使用[最新正式提交包](delivery/final_20261214_v2/第5组期末大作业_多任务计算机视觉智能分析平台.zip)或[新版目录](delivery/final_20261214_v2/第5组期末大作业_多任务计算机视觉智能分析平台/)。源码README给出路径与元数据解释，复现证据在包内results/reproducibility；旧版本均保留。
 
-**PPT和平台演示已补齐：20页可编辑PPT、逐页讲稿、PDF及30.8秒真实MP4。模型与预测保持冻结。**
+> **2026-12-14：第5组正式提交版。** 已依据用户提供报告填入成员与30%/30%/40%分工，完成26页报告、真实平台内容、38页PPT同步及正式三JSON命名。请使用[最终提交包](delivery/final_20261214/第5组期末大作业_多任务计算机视觉智能分析平台.zip)或[提交目录](delivery/final_20261214/第5组期末大作业_多任务计算机视觉智能分析平台/)，源码内README为该包运行说明。历史稿保留在下列日期目录，内部检查不混入新提交包；本轮未上传含联系方式的新材料。
 
-[查看本次材料与核验说明](versions/20261209/README.md) · [下载补充包或合并总包](https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/supplement-20261209)
+> **2026-12-10：新版38页会议论文式PPT已完成。** 使用用户提供的深圳大学原生模板，包含14组科学图、共享架构与推理机制、完整对照和真实案例；另附38页讲稿、PDF及原真实MP4。见 [本次交付说明](delivery/conference_20261210/README.md) 与 [交付目录](delivery/conference_20261210/交付文件/)。新总包追加本次材料，旧版均保留；训练、最终模型和65图预测未改。
 
-下面12月5日“取消PPT/演示”是历史状态，已由本次补充取代。原始数据、历史报告、代码与旧Release均保留；身份和真实分工仍待补，隐藏测试成绩未知。
+> **2026-12-09：已补齐新20页PPT与真实平台演示。** 文件见delivery/supplement_20261209/交付文件/，有讲稿、PDF和30.8秒实际MP4；最新审计见delivery/FINAL_AUDIT.md首表。下面12月5日“取消PPT/演示”为当时状态，已被本轮补充取代。训练和最终模型保持停止/冻结。
 
----
+> **2026-12-05新版请先读 [研究交付说明](README_RESEARCH_20261205.md)。** 新最终共享YOLO已冻结，117图实测1.000000 / 0.968044 / 0.789336，65图三checker通过；训练已按用户要求结束，PPT和平台演示取消。下文保留为2026-11-26旧FCOS版本说明，不能当作新模型成绩或新交付状态。源码ZIP运行路径以PACKAGE_PATHS.md为准。
 
-# 最新最终交付：2026-12-05
+同一个可训练ResNet18骨干，一次前向输出10类多标签分类、目标检测和11类语义分割。共享FPN和任务头通过联合损失更新，不拼接历史模型。真实完成状态见progress.md与delivery/FINAL_AUDIT.md，正式成绩以独立验证产物为准。
 
-**当前模型为共享YOLO11s三任务联合网络，117图验证为1.000000 / 0.968044422 / 0.789335873。**
+## 环境与数据
 
-[查看最终代码、报告、预测和复现说明](versions/20261205/README.md) · [下载最终交付附件](https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/final-20261205)
+已实测Windows、Python3.13、torch2.11.0+cu128、torchvision0.26.0+cu128、RTX4060 Laptop 8GB。
 
-本轮全部训练已停止；PPT和平台演示/截图/视频由用户取消，身份与真实分工待定。没有隐藏测试得分。新代码在`versions/20261205/source/`，`git pull`即可取得；最终权重与完整证据从上述Release下载。不要用仓库旧根目录FCOS入口误读新YOLO权重。
-
----
-
-下面是2026-12-02历史交接说明。原附件、原代码和旧成果继续保留，不代表新模型结果。
-
-# CV Final Project — Shared Multitask Vision
-
-本仓库用于计算机视觉课程项目的组员协作和后续优化。一个可训练ResNet18骨干、共享FPN、10类多标签分类、FCOS P2–P5检测和11类语义分割；一次共享骨干前向、联合loss更新，不拼接三个独立模型。
-
-**公开仓库，任何人可clone。源码、单独模型和完整工程资料均可在线获取；完整材料以Release的大附件分发。** 目前组号、成员资料与正式提交文件命名仍待补；不宣称已可直接提交或已知隐藏成绩。
-
-## 完整资料下载（组员接手从这里开始）
-
-**[下载完整优化交接包（1.45 GiB，1507文件）](https://github.com/DakerDack/cv-finalproject-multitask/releases/download/handoff-20261202/CV_FinalProject_complete_handoff_20261202.zip)** · [Release附件列表](https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/handoff-20261202)
-
-包含：完整源码、教师期末要求/11页指导书/报告模板、原始数据压缩包、固定划分、ImageNet初始化、四阶段best与last续训权重、640全部12轮候选、完整日志/配置/源码快照、验证结果/误例、Word/PDF、PPT、真实演示视频和旧提交总包。
-
-SHA256：`351271a090a3c4065037b126ab8e2d88a2e6567ae61f3f2434d6a9116c08b698`。浏览器直接下载即可；也可在clone后运行自动下载校验：
-
-```bash
-python scripts/download_checkpoint.py --variant complete
-```
-
-文件保存为`downloads/CV_FinalProject_complete_handoff_20261202.zip`。**git clone只拉源码；要拿齐全部材料，还须下载并解压这个Release附件。** 解压后先读`START_HERE.md`与`OPTIMIZATION_HANDOFF.md`，安装依赖后继续优化。包不含庞大的虚拟环境，已包含依赖清单。教师要求“源码ZIP不含数据和权重”约束针对正式提交源码包；此附件是完整组员交接包，其中旧正式提交包另在archive中原样保留。
-
-包内早期的“尚未创建GitHub/资料只在本地”描述保留当时记录；当前分享入口以本README为准。所有旧成绩仍是验证集成绩，身份资料仍待补，不把完整公开分享等同于正式可提交。
-
-## 获取与运行
-
-```bash
-git clone https://github.com/DakerDack/cv-finalproject-multitask.git
-cd cv-finalproject-multitask
+```powershell
 python -m venv .venv
+.venv\Scripts\python.exe -m pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-激活环境：Windows PowerShell用`.\.venv\Scripts\Activate.ps1`；Linux/macOS用`source .venv/bin/activate`。
+下文python表示选定解释器；本机实际使用D:/CV_Experiment3/.venv/Scripts/python.exe。项目内安装依赖时先设置PYTHONPATH为项目的.vendor。源码不附环境/缓存。原数据由课程发布渠道获取，不随源码分发。
 
-```bash
-python -m pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
-python -m pip install -r requirements.txt
-python scripts/download_checkpoint.py
-python app.py --checkpoint weights/best_joint.pt --display-threshold 0.6
+```powershell
+python scripts/prepare_data.py --bundle "数据和测试脚本.zip" --previous-split artifacts/split_manifest.json
+python scripts/audit_data.py --output artifacts/data_audit_reproduction.json
 ```
 
-访问 http://127.0.0.1:7860，上传PNG/JPEG，在页面选择auto/cpu/cuda并点击统一推理。下载模型脚本只使用Python标准库，验证SHA256；完整环境安装还需要联网。原机实际环境是Windows/Python3.13/torch2.11.0+cu128/torchvision0.26.0+cu128/RTX4060 Laptop8GB。不同平台的CPU或CUDA构建应选择适配版本，不保证不同硬件逐bit一致。
+附带本次正式实验固定seed42的468/117划分，沿用实验五；不要重新划分。585训练图三任务image_id与类别1..10对齐，65测试图没有隐藏标签，不参与训练、调参或选择。训练分割填充255忽略，背景0；训练单标签重叠像素后绘制优先，验证逐类独立合并区域。
 
-模型下载：[Release handoff-20261202](https://github.com/DakerDack/cv-finalproject-multitask/releases/tag/handoff-20261202)。`best_joint.pt`是640最终候选（含T2后处理）；`best_joint_512.pt`是512阶段训练best，用于任务取舍对照。
+## 共享验证与训练
 
-## 真实独立验证
-
-固定468训练/117验证、seed42。下列值不是65张隐藏测试图的得分。
-
-| 共同模型 | 实跑/所选epoch | 分类Macro-mAP | 检测AP50 | 前景mIoU |
-|---|---|---:|---:|---:|
-| Center384 | 60/52 | .982848 | .768861 | .679059 |
-| FCOS384 | 60/48 | .967098 | .875432 | .685330 |
-| FCOS512 balanced+flip | 24/20 | .984481 | .910827 | .750151 |
-| FCOS640 refinement | 12/7 | **.983161** | **.922979** | **.747346** |
-
-最终相比512在检测提高约.01215、分类/分割小降约.00132/.00280，接受检测短板优先的权衡，不宣称全面支配512。每次微调从上游joint best新建AdamW，156实际轮次不是最终checkpoint连续156轮。
-
-基准逐类结果：`artifacts/validation_baseline.json`；固定split：`artifacts/split_manifest.json`。分类使用10类step AP（并列分数组）；检测IoU>=.5贪心一对一匹配、101点AP；分割原图逐类全验证集累计交并集，排除背景。隐藏评分实现未给出，内部AP插值口径明确披露。
-
-最终分类T=2用于3位小数分数的排序保留，连续AP不变；NLL由.047184变差到.065956，**不是概率校准改善**。模型训练张量没有改变，检测/分割不受T影响。mask前景mIoU=.747346，多边形对GT为.746940；不能把与原mask的回填IoU=.999014当模型精度。
-
-## 数据准备（完整附件已包含课程包）
-
-从完整附件的`assets/数据和测试脚本.zip`取得课程包，放到源码项目根目录；也可直接在完整附件解压目录按START_HERE操作。585标注训练图+65无隐藏标签测试图；使用仓库附带的固定split，不重新随机划分。
-
-```bash
-python scripts/prepare_data.py --bundle 数据和测试脚本.zip --previous-split artifacts/split_manifest.json
+```powershell
 python tests/test_metrics.py
 python tests/test_fcos.py
 python tests/test_augmentation.py
 python tests/test_inference.py
-python tests/test_calibration.py
-python tests/test_error_analysis.py
-python tests/smoke.py --imgsz 128 --detector fcos --device cpu
-python scripts/evaluate.py --checkpoint weights/best_joint.pt --output artifacts/my_baseline_eval --device auto --batch-size 4
-python scripts/analyze_errors.py --evaluation artifacts/my_baseline_eval
+python tests/smoke.py --imgsz 128 --device cuda --detector fcos
+python scripts/train.py --run-name joint_center_reproduction --epochs 60 --imgsz 384 --batch-size 4 --device auto --detector center
+python scripts/train.py --run-name joint_fcos_reproduction --epochs 60 --imgsz 384 --batch-size 4 --device auto --detector fcos
 ```
 
-测试/验证入口需要数据准备完成。输出目录应为新目录。split SHA256为`efc80c5c5d08ba3df74daa5e167bc0034d2a45d33cbc8c76dc69d808d58b17d1`。
+每次用新run_name，禁止覆盖历史。outputs/下保存config、源码快照、逐轮loss/三指标、best_joint及可恢复last_joint。内部三指标均值只用于保存候选，不是教师评分公式；最终需检查逐类短板与多任务权衡。分类/检测/分割权重必须均为正。--augment开启同步水平垂直翻转，仅作用训练；--init-from继承全部联合权重新建优化器，--resume从last_joint恢复到新目录。早期run没有RNG状态，恢复不能逐步一致；固定种子不保证跨硬件逐bit复现。
 
-## 接手继续优化
+ImageNet初始化来自torchvision ResNet18 ImageNet1K_V1，首次下载https://download.pytorch.org/models/resnet18-f37072fd.pth；--no-pretrained明确随机初始化。本模型未加载旧YOLO/U-Net最终权重。中心基线是自写单中心头；FCOS改版复用torchvision FCOSHead，加入P2–P5适配、四尺度目标匹配与统一输出。FCOS日志det_heatmap实际为focal分类+centerness，det_bbox为GIoU，不能解释成基线BCE/SmoothL1。
 
-先在本机重评基准，再从当前共同权重开新run。`--no-pretrained`避免额外下载ImageNet初始化，因为`--init-from`会加载全部共同骨干和三头。
+## 独立验证
 
-```bash
-python scripts/train.py --run-name teammate_fcos640_v1 --detector fcos --epochs 12 --imgsz 640 --batch-size 4 --workers 0 --seed 42 --lr 0.00005 --cls-weight 3 --det-weight 1 --seg-weight 2 --augment --save-candidates --no-pretrained --init-from weights/best_joint.pt
-python scripts/evaluate.py --checkpoint outputs/teammate_fcos640_v1/best_joint.pt --output artifacts/teammate_fcos640_v1_eval --device auto --batch-size 4
-python scripts/analyze_errors.py --evaluation artifacts/teammate_fcos640_v1_eval
+```powershell
+python scripts/evaluate.py --checkpoint outputs/<run>/best_joint.pt --output artifacts/evaluation_reproduction --device auto
+python scripts/summarize_runs.py
 ```
 
-平台checkpoint含T元数据，但train只加载state_dict，新模型训练不继承旧温度效果；新版本后处理必须在自己的验证结果上重新选择。**禁止用65图外观、输出或人工补标调参**。每轮报告全部三指标和逐类取舍，保留旧冻结候选，不能以牺牲另两任务来提高检测表面分数。
+对同一117验证图输出三指标/逐类/PR/分类计数/全局分割像素、训练曲线、原图mask及成功/失败/复杂三样例。分类为并列分数组step-integrated Macro-AP；检测IoU>=0.5，同图同类未匹配真值贪心匹配、101点AP，score下限0.001、NMS0.6、每层top500、最多300框，补充P/R/F1阈值0.25。教师未提供隐藏评价算法，需注明内部AP插值口径。分割恢复原图后全验证集累计每类交并集，平均并集非零前景类，不含背景。导出轮廓会填孔、舍弃孤立点/线；脚本量化实际预测回填误差。
 
-`best_joint.pt`不是可恢复AdamW的last；`--resume`只适用于含优化器/调度状态的last（完整组内交接包另附）。已结束周期的last不能盲目靠增大epochs改cosine调度；继续优化优先新`--init-from`。架构改动需显式处理权重兼容性，不默默丢层。
+## 冻结、65图与官方检查
 
-具体薄弱点：ship检测AP=.7918、分割IoU=.5669；vehicle检测AP=.8677。详见[优化交接](HANDOFF.md)。其中引用的完整历史证据、原始配置和旧交付文件均在本Release完整附件中；Git源码树内仅保留基准摘要。
+最终只依据固定验证集冻结artifacts/final_model.json，记录checkpoint、SHA256和det_threshold，随后才能导出测试结果。
 
-## 新模型冻结与交付
-
-```bash
-python scripts/calibrate_classification.py --evaluation artifacts/teammate_fcos640_v1_eval
-python scripts/select_thresholds.py --evaluation artifacts/teammate_fcos640_v1_eval
-python scripts/freeze_model.py --checkpoint outputs/teammate_fcos640_v1/best_joint.pt --evaluation artifacts/teammate_fcos640_v1_eval --output-dir artifacts/my_final_model --manifest artifacts/my_final_model.json
-python scripts/evaluate.py --checkpoint artifacts/my_final_model/best_joint.pt --output artifacts/my_final_eval --device auto --batch-size 4
+```powershell
+python scripts/export_predictions.py --freeze artifacts/final_model.json --output artifacts/test_export_reproduction --student-id <真实学号> --student-name <真实姓名>
 ```
 
-确认derived checkpoint完整独立验证和任务取舍后，才导出测试预测：
+脚本验证权重SHA，每图一次共享骨干，总计65次，导出原图xywh/多边形，分数在JSON原文保留3位数值小数。自动执行三个原样官方checker并保存coverage/checksum/log。未提供身份时仅生成中性内部产物及明确临时alias用于schema检查；正式命名仍BLOCKED，不得提交占位学号。checker PASS仅说明格式，不是隐藏测试成绩。
 
-```bash
-python scripts/export_predictions.py --freeze artifacts/my_final_model.json --output artifacts/my_test_export --student-id REAL_ID --student-name REAL_NAME
+源码ZIP不含模型权重。最终联合权重在总交付目录独立weights目录提供，来源/config/hash见冻结文件；也可按对应config和划分重训练。ImageNet初始化不能替代最终联合权重。
+
+## 交互平台与交付
+
+```powershell
+python app.py --checkpoint artifacts/final_model/best_joint.pt --host 127.0.0.1 --port 7860 --display-threshold 0.6
 ```
 
-将REAL_ID/REAL_NAME替换为真实提交人。官方checker只证明格式，不证明隐藏成绩。替换模型后必须重新生成对应平台截图/真实操作视频、报告指标/PPT和最终包；不能拿旧成果冒充新版证据。
+访问http://127.0.0.1:7860，上传PNG/JPEG，选择auto/cpu/cuda，点击统一推理，查看10类分数、原图检测框/置信度、原图分割叠加/图例，下载ZIP。显示阈值0.25与冻结测试导出阈值用途不同。缺图/权重/设备、输入损坏或OOM会提示错误，队列限制重复推理。
 
-## 协作方式
+scripts/capture_demo.py录制真实浏览器上传/推理/结果操作；禁止合成UI冒充运行证据。报告脚本build_report.py与build_slides.py参数见--help，保持原Word模板封面/评语区；学生信息未确认时留待填，不能取历史作业身份。最终审计明确未完成项。
 
-```bash
-git switch -c optimize/your-name-v1
-# 修改、跑真实验证后提交
-git add src scripts tests README.md
-git commit -m "Describe verified model change"
-git push origin optimize/your-name-v1
+src为模型/损失/数据/指标/推理；scripts为准备/训练/评价/导出/文档/录制；tests为回归；artifacts为审计/冻结/图表；outputs为版本化训练；delivery为交付与审计。源码包含README、requirements、固定划分、原样官方checker，不含数据/权重/环境/缓存。解压后按本说明复核环境、代码导入、独立权重真实推理与平台。
+
+方法/实现引用：He等ResNet(2016)、Lin等FPN(2017)、Tian等FCOS(2019)、PyTorch/torchvision；报告区分复用与自写部分。历史单任务分数仅参考，不能当联合模型成绩或保证门槛。阶段一原README保存在artifacts/stage1_README.md。
+
+最终冻结快照（2026-11-26）：分类Macro-mAP 0.983161、检测AP50 0.922979、前景mIoU 0.747346，均为固定117图验证。classification_temperature=2仅为三位小数置信度精度缩放；NLL变差，不代表概率校准改善。冻结后未按65图反调。参数与原source张量相等实证见artifacts/final_model/weights_identity.json。组号/学生资料待补，最终提交命名以FINAL_AUDIT为准。
+
+## 从训练到冻结的完整复现链
+
+复现当前精确产物请加载总包独立weights/best_joint.pt。重新训练可能受CUDA与抽样数值影响，不保证逐bit相同；必须按同一117图验证选择各阶段best，不复制历史分数。下列每阶段均为真正三任务联合训练，fine阶段重新创建AdamW，初始化来自上一阶段完整联合权重。
+
+```powershell
+python scripts/train.py --run-name repro_fcos384 --detector fcos --epochs 60 --imgsz 384 --batch-size 4
+python scripts/train.py --run-name repro_fcos512 --detector fcos --epochs 24 --imgsz 512 --batch-size 4 --lr 0.0001 --cls-weight 3 --seg-weight 2 --augment --init-from outputs/repro_fcos384/best_joint.pt
+python scripts/train.py --run-name repro_fcos640 --detector fcos --epochs 12 --imgsz 640 --batch-size 4 --lr 0.00005 --cls-weight 3 --seg-weight 2 --augment --save-candidates --init-from outputs/repro_fcos512/best_joint.pt
+python scripts/evaluate.py --checkpoint outputs/repro_fcos640/best_joint.pt --output artifacts/reproduce_raw --device auto --batch-size 4
+python scripts/calibrate_classification.py --evaluation artifacts/reproduce_raw
+python scripts/select_thresholds.py --evaluation artifacts/reproduce_raw
+python scripts/freeze_model.py --checkpoint outputs/repro_fcos640/best_joint.pt --evaluation artifacts/reproduce_raw --output-dir artifacts/reproduce_final_model --manifest artifacts/reproduce_final_model.json
+python scripts/evaluate.py --checkpoint artifacts/reproduce_final_model/best_joint.pt --output artifacts/reproduce_final_evaluation --device auto --batch-size 4
+python scripts/analyze_errors.py --evaluation artifacts/reproduce_final_evaluation
 ```
 
-仓库owner可推分支；其他组员公开clone无需授权，写权限须由owner添加Collaborator。未获得写权限时Fork仓库再发Pull Request，不要把token放进文件或URL。大权重、数据和课程原件均在Release完整附件中，避免写入Git历史。提交PR时附新run、配置、split SHA、三指标/逐类、误例、时间显存和共同checkpoint哈希。
-
-原报告使用教师Word模板并保留评分区，平台25分、模型训练40分等评分依据见完整附件中的教师原件。方法与开源实现归属见[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+先确认derived checkpoint独立验证通过，再执行export_predictions.py --freeze artifacts/reproduce_final_model.json。输出目录/manifest须全新。freeze_model核验原始评估、温度与阈值证据三者SHA一致、117图且未使用test；只改变后处理元数据，不改变任何state tensor。需要比较中心基线时另跑detector=center的60轮run。当前最后选择的640与512有小幅任务取舍，详细依据见总包evidence/MODEL_SELECTION.md，不将内部均值称为教师评分公式。

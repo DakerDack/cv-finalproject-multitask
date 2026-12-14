@@ -1,0 +1,47 @@
+{
+  "CV_FinalDelivery_group05_20261214.zip": {
+    "kind": "raw",
+    "asset_id": 879916031,
+    "name": "CV_FinalDelivery_group05_20261214.zip",
+    "tag": "complete-backup-20261214",
+    "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/CV_FinalDelivery_group05_20261214.zip",
+    "bytes": 100100674,
+    "sha256": "5cafa5fc242a24a13e93fa67c75966a5af376288f468df6bc4a54180a4d83da1"
+  },
+  "report_group05_20261214.docx": {
+    "kind": "raw",
+    "asset_id": 879922900,
+    "name": "report_group05_20261214.docx",
+    "tag": "complete-backup-20261214",
+    "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/report_group05_20261214.docx",
+    "bytes": 13852599,
+    "sha256": "7e1ed406da567ceb0e50f850126a18e6f639384537433dbb67efcea955d45cdd"
+  },
+  "report_group05_20261214.pdf": {
+    "kind": "raw",
+    "asset_id": 879923978,
+    "name": "report_group05_20261214.pdf",
+    "tag": "complete-backup-20261214",
+    "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/report_group05_20261214.pdf",
+    "bytes": 2528494,
+    "sha256": "c2825554f9689e879252325eea2e42d3ec01dde5313711066eaf614395788a93"
+  },
+  "source_group05_20261214.zip": {
+    "kind": "raw",
+    "asset_id": 879934748,
+    "name": "source_group05_20261214.zip",
+    "tag": "complete-backup-20261214",
+    "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/source_group05_20261214.zip",
+    "bytes": 91995,
+    "sha256": "572bb564b23a47d19c0fb497c0129d69a6e5e094005650686369f976a590261f"
+  },
+  "FINAL_REPRODUCTION_AUDIT.json": {
+    "kind": "raw",
+    "asset_id": 879934859,
+    "name": "FINAL_REPRODUCTION_AUDIT.json",
+    "tag": "complete-backup-20261214",
+    "url": "https://github.com/DakerDack/cv-finalproject-multitask/releases/download/complete-backup-20261214/FINAL_REPRODUCTION_AUDIT.json",
+    "bytes": 11671,
+    "sha256": "36d612da719862fc2453669e2f3017072d1ed32de2b46b8cff20480051b5bee2"
+  }
+}

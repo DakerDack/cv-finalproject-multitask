@@ -94,11 +94,16 @@ def build_app(checkpoint,display_threshold=.25):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--checkpoint', default='artifacts/final_model/best_joint.pt')
+    parser.add_argument('--checkpoint', type=Path,
+                        default=Path(__file__).resolve().parent.parent/'weights/best_joint.pt')
     parser.add_argument('--host', default='127.0.0.1')
     parser.add_argument('--port', default=7860, type=int)
     parser.add_argument('--display-threshold',default=.25,type=float)
     args = parser.parse_args()
+    args.checkpoint = args.checkpoint.resolve()
+    if not args.checkpoint.is_file():
+        parser.error(f'找不到共享模型权重：{args.checkpoint}。请将总包 weights 目录与源码目录并列，'
+                     '或通过 --checkpoint 指定实际 best_joint.pt 文件。')
     torch.set_num_threads(4)
     if not 0<=args.display_threshold<=1:parser.error('--display-threshold must be in [0,1]')
     build_app(args.checkpoint,args.display_threshold).queue(max_size=4).launch(

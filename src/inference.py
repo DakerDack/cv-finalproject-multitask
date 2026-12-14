@@ -99,10 +99,14 @@ class JointPredictor:
         self.temperature=float(self.config.get('classification_temperature',1.0))
         if not np.isfinite(self.temperature) or self.temperature<=0:
             raise ValueError('Classification temperature must be finite and positive')
-        self.model = UnifiedMultiTaskNet(
-            pretrained=False, fpn_channels=int(self.config.get('fpn_channels', 96)),
-            detector=self.config.get('detector', 'center'),
-        )
+        if self.config.get('model_type') == 'yolo_joint':
+            from .yolo_postprocess import YOLOInferenceNet
+            self.model = YOLOInferenceNet(self.config)
+        else:
+            self.model = UnifiedMultiTaskNet(
+                pretrained=False, fpn_channels=int(self.config.get('fpn_channels', 96)),
+                detector=self.config.get('detector', 'center'),
+            )
         self.model.load_state_dict(checkpoint_data['model'], strict=True)
         self.model.to(self.device).eval()
         self.checkpoint = str(path)
@@ -119,7 +123,11 @@ class JointPredictor:
         started = time.perf_counter()
         outputs = self.model(tensor)  # One shared backbone invocation for all three tasks.
         scores = (outputs['classification'][0]/self.temperature).sigmoid().cpu().numpy()
-        detections = decode_detections(outputs['detection'], [meta], threshold=det_threshold)[0]
+        if self.config.get('model_type') == 'yolo_joint':
+            from .yolo_joint import decode_yolo
+            detections = decode_yolo(outputs['detection'], [meta], threshold=det_threshold)[0]
+        else:
+            detections = decode_detections(outputs['detection'], [meta], threshold=det_threshold)[0]
         resized_mask = outputs['segmentation'][0].argmax(0).cpu().numpy().astype(np.uint8)
         mask = restore_mask(resized_mask, meta)
         if self.device.type == 'cuda':

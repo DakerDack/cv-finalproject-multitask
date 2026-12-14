@@ -1,0 +1,40 @@
+{
+  "status": "PASS_DISPOSABLE_ONLY",
+  "free_before": 3781746688,
+  "free_after": 16895541248,
+  "records": [
+    {
+      "path": "D:\\CV_FinalProject\\delivery\\final_20261214_v2\\reproduction\\.venv",
+      "files": 44181,
+      "bytes": 5664214327.0,
+      "reason": "Reinstallable dependency environment, duplicate verified wheels, or failed pip temporary downloads",
+      "deleted": true
+    },
+    {
+      "path": "D:\\CV_FinalProject\\delivery\\final_20261214_v2\\wheelhouse",
+      "files": 258,
+      "bytes": 5846264285.0,
+      "reason": "Reinstallable dependency environment, duplicate verified wheels, or failed pip temporary downloads",
+      "deleted": true
+    },
+    {
+      "path": "D:\\CV_FinalProject\\delivery\\final_20261214_v2\\temp",
+      "files": 647,
+      "bytes": 1472942680.0,
+      "reason": "Reinstallable dependency environment, duplicate verified wheels, or failed pip temporary downloads",
+      "deleted": true
+    },
+    {
+      "path": "D:\\CV_FinalProject\\delivery\\final_20261214_v2\\pip_cache",
+      "files": 452,
+      "bytes": 39123151.0,
+      "reason": "Reinstallable dependency environment, duplicate verified wheels, or failed pip temporary downloads",
+      "deleted": true
+    }
+  ],
+  "preserved": [
+    "All original inputs, experiments and checkpoints",
+    "Installation versions, official download URLs and verified hashes",
+    "Fresh-environment verification logs and receipts"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "checkpoint": "D:\\CV_FinalProject\\artifacts\\final_model_20261205_v2\\best_joint.pt",
+  "sha256": "ed3fa02de9ceda5fcea0fb46994263e33e530754b32b10d6dbe8afbac5887aa4",
+  "frozen_at": "2026-12-05T10:45:52.154818+00:00",
+  "source_run": "research_20261205_yolojoint_loss312_s44",
+  "source_epoch": 28,
+  "training_epochs_completed": 60,
+  "classification_detection_logit_mix_beta": 0.75,
+  "detection_image_prior_alpha": 0.0,
+  "segmentation_background_bias": 1.0,
+  "segmentation_image_prior_gamma": 1.0,
+  "classification_temperature": 1.0,
+  "det_threshold": 0.001,
+  "display_threshold": 0.25,
+  "split_sha256": "efc80c5c5d08ba3df74daa5e167bc0034d2a45d33cbc8c76dc69d808d58b17d1",
+  "validation_images": 117,
+  "validation_metrics": {
+    "classification_map": 1.0,
+    "detection_map50": 0.9680444220097193,
+    "segmentation_miou": 0.7893358731686912
+  },
+  "selection_evidence": "D:\\CV_FinalProject\\research\\20261205\\MODEL_SELECTION.md",
+  "test_used_for_selection": false,
+  "no_further_model_or_parameter_tuning_after_test_export": true,
+  "final_archive_requires_fresh_evaluation": true,
+  "identity_evidence": "D:\\CV_FinalProject\\artifacts\\final_model_20261205_v2\\weights_identity.json"
+}
